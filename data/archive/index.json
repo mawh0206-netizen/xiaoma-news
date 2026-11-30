@@ -1,6 +1,14 @@
 {
   "issues": [
     {
+      "date": "2026-11-30",
+      "dateLabel": "2026年11月30日 星期一",
+      "issue": 132,
+      "statusLabel": "本次内容完成 · 08:16",
+      "storyCount": 45,
+      "insightTitle": "汽车规模扩张与单车利润重新校准，AI算力扩张面对能源与回报约束"
+    },
+    {
       "date": "2026-11-29",
       "dateLabel": "2026年11月29日 星期日",
       "issue": 131,
