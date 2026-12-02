@@ -1,6 +1,12 @@
 {
   "issues": [
     {
+      "date": "2026-12-02",
+      "dateLabel": "2026年12月2日 星期三",
+      "storyCount": 10,
+      "statusLabel": "公众号选题完成 · 08:05"
+    },
+    {
       "date": "2026-12-01",
       "dateLabel": "2026年12月1日 星期二",
       "storyCount": 11,
