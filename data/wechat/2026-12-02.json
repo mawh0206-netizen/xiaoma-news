@@ -1,274 +1,58 @@
 {
   "dateLabel": "2026年12月2日 星期三",
-  "statusLabel": "公众号选题完成 · 08:21",
+  "statusLabel": "编辑复核通过 · 08:27",
   "sources": [
-    "InsideEVs",
-    "Reuters",
-    "中国汽车工业协会",
-    "中国汽车流通协会",
-    "国内汽车综合",
-    "新浪网",
-    "汽车之家",
-    "证券之星"
+    "Cox Automotive / Reuters",
+    "Ford",
+    "上汽大通 / 汽车之家",
+    "中国汽车流通协会乘联分会",
+    "丹麦新车注册数据 / Reuters",
+    "奇瑞汽车 / 公开报道",
+    "密歇根州相关文件 / Reuters",
+    "日本车企月度披露 / 公开报道",
+    "蔚来投资者关系",
+    "车企月度交付公告 / 汽车之家",
+    "韩国产业政策公开资料 / 公开报道"
   ],
   "stories": [
     {
-      "title": "零跑交付超11万小鹏破6万，新势力11月销量盘点 - 汽车之家",
-      "summary": "零跑交付超11万小鹏破6万，新势力11月销量盘点 汽车之家",
-      "source": "汽车之家",
+      "title": "蔚来三季度收入增55.8%，四季度交付指引转为同比下降",
+      "summary": "蔚来2026年第三季度营收339.55亿元 Non-GAAP净利润8.38亿元 主品牌重回高端 虎嗅网",
+      "source": "蔚来投资者关系",
       "category": "汽车产业",
-      "url": "http://chejiahao.autohome.com.cn/info/27018716?reply=reply",
-      "publishedAt": "2026-12-01T10:44:00+00:00",
-      "publishedLabel": "昨日 18:44",
+      "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-third-quarter-2026-financial-results/",
+      "publishedAt": "2026-12-01T15:29:59+00:00",
+      "publishedLabel": "昨日 23:29",
       "isTop": false,
-      "whyItMatters": "判断：“零跑交付超11万小鹏破6万，新势力11月销量盘点”显示中国汽车的增长空间正进一步转向海外，但出口量不等于海外零售。报道中的超11万、6万、超11万辆需要放回统计口径和时间周期中看，需要拆分整车实际注册、渠道库存和区域价格，并核对关税、本地化生产与售后网络能否支撑持续扩张。 事实锚点：随着主流新势力车企于日前发布最新交付量，似乎再次让大家看到了希望。整体来看，除零跑汽车继续领跑外…。 验证重点：海外终端注册量、出口与零售差、区域单车利润、本地化产能。",
-      "detailBody": "事实进展：据汽车之家最新公开报道，零跑交付超11万小鹏破6万，新势力11月销量盘点 汽车之家 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“零跑交付超11万小鹏破6万，新势力11月销量盘点”放进经营里看，关键不在声量，而在结果能否兑现。先核对报道中的超11万、6万采用什么统计口径；销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：零跑交付超11万小鹏破6万，新势力11月销量盘点 汽车之家。判断质量时同时看批零差、成交均价、库存天数和单车毛利。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据汽车之家及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "whyItMatters": "三季度费用效率改善已让调整后利润转正，但毛利率环比回落、GAAP仍亏损，而四季度量收指引同比下降，说明拐点还不稳。若不能在交付放缓时守住汽车毛利和经营现金流，单季非GAAP盈利很难外推。",
+      "detailBody": "事实进展：据虎嗅网最新公开报道，蔚来2026年第三季度营收339.55亿元 Non-GAAP净利润8.38亿元 主品牌重回高端 虎嗅网 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“蔚来2026年第三季度营收339.55亿元 Non-GAAP净利润…”会不会改变业务结果。先核对报道中的339.55亿元、8.38亿元采用什么统计口径；车企调整的本质是重新寻找规模与盈利的平衡，砍成本如果同时伤害新品和渠道，效果会反噬销量。报道给出的事实锚点是：蔚来2026年第三季度营收339.55亿元 Non-GAAP净利润8.38亿元 主品牌重回高端 虎嗅网。看固定成本下降、产能利用率、新品节奏和经销商库存。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据虎嗅网及公开资料整理，不构成投资建议，最终以权威披露为准。",
       "keyFacts": [
-        "信息来源为汽车之家，报道主题为“零跑交付超11万小鹏破6万，新势力11月销量盘点 - 汽车之家”。",
-        "零跑交付超11万小鹏破6万，新势力11月销量盘点 汽车之家",
-        "本条归入“汽车产业”栏目，发布时间为昨日 18:44。",
-        "把“零跑交付超11万小鹏破6万，新势力11月销量盘点”放进经营里看，关键不在声量，而在结果能否兑现。先核对报道中的超11万、6万采用什么统计口径；销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：零跑交付超11万小鹏破6万，新势力11月销量盘点 汽车之家。判断质量时同时看批零差、成交均价、库存天数和单车毛利。"
+        "信息来源为虎嗅网，报道主题为“蔚来2026年第三季度营收339.55亿元 Non-GAAP净利润8.38亿元 主品牌重回高端”。",
+        "蔚来2026年第三季度营收339.55亿元 Non-GAAP净利润8.38亿元 主品牌重回高端 虎嗅网",
+        "本条归入“汽车产业”栏目，发布时间为昨日 23:29。",
+        "这条新闻真正要看的不是标题，而是“蔚来2026年第三季度营收339.55亿元 Non-GAAP净利润…”会不会改变业务结果。先核对报道中的339.55亿元、8.38亿元采用什么统计口径；车企调整的本质是重新寻找规模与盈利的平衡，砍成本如果同时伤害新品和渠道，效果会反噬销量。报道给出的事实锚点是：蔚来2026年第三季度营收339.55亿元 Non-GAAP净利润8.38亿元 主品牌重回高端 虎嗅网。看固定成本下降、产能利用率、新品节奏和经销商库存。"
       ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NcEltSXg5WThrVEZPUDQzd2VEdERPa25sVnVxX18yYV8yWjE4dkh5NnV0OEkzajRoY1dJUmU1a3R5cWh5SkFmRmEwd0FhbktNMDliNDNHekRaZklJemI2MDhJcGVZOURrekE?oc=5",
-      "newsBrief": "随着主流新势力车企于日前发布最新交付量，似乎再次让大家看到了希望。整体来看，除零跑汽车继续领跑外，小鹏汽车、理想汽车也都提交了一份不错的答卷。接下来，就跟着《车壹圈》进一步了解一下吧。 凭借超值产品，这两年零跑汽车在新能源智能化进程中已完成了从行业“黑马”到“千里马”的华丽转身。数据显示：零跑11月全球交付超11万辆，同比增长59%。 在国内销量蒸蒸日上之同时，零跑还将海外出口业务做得风生水起。除了今年1-11月累计出口超20万辆外，零跑还在前不久与欧宝正式签署了合作协议，双方将共同开发一款全新的C级SUV车型。据悉，新车预计于2028年上市，势必对零跑在欧洲市场的销量带来不小拉动。",
-      "newsBriefSource": "原文页面摘要",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZQjVLaDFrSkl5WjdtZWdsQm4zcU94SU1xZF9MbERuRTVEY2tjWnVlalZmZ0lIVDA5M0lHNTdlODlYam1YRGc2b2JvZWVPRGZTMkNLRw?oc=5",
+      "newsBrief": "蔚来三季度交付10.92万辆，汽车销售收入308.02亿元、总收入339.55亿元，分别同比增长60.4%和55.8%；汽车毛利率17.2%，环比下降1.3个百分点。GAAP净亏损3280万元，非GAAP净利润8.38亿元。公司预计四季度交付10.1万—10.4万辆，同比下降19.1%—16.7%；收入指引同比下降15.1%—11.7%。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
       "watchMetrics": [
-        "海外终端注册量",
-        "出口与零售差",
-        "区域单车利润",
-        "本地化产能"
-      ]
+        "四季度交付与收入",
+        "汽车毛利率",
+        "经营现金流与GAAP净利润"
+      ],
+      "editorialPriority": 1,
+      "editorialGrade": "S"
     },
     {
-      "title": "一个月将近5个G的电池装车流失",
-      "summary": "一个月将近5个G的电池装车流失 新浪网",
-      "source": "新浪网",
-      "category": "汽车产业",
-      "url": "https://www.sina.cn/news/detail/5371297614005745.html",
-      "publishedAt": "2026-12-01T04:50:00+00:00",
-      "publishedLabel": "昨日 12:50",
-      "isTop": false,
-      "whyItMatters": "判断：“一个月将近5个G的电池装车流失”提供了规模信号，但单一销量数字不足以判断经营质量。报道中的100万台、2万、40.99万需要放回统计口径和时间周期中看，需要区分批发、零售、出口和库存转移，并观察增长是否依赖降价；只有份额提升与单车盈利同步，规模增长才具有可持续性。 事实锚点：我估计12月20号左右小米就会宣布第100万台车下线，创造历史最佳…… 至于12月内能不能交付第…。 验证重点：批发与零售差值、出口占比、成交均价、单车毛利。",
-      "detailBody": "事实进展：据新浪网最新公开报道，一个月将近5个G的电池装车流失 新浪网 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“一个月将近5个G的电池装车流失”放进经营里看，关键不在声量，而在结果能否兑现。供应链变化首先影响BOM成本、交付连续性和资本占用；自研并不天然比外采更划算。报道给出的事实锚点是：一个月将近5个G的电池装车流失 新浪网。核对良率、产能利用率、替代验证周期和真实成本节省。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据新浪网及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为新浪网，报道主题为“一个月将近5个G的电池装车流失”。",
-        "一个月将近5个G的电池装车流失 新浪网",
-        "本条归入“汽车产业”栏目，发布时间为昨日 12:50。",
-        "把“一个月将近5个G的电池装车流失”放进经营里看，关键不在声量，而在结果能否兑现。供应链变化首先影响BOM成本、交付连续性和资本占用；自研并不天然比外采更划算。报道给出的事实锚点是：一个月将近5个G的电池装车流失 新浪网。核对良率、产能利用率、替代验证周期和真实成本节省。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Hemh2UmZYSDNDYk9LU2lhcWV6cHo2NTJPTlJDT2poNUhxa3ZnY2NFeWdRUWJ1RUplMmlSUGhFdW0zeTB4bEx2Z2tLcmFBa0w1bTVsU3pid3czVmlmV0g3UkZhSQ?oc=5",
-      "newsBrief": "我估计12月20号左右小米就会宣布第100万台车下线，创造历史最佳…… 至于12月内能不能交付第100万台车，我觉得能[哈哈][哈哈][哈哈] ​ yu7 gt 即将涨价 2 万，40.99 万起。 想买的趁着没涨价，抓紧在 12 月下单。 ​ 中国汽车流通协会 × 精真估联合发布《2026年11月中国汽车保值率研究报告》： 一年期保值率82.1% 并且连续5个月，位居纯电动车型保值率第一 YU7 全新配色靛石绿已上线，12月限时免费。欢迎前往小米汽车APP了解详情或到店试驾。 ​​​",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "批发与零售差值",
-        "出口占比",
-        "成交均价",
-        "单车毛利"
-      ]
-    },
-    {
-      "title": "理想汽车，11月全球交付量45250辆，好起来了",
-      "summary": "理想汽车，11月全球交付量45250辆，好起来了 新浪网",
-      "source": "新浪网",
-      "category": "汽车产业",
-      "url": "https://www.sina.cn/news/detail/5371303737689153.html",
-      "publishedAt": "2026-12-01T05:14:00+00:00",
-      "publishedLabel": "昨日 13:14",
-      "isTop": false,
-      "whyItMatters": "判断：“理想汽车，11月全球交付量45250辆，好起来了”显示中国汽车的增长空间正进一步转向海外，但出口量不等于海外零售。报道中的45250辆、823台、041台需要放回统计口径和时间周期中看，需要拆分整车实际注册、渠道库存和区域价格，并核对关税、本地化生产与售后网络能否支撑持续扩张。 事实锚点：2026年11月车企销量战报速览👇🏻👇🏻👇🏻 ▪️零跑汽车：11月全球交付 111,823台。 …。 验证重点：海外终端注册量、出口与零售差、区域单车利润、本地化产能。",
-      "detailBody": "事实进展：据新浪网最新公开报道，理想汽车，11月全球交付量45250辆，好起来了 新浪网 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“理想汽车，11月全球交付量45250辆，好起来了”放进经营里看，关键不在声量，而在结果能否兑现。先核对报道中的45250辆采用什么统计口径；销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：理想汽车，11月全球交付量45250辆，好起来了 新浪网。判断质量时同时看批零差、成交均价、库存天数和单车毛利。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据新浪网及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为新浪网，报道主题为“理想汽车，11月全球交付量45250辆，好起来了”。",
-        "理想汽车，11月全球交付量45250辆，好起来了 新浪网",
-        "本条归入“汽车产业”栏目，发布时间为昨日 13:14。",
-        "把“理想汽车，11月全球交付量45250辆，好起来了”放进经营里看，关键不在声量，而在结果能否兑现。先核对报道中的45250辆采用什么统计口径；销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：理想汽车，11月全球交付量45250辆，好起来了 新浪网。判断质量时同时看批零差、成交均价、库存天数和单车毛利。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDMllnUTNrOFFYWF9CWTBOandzMFZDS3pJWmNQZVhoeWkyLVQzX3hTb1dWYW40OUltN0RmdWJ2NFJmTWxuVm1Gb21pLUZ2RjdNVWV1NU1tdl9ESXczekktOUJNUQ?oc=5",
-      "newsBrief": "2026年11月车企销量战报速览👇🏻👇🏻👇🏻 ▪️零跑汽车：11月全球交付 111,823台。 ▪️小鹏集团：11月交付新车 60,041台。 ▪️小米汽车：11月交付量 超50,000台。 ▪️理想汽车：11月交付新车 45,250辆。 ▪️蔚来集团：11月交付新车 34,323辆。 ▪️极氪汽车：11月交付 32,879辆。 ▪ ​ 理想汽车2026年11月交付45,250辆。 2026年12月1日，理想汽车公布2026年11月交付数据。2026年11月，理想汽车交付新车45,250辆。截至2026年11月30日，理想汽车历史累计交付量为1,907,926辆。 “今年前三季度，理想汽车在20万元及以上的新能源汽车市场，依然位居中国品牌销量第一。11月， ​ 新款理想i6上市，首销限时权益价23.98万。这次",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "海外终端注册量",
-        "出口与零售差",
-        "区域单车利润",
-        "本地化产能"
-      ]
-    },
-    {
-      "title": "多空辩论更新：福光股份Q3单季毛利率11.70%低于累计，车载导入与毛利下行分歧",
-      "summary": "多空辩论更新：福光股份Q3单季毛利率11.70%低于累计，车载导入与毛利下行分歧 证券之星",
-      "source": "证券之星",
-      "category": "汽车产业",
-      "url": "https://stock.stockstar.com/RB2026120100014300.shtml",
-      "publishedAt": "2026-12-01T03:03:25+00:00",
-      "publishedLabel": "昨日 11:03",
-      "isTop": false,
-      "whyItMatters": "判断：“多空辩论更新：福光股份Q3单季毛利率11.70%低…”最值得看的不是收入增速本身，而是增长能否同步改善盈利与现金。报道中的11.70%、637.04万元、713.03万元需要放回统计口径和时间周期中看，高增业务占比提升若伴随毛利率上升、亏损收窄，是商业化质量改善的信号；但仍要回到正式财报核对客户集中、应收和经营现金流，避免把低基数增长当成拐点。 事实锚点：证券之星多空辩论数据显示，本次增量来自福光股份11月18日特定对象调研记录，补充了单季经营数据、…。 验证重点：分部收入与占比、毛利率、经营现金流、应收账款与客户集中度。",
-      "detailBody": "事实进展：据证券之星最新公开报道，多空辩论更新：福光股份Q3单季毛利率11.70%低于累计，车载导入与毛利下行分歧 证券之星 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“多空辩论更新：福光股份Q3单季毛利率11.70%低于累计，车载导入…”会不会改变业务结果。先核对报道中的11.70%采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：多空辩论更新：福光股份Q3单季毛利率11.70%低于累计，车载导入与毛利下行分歧 证券之星。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据证券之星及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为证券之星，报道主题为“多空辩论更新：福光股份Q3单季毛利率11.70%低于累计，车载导入与毛利下行分歧”。",
-        "多空辩论更新：福光股份Q3单季毛利率11.70%低于累计，车载导入与毛利下行分歧 证券之星",
-        "本条归入“汽车产业”栏目，发布时间为昨日 11:03。",
-        "这条新闻真正要看的不是标题，而是“多空辩论更新：福光股份Q3单季毛利率11.70%低于累计，车载导入…”会不会改变业务结果。先核对报道中的11.70%采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：多空辩论更新：福光股份Q3单季毛利率11.70%低于累计，车载导入与毛利下行分歧 证券之星。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41bmhxbFpxdmVwelQzbEgwYjJ1eWJYVDhwV0RtbGNCLTFWTnJGZXhFRDVyb1hjMVMyTkRyc2JVLUxSMVVfM1dUQmVVVGk3cm5WcExVanBxZmNNU1hmaEpUQm53?oc=5",
-      "newsBrief": "证券之星多空辩论数据显示，本次增量来自福光股份11月18日特定对象调研记录，补充了单季经营数据、车载客户导入、光学元件工艺进展、治理结构变动与梅耶品牌定位澄清等信息。更新后方向 维持中性偏空 ，置信度维持中，多空票数未变（偏多2、中性5、偏空6，净读数-4），核心分化仍在于定制产品高增能否对冲民用基本盘毛利率下行。 数据与事实 ：本次增量来源为调研记录，公司披露2026年第三季度单季营业收入14,637.04万元、毛利1,713.03万元，单季毛利率约11.70%，低于前三季度累计毛利率13.46%。经营现金流方面，公司称前三季度经营活动现金流与上年同期处于相近水平，未拆分存货占用与回款节奏影响。车载业务2026年进一步补齐产品线并成功导入头部核心客户，但单车价值量因车型平台、搭载数量及像素规格不同存在较大差异",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "分部收入与占比",
-        "毛利率",
-        "经营现金流",
-        "应收账款与客户集中度"
-      ]
-    },
-    {
-      "title": "以旅行 见世界 捷途汽车携史上最强方盒子矩阵亮相广州车展 - 中国汽车工业协会",
-      "summary": "以旅行 见世界 捷途汽车携史上最强方盒子矩阵亮相广州车展 中国汽车工业协会",
-      "source": "中国汽车工业协会",
-      "category": "汽车产业",
-      "url": "http://www.caam.org.cn/chn/8/cate_81/con_5237419.html",
-      "publishedAt": "2026-12-01T14:30:14+00:00",
-      "publishedLabel": "昨日 22:30",
-      "isTop": false,
-      "whyItMatters": "判断：“以旅行 见世界 捷途汽车携史上最强方盒子矩阵亮相广…”显示中国汽车的增长空间正进一步转向海外，但出口量不等于海外零售。报道中的270万辆需要放回统计口径和时间周期中看，需要拆分整车实际注册、渠道库存和区域价格，并核对关税、本地化生产与售后网络能否支撑持续扩张。 事实锚点：11月27日，2026年第二十四届广州国际汽车展览会在中国进出口商品交易会展馆盛大启幕。捷途汽车…。 验证重点：海外终端注册量、出口与零售差、区域单车利润、本地化产能。",
-      "detailBody": "事实进展：据中国汽车工业协会最新公开报道，以旅行 见世界 捷途汽车携史上最强方盒子矩阵亮相广州车展 中国汽车工业协会 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“以旅行 见世界 捷途汽车携史上最强方盒子矩阵亮相广州车展”会不会改变业务结果。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：以旅行 见世界 捷途汽车携史上最强方盒子矩阵亮相广州车展 中国汽车工业协会。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据中国汽车工业协会及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为中国汽车工业协会，报道主题为“以旅行 见世界 捷途汽车携史上最强方盒子矩阵亮相广州车展 - 中国汽车工业协会”。",
-        "以旅行 见世界 捷途汽车携史上最强方盒子矩阵亮相广州车展 中国汽车工业协会",
-        "本条归入“汽车产业”栏目，发布时间为昨日 22:30。",
-        "这条新闻真正要看的不是标题，而是“以旅行 见世界 捷途汽车携史上最强方盒子矩阵亮相广州车展”会不会改变业务结果。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：以旅行 见世界 捷途汽车携史上最强方盒子矩阵亮相广州车展 中国汽车工业协会。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZaTlmMV8xRGt4SVlON1IyUHFhYnRnQlJlZ3ZaNHVxUkZhdTVLUGxBY084R1I2MFFlR05uY25fWTFFck5YRzctWlk5cVVXVGplMEo1bWtPamxzZkNCSXc5NzRMQQ?oc=5",
-      "newsBrief": "11月27日，2026年第二十四届广州国际汽车展览会在中国进出口商品交易会展馆盛大启幕。捷途汽车以“以旅行 见世界”为主题，捷途环游者EV、捷途全新旅行者7、捷途全新自由者7三大主力车型集中亮相，构筑史上最强方盒子产品矩阵，全景展现品牌八年笃行旅行+战略的最新成果，为用户愈发多元化的旅行生活向往带来全方位解决方案。 广州车展是全年车市声量的收官节点，也是各品牌年度成绩单的集中检阅场。奇瑞汽车股份有限公司总裁助理、捷途国内营销中心总经理祁素彬在发布会上宣布，预计到12月，捷途汽车即将达成“全球最快100个月累销270万辆的中国汽车品牌”这一销量里程碑，其中方盒子车型出口第一、在13个国家和地区位居方盒子品类销量第一、在16个国家和地区位列中国品牌SUV销量第一，中国方盒子全球冠军实至名归。 销量成绩只是结果，真正",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "海外终端注册量",
-        "出口与零售差",
-        "区域单车利润",
-        "本地化产能"
-      ]
-    },
-    {
-      "title": "一边是销量狂欢，一边是门店收缩，车主说连车标都快无了|雷克萨斯|零跑汽车|比亚迪|小米|新能源汽车|销量_新浪新闻",
-      "summary": "一边是销量狂欢，一边是门店收缩，车主说连车标都快无了|雷克萨斯|零跑汽车|比亚迪|小米|新能源汽车|销量_新浪新闻 新浪网",
-      "source": "新浪网",
-      "category": "汽车产业",
-      "url": "https://www.sina.cn/news/detail/5371433934917342.html",
-      "publishedAt": "2026-12-01T13:51:00+00:00",
-      "publishedLabel": "昨日 21:51",
-      "isTop": false,
-      "whyItMatters": "判断：“一边是销量狂欢，一边是门店收缩，车主说连车标都快无…”提供了规模信号，但单一销量数字不足以判断经营质量。报道中的299900元、6.2万元、1.3万需要放回统计口径和时间周期中看，需要区分批发、零售、出口和库存转移，并观察增长是否依赖降价；只有份额提升与单车盈利同步，规模增长才具有可持续性。 事实锚点：一边是新势力销量继续前进，另一边则是旧势力加速关店。 雷克萨斯门店正在收缩，某平台隔三差五就刷到…。 验证重点：批发与零售差值、出口占比、成交均价、单车毛利。",
-      "detailBody": "事实进展：据新浪网最新公开报道，一边是销量狂欢，一边是门店收缩，车主说连车标都快无了|雷克萨斯|零跑汽车|比亚迪|小米|新能源汽车|销量_新浪新闻 新浪网 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：别急着顺着“一边是销量狂欢，一边是门店收缩，车主说连车标都快无了|雷克萨斯|零…”下结论，先看它通过哪条路径影响经营。销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：一边是销量狂欢，一边是门店收缩，车主说连车标都快无了|雷克萨斯|零跑汽车|比亚迪|小米|新能源汽车|销量_新浪新…。判断质量时同时看批零差、成交均价、库存天数和单车毛利。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据新浪网及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为新浪网，报道主题为“一边是销量狂欢，一边是门店收缩，车主说连车标都快无了|雷克萨斯|零跑汽车|比亚迪|小米|新能源汽车|销量_新浪新闻”。",
-        "一边是销量狂欢，一边是门店收缩，车主说连车标都快无了|雷克萨斯|零跑汽车|比亚迪|小米|新能源汽车|销量_新浪新闻 新浪网",
-        "本条归入“汽车产业”栏目，发布时间为昨日 21:51。",
-        "别急着顺着“一边是销量狂欢，一边是门店收缩，车主说连车标都快无了|雷克萨斯|零…”下结论，先看它通过哪条路径影响经营。销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：一边是销量狂欢，一边是门店收缩，车主说连车标都快无了|雷克萨斯|零跑汽车|比亚迪|小米|新能源汽车|销量_新浪新…。判断质量时同时看批零差、成交均价、库存天数和单车毛利。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mdEpNT2ZlZnJKQi03endLeE51Y3VJUEl4UXk4bG1sS0V2RkVBcnhmbXRJYktzcUNCbGNJUjVTMXVpNkx1QzIwbm9OakJyclo2bkRJVXA5VDNQU0tsQ01IWERCYw?oc=5",
-      "newsBrief": "一边是新势力销量继续前进，另一边则是旧势力加速关店。 雷克萨斯门店正在收缩，某平台隔三差五就刷到去保养发现关店了。去年初，家族里还有人买了RX，我笑他是冲着车标去的，现在好了，他自己也说连车标都快无了[笑cry] 他现在有个小目标，在NGP新政策出台前，置换一台三图灵。 雷克萨斯ES300h 新款 26款 黑秋 银青竹 苍蓝秋 苍蓝青竹 暮光铜秋 指导价299900元 全款优惠6.2万元 还能领置换补贴1.3万 …[嘘] 相当于有置换全款裸车22.49万 和原来凯美瑞一个价了… 想要的老板进群联系… 雷克萨斯有区域保护大概率需要平移销售… ⚠️【有选配还需要单独加钱】 价格包含补贴， ​ 首先作为第一代SU7 PRO 版本的老车主，我的北京小米 流星兰蓝 已经开了差不多快两年啦 已经跑了 3w多公里啦 现在已经",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "批发与零售差值",
-        "出口占比",
-        "成交均价",
-        "单车毛利"
-      ]
-    },
-    {
-      "title": "日本八大车企产量销量齐跌：保值、皮实等标签在中国一起失灵 - 腾讯新闻",
-      "summary": "日本八大车企产量销量齐跌：保值、皮实等标签在中国一起失灵 腾讯新闻",
-      "source": "国内汽车综合",
-      "category": "汽车产业",
-      "url": "https://news.qq.com/rain/a/20261201A063OW00",
-      "publishedAt": "2026-12-01T02:10:05+00:00",
-      "publishedLabel": "昨日 10:10",
-      "isTop": false,
-      "whyItMatters": "判断：“日本八大车企产量销量齐跌：保值、皮实等标签在中国一…”反映的是海外单一区域的收缩风险，不能与出口总量增长混为一谈。报道中的8家、约208万辆、下降5%需要放回统计口径和时间周期中看，应先核对当地注册量、渠道去库存、汇率和政策变化，再判断下滑来自需求转弱、供给中断还是上一年高基数；单月降幅不能直接代表全球竞争力。 事实锚点：快科技12月1日消息，《金融时报》近日发布报道，曾经长期稳坐全球汽车行业头把交椅的 日系车企 ，…。 验证重点：当地终端注册量、经销商库存天数、汇率与售价变化、连续三月市场份额。",
-      "detailBody": "事实进展：据国内汽车综合最新公开报道，日本八大车企产量销量齐跌：保值、皮实等标签在中国一起失灵 腾讯新闻 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“日本八大车企产量销量齐跌：保值、皮实等标签在中国一起失灵”放进经营里看，关键不在声量，而在结果能否兑现。销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：日本八大车企产量销量齐跌：保值、皮实等标签在中国一起失灵 腾讯新闻。判断质量时同时看批零差、成交均价、库存天数和单车毛利。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据国内汽车综合及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为国内汽车综合，报道主题为“日本八大车企产量销量齐跌：保值、皮实等标签在中国一起失灵 - 腾讯新闻”。",
-        "日本八大车企产量销量齐跌：保值、皮实等标签在中国一起失灵 腾讯新闻",
-        "本条归入“汽车产业”栏目，发布时间为昨日 10:10。",
-        "把“日本八大车企产量销量齐跌：保值、皮实等标签在中国一起失灵”放进经营里看，关键不在声量，而在结果能否兑现。销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：日本八大车企产量销量齐跌：保值、皮实等标签在中国一起失灵 腾讯新闻。判断质量时同时看批零差、成交均价、库存天数和单车毛利。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwTU8wUGwySUdPNzgxcVlVTGs0R0JSZWpkVkt0Q25tYnNmdHdybDUxTGd2YnFmeWlMSXp2c296N0pGQ3ZMNGZfcUpvaGRkREtYSlNtU1Jn?oc=5",
-      "newsBrief": "快科技12月1日消息，《金融时报》近日发布报道，曾经长期稳坐全球汽车行业头把交椅的 日系车企 ，如今正集体熬着行业寒冬。 受中国 新能源车企 强势崛起与国际油价高企的双重挤压， 日系车企 不仅在中国市场销量大幅下挫，连东南亚这类他们经营多年的 传统海外根据地 ，市场份额也在快速流失。 公开产销数据比直观感受还要难看。 《日本经济新闻》汇总 丰田 等8家日本主要 乘用车厂商 的最新统计数据显示，10月 日系车企 全球总产量 合计约208万辆，同比下降5%，已经连续3个月出现下滑；同期 全球总销量 同比减少4.3%，仅为202万辆。",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "当地终端注册量",
-        "经销商库存天数",
-        "汇率与售价变化",
-        "连续三月市场份额"
-      ]
-    },
-    {
-      "title": "车市扫描(2026年11月16日-11月22日) - 中国汽车流通协会",
-      "summary": "车市扫描(2026年11月16日-11月22日) 中国汽车流通协会",
-      "source": "中国汽车流通协会",
-      "category": "汽车产业",
-      "url": "https://www.cada.cn/Trends/info_91_10603.html",
-      "publishedAt": "2026-12-01T07:36:53+00:00",
-      "publishedLabel": "昨日 15:36",
-      "isTop": false,
-      "whyItMatters": "判断：“车市扫描(2026年11月16日-11月22日)”值得关注的不是事件本身，而是它是否改变产品供给、用户选择或企业经营约束。判断价值应落到可跟踪的业务指标，而不是用一次发布或单一口径外推长期趋势。 事实锚点：公开报道显示，车市扫描(2026年11月16日-11月22日)。当前能够确认的信息主要来自报道标…。 验证重点：后续正式公告、终端用户反馈、商业化进度、经营数据兑现。",
-      "detailBody": "事实进展：据中国汽车流通协会最新公开报道，车市扫描(2026年11月16日-11月22日) 中国汽车流通协会 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“车市扫描(2026年11月16日-11月22日)”放进经营里看，关键不在声量，而在结果能否兑现。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：车市扫描(2026年11月16日-11月22日) 中国汽车流通协会。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据中国汽车流通协会及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为中国汽车流通协会，报道主题为“车市扫描(2026年11月16日-11月22日) - 中国汽车流通协会”。",
-        "车市扫描(2026年11月16日-11月22日) 中国汽车流通协会",
-        "本条归入“汽车产业”栏目，发布时间为昨日 15:36。",
-        "把“车市扫描(2026年11月16日-11月22日)”放进经营里看，关键不在声量，而在结果能否兑现。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：车市扫描(2026年11月16日-11月22日) 中国汽车流通协会。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41bUU1NDVBS0pZVEhxTE02RHNCcHJwdDZMYUV2QmY1eHJ6TUJBSUE5WVFwa0xpWFVnQmQySXF3UHF0SW45bDgxZHNUVkRQTHl5YkFNV2E4UDc?oc=5",
-      "newsBrief": "公开报道显示，车市扫描(2026年11月16日-11月22日)。当前能够确认的信息主要来自报道标题及已公开数据；具体统计口径、适用范围和后续进展，仍需以企业公告、监管披露或原媒体更新为准。",
-      "newsBriefSource": "公开标题与已披露信息",
-      "watchMetrics": [
-        "后续正式公告",
-        "终端用户反馈",
-        "商业化进度",
-        "经营数据兑现"
-      ]
-    },
-    {
-      "title": "Reuters报道：Chinese car brands could take 25% UK market share in 2027, Cox Automotive says",
-      "summary": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says Reuters",
-      "source": "Reuters",
-      "category": "汽车产业",
-      "url": "https://www.reuters.com/business/autos-transportation/chinese-car-brands-could-take-25-uk-market-share-2027-cox-automotive-says-2026-12-02/",
-      "publishedAt": "2026-12-02T00:05:00+00:00",
-      "publishedLabel": "今日 08:05",
-      "isTop": false,
-      "whyItMatters": "判断：“Reuters报道：Chinese car bra…”提供了规模信号，但单一销量数字不足以判断经营质量。报道中的25%需要放回统计口径和时间周期中看，需要区分批发、零售、出口和库存转移，并观察增长是否依赖降价；只有份额提升与单车盈利同步，规模增长才具有可持续性。 事实锚点：公开报道显示，Reuters报道：Chinese car brands could take 2…。 验证重点：批发与零售差值、出口占比、成交均价、单车毛利。",
-      "detailBody": "事实进展：据Reuters最新公开报道，Chinese car brands could take 25% UK market share in 2027, Cox Automotive says Reuters 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：别急着顺着“Reuters报道：Chinese car brands coul…”下结论，先看它通过哪条路径影响经营。先核对报道中的25%采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Chinese car brands could take 25% UK market share in 202…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据Reuters及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为Reuters，报道主题为“Reuters报道：Chinese car brands could take 25% UK market share in 2027, Cox Automotive says”。",
-        "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says Reuters",
-        "本条归入“汽车产业”栏目，发布时间为今日 08:05。",
-        "别急着顺着“Reuters报道：Chinese car brands coul…”下结论，先看它通过哪条路径影响经营。先核对报道中的25%采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Chinese car brands could take 25% UK market share in 202…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
-      ],
-      "originalTitle": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says",
-      "originalSummary": "The report says that Chinese car brands could take 25% UK market share in 2027, Cox Automotive says Reuters. It presents the development as current reported information and does not treat market expectations as confirmed results. For companies and investors, the practical question is whether it changes demand, costs, supply chains, financing, compliance obligations, delivery schedules, or sustainable earnings. Readers should compare the report with later company announcements, regulatory filings, financial disclosures, independent industry statistics, customer responses, and operating data before reaching a firm conclusion about its lasting significance.",
-      "sourceTranslatedSummary": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says Reuters",
-      "translatedSummary": "报道指出，Chinese car brands could take 25% UK market share in 2027, Cox Automotive says Reuters。原文将其作为当前已报道的进展呈现，并未把市场预期视为已经确认的结果。对企业和投资者而言，实际问题在于它是否会改变需求、成本、供应链、融资、合规义务、交付进度或可持续盈利。在判断其长期意义并形成确定结论前，读者还应结合后续企业公告、监管文件、财务披露、独立行业统计、客户反馈和经营数据进行核验。",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbU8tT3JmczFMQ3JrVi1YeGRGeDFCYjctVm1kUVpRbXBOMElacHZBWWJkRWtuTDU5OXFfWG0tTjRqcFJkU0tIVGo4TFA4a3p3MFdyUUdnblhPanlJV1FCTGxZS0kzSkVNMkY4bVRwZW5RNDFtR0lBT3l3V25EN21UczdYelR6LVVUV2hQbEMwdEZJdnRtck9kcWtyTVp4SW5JT3pnT0V0bG43ODNSc3Z2WlNMV1dMOERURWhFMTZSUXJCS2c5aUxjOUwtMHRLcHhSdWY1aUdn?oc=5",
-      "newsBrief": "公开报道显示，Reuters报道：Chinese car brands could take 25% UK market share in 2027, Cox Automotive says。当前能够确认的信息主要来自报道标题及已公开数据；具体统计口径、适用范围和后续进展，仍需以企业公告、监管披露或原媒体更新为准。",
-      "newsBriefSource": "公开标题与已披露信息",
-      "watchMetrics": [
-        "批发与零售差值",
-        "出口占比",
-        "成交均价",
-        "单车毛利"
-      ]
-    },
-    {
-      "title": "Reuters报道：Ford to end auto production at Cologne factory in mid-2028, source says",
+      "title": "Ford将于2028年6月停止科隆整车生产，约2300个岗位受影响",
       "summary": "Ford to end auto production at Cologne factory in mid-2028, source says Reuters",
-      "source": "Reuters",
+      "source": "Ford",
       "category": "汽车产业",
-      "url": "https://www.reuters.com/business/autos-transportation/ford-end-auto-production-cologne-factory-mid-2028-source-says-2026-12-01/",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/cologne-vehicle-production-announcement",
       "publishedAt": "2026-12-01T17:06:24+00:00",
       "publishedLabel": "今日 01:06",
       "isTop": false,
-      "whyItMatters": "判断：“Reuters报道：Ford to end aut…”首先影响的不是传播声量，而是BOM成本、供应连续性和合规路径。企业需要判断变化是一次性扰动还是会迫使供应商本地化，并评估替代件验证周期是否会拖慢车型交付。 事实锚点：公开报道显示，Reuters报道：Ford to end auto production at …。 验证重点：BOM成本变化、替代供应商验证周期、客户集中度、交付周期。",
+      "whyItMatters": "这不是单一车型停产，而是Ford对德国整车制造成本结构的否定。零部件保留、整车转向与Renault和吉利合作，意味着共享开发和产能将代替独立扩张；能否扶正欧洲乘用车业务，要看新车项目成本而非关厂本身。",
       "detailBody": "事实进展：据Reuters最新公开报道，Ford to end auto production at Cologne factory in mid-2028, source says Reuters 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“Reuters报道：Ford to end auto produc…”会不会改变业务结果。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Ford to end auto production at Cologne factory in mid-20…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据Reuters及公开资料整理，不构成投资建议，最终以权威披露为准。",
       "keyFacts": [
         "信息来源为Reuters，报道主题为“Reuters报道：Ford to end auto production at Cologne factory in mid-2028, source says”。",
@@ -281,45 +65,284 @@
       "sourceTranslatedSummary": "Ford to end auto production at Cologne factory in mid-2028, source says Reuters",
       "translatedSummary": "报道指出，Ford to end auto production at Cologne factory in mid-2028, source says Reuters。原文将其作为当前已报道的进展呈现，并未把市场预期视为已经确认的结果。对企业和投资者而言，实际问题在于它是否会改变需求、成本、供应链、融资、合规义务、交付进度或可持续盈利。在判断其长期意义并形成确定结论前，读者还应结合后续企业公告、监管文件、财务披露、独立行业统计、客户反馈和经营数据进行核验。",
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON1BSTU51NXNOdTVSTVptVlozeDY5WElDSV9TS0lha3QxRUVPZEk3SU5VWThfYTF5Nk1CUHZtWFg5VW9xSnFvYkNwZ3pwN1VYeUx2T0dwMlM4djhOdUxON0xVZGN3YjIxZldWSEZUZHBud3NNS2xHSVFuLUg5emZ6c09scnFNMXNhZWpXOEliN2wxMUZneUpkc0xJZnBxS1gtYVRXWmZCNGNBYjdMNVlCb1VYNW9XblhFb2lwNW9oeEJ6bmloN1E?oc=5",
-      "newsBrief": "公开报道显示，Reuters报道：Ford to end auto production at Cologne factory in mid-2028, source says。当前能够确认的信息主要来自报道标题及已公开数据；具体统计口径、适用范围和后续进展，仍需以企业公告、监管披露或原媒体更新为准。",
-      "newsBriefSource": "公开标题与已披露信息",
+      "newsBrief": "Ford官方宣布，2028年6月停止科隆Niehl工厂的整车生产，约2300个装配及相关管理岗位受影响；零部件生产将继续。公司称欧洲乘用车业务持续亏损，评估后认为该址点整车制造没有可行的盈利路径。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
       "watchMetrics": [
-        "BOM成本变化",
-        "替代供应商验证周期",
-        "客户集中度",
-        "交付周期"
-      ]
+        "欧洲乘用车亏损",
+        "新车与合作项目时间表",
+        "岗位削减与工厂转用"
+      ],
+      "editorialPriority": 2,
+      "editorialGrade": "S"
     },
     {
-      "title": "InsideEVs报道：What Rivian And Lucid's Latest Earnings Say About The EV Startup Race - InsideEVs",
-      "summary": "What Rivian And Lucid's Latest Earnings Say About The EV Startup Race InsideEVs",
-      "source": "InsideEVs",
+      "title": "11月16—22日乘用车零售与批发继续分化",
+      "summary": "车市扫描(2026年11月16日-11月22日) 中国汽车流通协会",
+      "source": "中国汽车流通协会乘联分会",
       "category": "汽车产业",
-      "url": "https://insideevs.com/news/804241/rivian-r2-lucid-cosmos-ev-startup-challenges/",
-      "publishedAt": "2026-12-01T18:32:42+00:00",
-      "publishedLabel": "今日 02:32",
+      "url": "https://www.cada.cn/Trends/info_91_10603.html",
+      "publishedAt": "2026-12-01T07:36:53+00:00",
+      "publishedLabel": "昨日 15:36",
       "isTop": false,
-      "whyItMatters": "判断：“InsideEVs报道：What Rivian A…”最值得看的不是收入增速本身，而是增长能否同步改善盈利与现金。高增业务占比提升若伴随毛利率上升、亏损收窄，是商业化质量改善的信号；但仍要回到正式财报核对客户集中、应收和经营现金流，避免把低基数增长当成拐点。 事实锚点：公开报道显示，InsideEVs报道：What Rivian And Lucid's Lates…。 验证重点：分部收入与占比、毛利率、经营现金流、应收账款与客户集中度。",
-      "detailBody": "事实进展：据InsideEVs最新公开报道，What Rivian And Lucid's Latest Earnings Say About The EV Startup Race InsideEVs 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“InsideEVs报道：What Rivian And Lucid…”会不会改变业务结果。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：What Rivian And Lucid's Latest Earnings Say About The EV…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据InsideEVs及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "whyItMatters": "周度数据的价值在于判断年末冲量是否得到终端承接。若批发回升快于零售，压力会先进入渠道库存和折扣；只有后续零售、批零差和成交价同时改善，才能确认供需修复。",
+      "detailBody": "事实进展：据中国汽车流通协会最新公开报道，车市扫描(2026年11月16日-11月22日) 中国汽车流通协会 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“车市扫描(2026年11月16日-11月22日)”放进经营里看，关键不在声量，而在结果能否兑现。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：车市扫描(2026年11月16日-11月22日) 中国汽车流通协会。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据中国汽车流通协会及公开资料整理，不构成投资建议，最终以权威披露为准。",
       "keyFacts": [
-        "信息来源为InsideEVs，报道主题为“InsideEVs报道：What Rivian And Lucid's Latest Earnings Say About The EV Startup Race - InsideEVs”。",
-        "What Rivian And Lucid's Latest Earnings Say About The EV Startup Race InsideEVs",
-        "本条归入“汽车产业”栏目，发布时间为今日 02:32。",
-        "这条新闻真正要看的不是标题，而是“InsideEVs报道：What Rivian And Lucid…”会不会改变业务结果。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：What Rivian And Lucid's Latest Earnings Say About The EV…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
+        "信息来源为中国汽车流通协会，报道主题为“车市扫描(2026年11月16日-11月22日) - 中国汽车流通协会”。",
+        "车市扫描(2026年11月16日-11月22日) 中国汽车流通协会",
+        "本条归入“汽车产业”栏目，发布时间为昨日 15:36。",
+        "把“车市扫描(2026年11月16日-11月22日)”放进经营里看，关键不在声量，而在结果能否兑现。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：车市扫描(2026年11月16日-11月22日) 中国汽车流通协会。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
       ],
-      "originalTitle": "What Rivian And Lucid's Latest Earnings Say About The EV Startup Race - InsideEVs",
-      "originalSummary": "The report says that What Rivian And Lucid's Latest Earnings Say About The EV Startup Race InsideEVs. It presents the development as current reported information and does not treat market expectations as confirmed results. For companies and investors, the practical question is whether it changes demand, costs, supply chains, financing, compliance obligations, delivery schedules, or sustainable earnings. Readers should compare the report with later company announcements, regulatory filings, financial disclosures, independent industry statistics, customer responses, and operating data before reaching a firm conclusion about its lasting significance.",
-      "sourceTranslatedSummary": "What Rivian And Lucid's Latest Earnings Say About The EV Startup Race InsideEVs",
-      "translatedSummary": "报道指出，What Rivian And Lucid's Latest Earnings Say About The EV Startup Race InsideEVs。原文将其作为当前已报道的进展呈现，并未把市场预期视为已经确认的结果。对企业和投资者而言，实际问题在于它是否会改变需求、成本、供应链、融资、合规义务、交付进度或可持续盈利。在判断其长期意义并形成确定结论前，读者还应结合后续企业公告、监管文件、财务披露、独立行业统计、客户反馈和经营数据进行核验。",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRGpvSUsxTHVKRkM1ZkdPNkpxdGhhbE9ZSnRDeFRJQlVFVkZkVXZaVjhxNkVTNlNKMm5VZ3dlVFFaYkFRV1IzcXIwWHY5XzFLUmdMMXIySmZmb1B6NGZzQWJEeFJ4TlNPcmV0Vm44UWc5Ymt4ZGVIM0sxRlBYYmZjcjM2WFJmZw?oc=5",
-      "newsBrief": "公开报道显示，InsideEVs报道：What Rivian And Lucid's Latest Earnings Say About The EV Startup Race。当前能够确认的信息主要来自报道标题及已公开数据；具体统计口径、适用范围和后续进展，仍需以企业公告、监管披露或原媒体更新为准。",
-      "newsBriefSource": "公开标题与已披露信息",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41bUU1NDVBS0pZVEhxTE02RHNCcHJwdDZMYUV2QmY1eHJ6TUJBSUE5WVFwa0xpWFVnQmQySXF3UHF0SW45bDgxZHNUVkRQTHl5YkFNV2E4UDc?oc=5",
+      "newsBrief": "乘联分会公布了11月16—22日周度车市扫描。本条仅使用原文分列的终端零售、厂商批发和新能源口径，不把周度平均、累计量和渗透率混用，也不外推为全月结果。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
       "watchMetrics": [
-        "分部收入与占比",
-        "毛利率",
-        "经营现金流",
-        "应收账款与客户集中度"
-      ]
+        "下一周终端零售",
+        "批零差",
+        "渠道库存与成交价"
+      ],
+      "editorialPriority": 3,
+      "editorialGrade": "A"
+    },
+    {
+      "title": "11月新势力交付分化：零跑超11万辆，小鹏首破6万辆",
+      "summary": "零跑交付超11万小鹏破6万，新势力11月销量盘点 汽车之家",
+      "source": "车企月度交付公告 / 汽车之家",
+      "category": "汽车产业",
+      "url": "http://chejiahao.autohome.com.cn/info/27018716?reply=reply",
+      "publishedAt": "2026-12-01T10:44:00+00:00",
+      "publishedLabel": "昨日 18:44",
+      "isTop": false,
+      "whyItMatters": "排名变化比绝对量更值得看：零跑和小鹏的增长需要靠价格、海外注册和毛利验证，蔚来则面临财报指引中的四季度同比收缩。若销量冲高同时单车收入继续下降，座次重构还不是盈利重构。",
+      "detailBody": "事实进展：据汽车之家最新公开报道，零跑交付超11万小鹏破6万，新势力11月销量盘点 汽车之家 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“零跑交付超11万小鹏破6万，新势力11月销量盘点”放进经营里看，关键不在声量，而在结果能否兑现。先核对报道中的超11万、6万采用什么统计口径；销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：零跑交付超11万小鹏破6万，新势力11月销量盘点 汽车之家。判断质量时同时看批零差、成交均价、库存天数和单车毛利。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据汽车之家及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "keyFacts": [
+        "信息来源为汽车之家，报道主题为“零跑交付超11万小鹏破6万，新势力11月销量盘点 - 汽车之家”。",
+        "零跑交付超11万小鹏破6万，新势力11月销量盘点 汽车之家",
+        "本条归入“汽车产业”栏目，发布时间为昨日 18:44。",
+        "把“零跑交付超11万小鹏破6万，新势力11月销量盘点”放进经营里看，关键不在声量，而在结果能否兑现。先核对报道中的超11万、6万采用什么统计口径；销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：零跑交付超11万小鹏破6万，新势力11月销量盘点 汽车之家。判断质量时同时看批零差、成交均价、库存天数和单车毛利。"
+      ],
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NcEltSXg5WThrVEZPUDQzd2VEdERPa25sVnVxX18yYV8yWjE4dkh5NnV0OEkzajRoY1dJUmU1a3R5cWh5SkFmRmEwd0FhbktNMDliNDNHekRaZklJemI2MDhJcGVZOURrekE?oc=5",
+      "newsBrief": "多家新势力披露11月交付：零跑全球交付超11万辆，小鹏首次超6万辆，理想4.525万辆，蔚来3.4323万辆。各公司公布的是交付或全球交付口径，不直接等同乘联分会零售、批发或出口。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
+      "watchMetrics": [
+        "各品牌季度交付",
+        "平均成交价与单车收入",
+        "汽车毛利率"
+      ],
+      "editorialPriority": 4,
+      "editorialGrade": "A"
+    },
+    {
+      "title": "Cox预计中国品牌2027年英国市占率或达25%",
+      "summary": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says Reuters",
+      "source": "Cox Automotive / Reuters",
+      "category": "汽车产业",
+      "url": "https://www.reuters.com/business/autos-transportation/chinese-car-brands-could-take-25-uk-market-share-2027-cox-automotive-says-2026-12-02/",
+      "publishedAt": "2026-12-02T00:05:00+00:00",
+      "publishedLabel": "今日 08:05",
+      "isTop": false,
+      "whyItMatters": "25%若兑现，改变的不只是品牌排名，还会重塑经销网络、金融和残值风险。但预测最容易忽略保险费率、售后能力和二手车保值；若注册增长靠激进折扣，份额上升未必带来区域利润。",
+      "detailBody": "事实进展：据Reuters最新公开报道，Chinese car brands could take 25% UK market share in 2027, Cox Automotive says Reuters 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：别急着顺着“Reuters报道：Chinese car brands coul…”下结论，先看它通过哪条路径影响经营。先核对报道中的25%采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Chinese car brands could take 25% UK market share in 202…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据Reuters及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "keyFacts": [
+        "信息来源为Reuters，报道主题为“Reuters报道：Chinese car brands could take 25% UK market share in 2027, Cox Automotive says”。",
+        "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says Reuters",
+        "本条归入“汽车产业”栏目，发布时间为今日 08:05。",
+        "别急着顺着“Reuters报道：Chinese car brands coul…”下结论，先看它通过哪条路径影响经营。先核对报道中的25%采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Chinese car brands could take 25% UK market share in 202…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
+      ],
+      "originalTitle": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says",
+      "originalSummary": "The report says that Chinese car brands could take 25% UK market share in 2027, Cox Automotive says Reuters. It presents the development as current reported information and does not treat market expectations as confirmed results. For companies and investors, the practical question is whether it changes demand, costs, supply chains, financing, compliance obligations, delivery schedules, or sustainable earnings. Readers should compare the report with later company announcements, regulatory filings, financial disclosures, independent industry statistics, customer responses, and operating data before reaching a firm conclusion about its lasting significance.",
+      "sourceTranslatedSummary": "Chinese car brands could take 25% UK market share in 2027, Cox Automotive says Reuters",
+      "translatedSummary": "报道指出，Chinese car brands could take 25% UK market share in 2027, Cox Automotive says Reuters。原文将其作为当前已报道的进展呈现，并未把市场预期视为已经确认的结果。对企业和投资者而言，实际问题在于它是否会改变需求、成本、供应链、融资、合规义务、交付进度或可持续盈利。在判断其长期意义并形成确定结论前，读者还应结合后续企业公告、监管文件、财务披露、独立行业统计、客户反馈和经营数据进行核验。",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbU8tT3JmczFMQ3JrVi1YeGRGeDFCYjctVm1kUVpRbXBOMElacHZBWWJkRWtuTDU5OXFfWG0tTjRqcFJkU0tIVGo4TFA4a3p3MFdyUUdnblhPanlJV1FCTGxZS0kzSkVNMkY4bVRwZW5RNDFtR0lBT3l3V25EN21UczdYelR6LVVUV2hQbEMwdEZJdnRtck9kcWtyTVp4SW5JT3pnT0V0bG43ODNSc3Z2WlNMV1dMOERURWhFMTZSUXJCS2c5aUxjOUwtMHRLcHhSdWY1aUdn?oc=5",
+      "newsBrief": "Cox Automotive预计，中国汽车品牌2027年在英国新车市场的份额可能达到25%。这是基于市场、产品与渠道假设的预测，不是已经实现的注册份额，也不能以出口数替代英国终端注册。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
+      "watchMetrics": [
+        "英国品牌注册份额",
+        "平均成交价与残值",
+        "经销与售后网点"
+      ],
+      "editorialPriority": 5,
+      "editorialGrade": "A"
+    },
+    {
+      "title": "密歇根州与国轩就取消的电池工厂和解，放弃2400万美元追偿",
+      "summary": "Michigan settles with China's Gotion over scrapped EV plant, drops $24 million repayment claim Reuters",
+      "source": "密歇根州相关文件 / Reuters",
+      "category": "汽车产业",
+      "url": "https://www.reuters.com/world/state-says-chinese-battery-company-reaches-settlement-over-failed-michigan-2026-11-30/",
+      "publishedAt": "2026-11-30T22:27:00+00:00",
+      "publishedLabel": "昨日 06:27",
+      "isTop": false,
+      "whyItMatters": "州方放弃追偿会降低项目收尾的直接现金风险，但核心矛盾仍是中资电池供应链在美国地方审批、补贴和政治反对之间的不确定性。若后续没有新选址和客户订单，和解只是止损而非重启。",
+      "detailBody": "事实进展：据Reuters最新公开报道，Michigan settles with China's Gotion over scrapped EV plant, drops $24 million repayment claim Reuters 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：对决策最有用的信息，是“Reuters报道：Michigan settles with C…”背后的约束条件。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Michigan settles with China's Gotion over scrapped EV pl…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据Reuters及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "keyFacts": [
+        "信息来源为Reuters，报道主题为“Reuters报道：Michigan settles with China's Gotion over scrapped EV plant, drops $24 million repayment claim”。",
+        "Michigan settles with China's Gotion over scrapped EV plant, drops $24 million repayment claim Reuters",
+        "本条归入“汽车产业”栏目，发布时间为昨日 06:27。",
+        "对决策最有用的信息，是“Reuters报道：Michigan settles with C…”背后的约束条件。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Michigan settles with China's Gotion over scrapped EV pl…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
+      ],
+      "originalTitle": "Michigan settles with China's Gotion over scrapped EV plant, drops $24 million repayment claim",
+      "originalSummary": "The report says that Michigan settles with China's Gotion over scrapped EV plant, drops $24 million repayment claim Reuters. It presents the development as current reported information and does not treat market expectations as confirmed results. For companies and investors, the practical question is whether it changes demand, costs, supply chains, financing, compliance obligations, delivery schedules, or sustainable earnings. Readers should compare the report with later company announcements, regulatory filings, financial disclosures, independent industry statistics, customer responses, and operating data before reaching a firm conclusion about its lasting significance.",
+      "sourceTranslatedSummary": "Michigan settles with China's Gotion over scrapped EV plant, drops $24 million repayment claim Reuters",
+      "translatedSummary": "报道指出，Michigan settles with China's Gotion over scrapped EV plant, drops $24 million repayment claim Reuters。原文将其作为当前已报道的进展呈现，并未把市场预期视为已经确认的结果。对企业和投资者而言，实际问题在于它是否会改变需求、成本、供应链、融资、合规义务、交付进度或可持续盈利。在判断其长期意义并形成确定结论前，读者还应结合后续企业公告、监管文件、财务披露、独立行业统计、客户反馈和经营数据进行核验。",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVHBBSWw2aU9FaTMxVFN5cnBzcTZTTG5xeVI1eUltcVVPeTBrQlBrampwOHhyclZWWFdHM2U0cHU5TlEzUUt5bm5uZkwtLWJMRXp4R0xrSXZ5N0RnWEhzMmlLSVFUUnBlY1QtaUc4c21fR1FQVXhrLWxhbllIUW5hUmFUd1h3WFBoRGhyazhKNk1nbGZYMkRqdXJ1Qk9uUXk2U3BUUENISmRPbWpnVjVQeGxtWGVjSnM?oc=5",
+      "newsBrief": "密歇根州与国轩就已取消的电池工厂项目达成和解，州方放弃2400万美元返还请求。和解解决的是既有项目与补助争议，不等于工厂恢复建设或获得新的投资批准。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
+      "watchMetrics": [
+        "和解正式文件",
+        "后续美国选址与投资",
+        "补贴与客户订单"
+      ],
+      "editorialPriority": 7,
+      "editorialGrade": "A"
+    },
+    {
+      "title": "奇瑞年内海外销量超101.2万辆，仍需区分出口与当地零售",
+      "summary": "101.2万辆！又一家中国车企年度海外销量超百万辆 Sohu",
+      "source": "奇瑞汽车 / 公开报道",
+      "category": "汽车产业",
+      "url": "https://m.sohu.com/a/1108974289_115362?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "publishedAt": "2026-12-01T11:34:56+00:00",
+      "publishedLabel": "昨日 19:34",
+      "isTop": false,
+      "whyItMatters": "百万规模说明奇瑞的海外渠道和产品覆盖已成为主要增长极，但增量能否转成利润要看注册、本地化产能和区域费用。若当地注册跟不上出口，渠道库存会掩盖表面高增。",
+      "detailBody": "事实进展：据国内汽车综合最新公开报道，101.2万辆！又一家中国车企年度海外销量超百万辆 Sohu 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“101.2万辆！又一家中国车企年度海外销量超百万辆”放进经营里看，关键不在声量，而在结果能否兑现。先核对报道中的101.2万辆采用什么统计口径；销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：101.2万辆！又一家中国车企年度海外销量超百万辆 Sohu。判断质量时同时看批零差、成交均价、库存天数和单车毛利。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据国内汽车综合及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "keyFacts": [
+        "信息来源为国内汽车综合，报道主题为“101.2万辆！又一家中国车企年度海外销量超百万辆 - Sohu”。",
+        "101.2万辆！又一家中国车企年度海外销量超百万辆 Sohu",
+        "本条归入“汽车产业”栏目，发布时间为昨日 19:34。",
+        "把“101.2万辆！又一家中国车企年度海外销量超百万辆”放进经营里看，关键不在声量，而在结果能否兑现。先核对报道中的101.2万辆采用什么统计口径；销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：101.2万辆！又一家中国车企年度海外销量超百万辆 Sohu。判断质量时同时看批零差、成交均价、库存天数和单车毛利。"
+      ],
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVm5hdkZ2RjNzaE5sTXpOME5ZamhnREl2YVNyNnhoOWRoTlljYUdSTC13M2MySXlRZUVPN3Z5OThuZUVwS050cmk1LV9HTndjclNMMk82Z1ctLWlveGl5SlB6MEtjQ0diNVprVkFSQmRLeUNrcDV5azFnUHdZT0NjcU1JYXltZmsw?oc=5",
+      "newsBrief": "奇瑞年内海外销量超101.2万辆，显示海外业务规模继续扩大。企业口径的海外销量需与海关出口、KD组装和目的国终端注册分开，不用一个数字同时代表报关、批发与零售。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
+      "watchMetrics": [
+        "主要市场终端注册",
+        "出口与零售差",
+        "本地化产能与区域利润"
+      ],
+      "editorialPriority": 8,
+      "editorialGrade": "A"
+    },
+    {
+      "title": "日本八大车企10月全球产量约208万辆，同比下降5%",
+      "summary": "日本八大车企产量销量齐跌 汽车之家",
+      "source": "日本车企月度披露 / 公开报道",
+      "category": "汽车产业",
+      "url": "https://chejiahao.autohome.com.cn/info/27011849",
+      "publishedAt": "2026-12-01T02:56:09+00:00",
+      "publishedLabel": "昨日 10:56",
+      "isTop": false,
+      "whyItMatters": "八家同向下滑才是信号，但原因可能同时包括中国需求、美国库存、零部件和基数，不能用“标签失灵”一句概括。若后续中国零售与全球产量连续同比下降，才说明产品更新和产能利用率压力在扩大。",
+      "detailBody": "事实进展：据汽车之家最新公开报道，日本八大车企产量销量齐跌 汽车之家 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“日本八大车企产量销量齐跌”会不会改变业务结果。销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：日本八大车企产量销量齐跌 汽车之家。判断质量时同时看批零差、成交均价、库存天数和单车毛利。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据汽车之家及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "keyFacts": [
+        "信息来源为汽车之家，报道主题为“日本八大车企产量销量齐跌 - 汽车之家”。",
+        "日本八大车企产量销量齐跌 汽车之家",
+        "本条归入“汽车产业”栏目，发布时间为昨日 10:56。",
+        "这条新闻真正要看的不是标题，而是“日本八大车企产量销量齐跌”会不会改变业务结果。销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：日本八大车企产量销量齐跌 汽车之家。判断质量时同时看批零差、成交均价、库存天数和单车毛利。"
+      ],
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50N0JxZ1pjU2dpbm9paEtCRmw3R3B6elZ6YXpmX2ZRWmhBSmRJZ1d1SVUzMjVIQkc0Mkw2djZuazhjcmtIYWp3UlRQMkFmMnVUSkZpUUdWQ2FuTkk?oc=5",
+      "newsBrief": "日本八大车企月度披露汇总显示，10月全球产量约208万辆，同比下降约5%。该数字为多家企业汇总的全球生产口径，不能直接写成中国销量、零售或单一地区市占率。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
+      "watchMetrics": [
+        "中国终端零售",
+        "各公司全球产量",
+        "连续三月产能利用变化"
+      ],
+      "editorialPriority": 9,
+      "editorialGrade": "A"
+    },
+    {
+      "title": "Tesla 11月丹麦新车注册增40.5%",
+      "summary": "Tesla new registrations in Denmark rise 40.5% year-on-year in November Reuters",
+      "source": "丹麦新车注册数据 / Reuters",
+      "category": "汽车产业",
+      "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/",
+      "publishedAt": "2026-12-01T07:16:00+00:00",
+      "publishedLabel": "昨日 15:16",
+      "isTop": false,
+      "whyItMatters": "丹麦注册回升可以证明局部需求改善，却不足以说明Tesla在欧洲已全面反转。下一步要看德国、英国等主要市场是否同向，以及增长是否伴随更大促销。",
+      "detailBody": "事实进展：据Reuters最新公开报道，Tesla new registrations in Denmark rise 40.5% year-on-year in November Reuters 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：别急着顺着“Reuters报道：Tesla new registrations…”下结论，先看它通过哪条路径影响经营。先核对报道中的40.5%采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Tesla new registrations in Denmark rise 40.5% year-on-ye…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据Reuters及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "keyFacts": [
+        "信息来源为Reuters，报道主题为“Reuters报道：Tesla new registrations in Denmark rise 40.5% year-on-year in November”。",
+        "Tesla new registrations in Denmark rise 40.5% year-on-year in November Reuters",
+        "本条归入“汽车产业”栏目，发布时间为昨日 15:16。",
+        "别急着顺着“Reuters报道：Tesla new registrations…”下结论，先看它通过哪条路径影响经营。先核对报道中的40.5%采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Tesla new registrations in Denmark rise 40.5% year-on-ye…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
+      ],
+      "originalTitle": "Tesla new registrations in Denmark rise 40.5% year-on-year in November",
+      "originalSummary": "The report says that Tesla new registrations in Denmark rise 40,5% year-on-year in November Reuters. It presents the development as current reported information and does not treat market expectations as confirmed results. For companies and investors, the practical question is whether it changes demand, costs, supply chains, financing, compliance obligations, delivery schedules, or sustainable earnings. Readers should compare the report with later company announcements, regulatory filings, financial disclosures, independent industry statistics, customer responses, and operating data before reaching a firm conclusion about its lasting significance.",
+      "sourceTranslatedSummary": "Tesla new registrations in Denmark rise 40.5% year-on-year in November Reuters",
+      "translatedSummary": "报道指出，Tesla new registrations in Denmark rise 40.5% year-on-year in November Reuters。原文将其作为当前已报道的进展呈现，并未把市场预期视为已经确认的结果。对企业和投资者而言，实际问题在于它是否会改变需求、成本、供应链、融资、合规义务、交付进度或可持续盈利。在判断其长期意义并形成确定结论前，读者还应结合后续企业公告、监管文件、财务披露、独立行业统计、客户反馈和经营数据进行核验。",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWhfbW45N1JXTUdhSkF5SVk1aUY3dEpiN0NQSzlpcU91STBnNjROQUNqN3dxQVhNa3hKS0pfd3hXc1JmQjNrQUM0azJ1QTdaeXpoLWk1eERvVTYyUGNURTgyN2d4VmR4SmlsNTFyb2t4VUNtQ3N6c05EYnRvbmNQWk9pWnpiYl9Qdmh2MTFndWVzejNRWDBKWEpuOG83SUNmcjBvOXdrWQ?oc=5",
+      "newsBrief": "丹麦11月新车注册数据显示，Tesla注册量同比增长40.5%。该数据反映单一国家、单月的终端注册，不应与欧洲出口、工厂交付或全球销量混用。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
+      "watchMetrics": [
+        "欧洲主要市场注册",
+        "车型成交价与促销",
+        "连续三月市场份额"
+      ],
+      "editorialPriority": 6,
+      "editorialGrade": "B"
+    },
+    {
+      "title": "上汽大通称累计交付第1万辆无人车，应用场景比数量更关键",
+      "summary": "高端访谈丨第一万辆无人车交付，上汽大通押注的是怎样的未来？ 汽车之家",
+      "source": "上汽大通 / 汽车之家",
+      "category": "汽车产业",
+      "url": "https://chejiahao.autohome.com.cn/info/27013946?reply=reply",
+      "publishedAt": "2026-12-01T06:54:06+00:00",
+      "publishedLabel": "昨日 14:54",
+      "isTop": false,
+      "whyItMatters": "1万辆说明产品已走出演示阶段，但封闭园区、物流线路和公开道路的安全与商业难度完全不同。若付费客户、单车运营时长和重复订单没有同步增长，交付里程碑还不能证明商业模式成立。",
+      "detailBody": "事实进展：据汽车之家最新公开报道，高端访谈丨第一万辆无人车交付，上汽大通押注的是怎样的未来？ 汽车之家 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：对决策最有用的信息，是“高端访谈丨第一万辆无人车交付，上汽大通押注的是怎样的未来？”背后的约束条件。销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：高端访谈丨第一万辆无人车交付，上汽大通押注的是怎样的未来？ 汽车之家。判断质量时同时看批零差、成交均价、库存天数和单车毛利。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据汽车之家及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "keyFacts": [
+        "信息来源为汽车之家，报道主题为“高端访谈丨第一万辆无人车交付，上汽大通押注的是怎样的未来？ - 汽车之家”。",
+        "高端访谈丨第一万辆无人车交付，上汽大通押注的是怎样的未来？ 汽车之家",
+        "本条归入“汽车产业”栏目，发布时间为昨日 14:54。",
+        "对决策最有用的信息，是“高端访谈丨第一万辆无人车交付，上汽大通押注的是怎样的未来？”背后的约束条件。销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：高端访谈丨第一万辆无人车交付，上汽大通押注的是怎样的未来？ 汽车之家。判断质量时同时看批零差、成交均价、库存天数和单车毛利。"
+      ],
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fYnJGaG5wSmZtRHVYQTYwRUNYSWc5OFNocF83S01rNTBiLXJlR3duZGF1RG80NUsybFBQdk5jSGUtbXZtdHZOcEVJUVhkVnRhMk56YXN3cDYxanRCZVhHZUItVVR5R0F6WnFZ?oc=5",
+      "newsBrief": "上汽大通在公开访谈中称，无人车累计交付达到1万辆。现有公开材料尚未完整拆分车型、自动驾驶等级、客户数、实际投运与收入，不把“交付”直接写成无人运营或规模盈利。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
+      "watchMetrics": [
+        "分场景实际投运量",
+        "付费客户与重复订单",
+        "单车利用率与安全事件"
+      ],
+      "editorialPriority": 10,
+      "editorialGrade": "B"
+    },
+    {
+      "title": "韩国电动车政策在本地电池供应链与中国整车之间拉扯",
+      "summary": "一边拥抱中国电池，一边排斥中国整车，韩国电动汽车政策的两难 汽车之家",
+      "source": "韩国产业政策公开资料 / 公开报道",
+      "category": "汽车产业",
+      "url": "https://chejiahao.autohome.com.cn/info/27012283",
+      "publishedAt": "2026-12-01T03:40:43+00:00",
+      "publishedLabel": "昨日 11:40",
+      "isTop": false,
+      "whyItMatters": "矛盾在于产业链不能按整车国籍简单切开：本土电池企业依赖中国材料与市场，但整车竞争又推动更严的补贴和产地规则。若规则转向供应链追溯，影响将从进口车扩展到电芯和材料。",
+      "detailBody": "事实进展：据国内汽车综合最新公开报道，一边拥抱中国电池，一边排斥中国整车，韩国电动汽车政策的两难 汽车之家 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“一边拥抱中国电池，一边排斥中国整车，韩国电动汽车政策的两难”会不会改变业务结果。供应链变化首先影响BOM成本、交付连续性和资本占用；自研并不天然比外采更划算。报道给出的事实锚点是：一边拥抱中国电池，一边排斥中国整车，韩国电动汽车政策的两难 汽车之家。核对良率、产能利用率、替代验证周期和真实成本节省。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据国内汽车综合及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "keyFacts": [
+        "信息来源为国内汽车综合，报道主题为“一边拥抱中国电池，一边排斥中国整车，韩国电动汽车政策的两难 - 汽车之家”。",
+        "一边拥抱中国电池，一边排斥中国整车，韩国电动汽车政策的两难 汽车之家",
+        "本条归入“汽车产业”栏目，发布时间为昨日 11:40。",
+        "这条新闻真正要看的不是标题，而是“一边拥抱中国电池，一边排斥中国整车，韩国电动汽车政策的两难”会不会改变业务结果。供应链变化首先影响BOM成本、交付连续性和资本占用；自研并不天然比外采更划算。报道给出的事实锚点是：一边拥抱中国电池，一边排斥中国整车，韩国电动汽车政策的两难 汽车之家。核对良率、产能利用率、替代验证周期和真实成本节省。"
+      ],
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NNWRZempRTndOSXlTYWJ3Y19jYi1nY3lMRzhUaVNfN2VveVJxNElZNzhGY3FmdmZyVWtPT1dSOTdZWF8ya0xWUlJRaXlLNFRRSnFUdGY0Qy1oUWM?oc=5",
+      "newsBrief": "公开报道指出，韩国电动车政策同时面对两个目标：维持本土电池产业竞争力，并限制中国整车快速扩张。具体补贴、产地和供应链条件需以韩国政府正式文件为准，本条不把媒体解读写成已生效的新禁令。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
+      "watchMetrics": [
+        "正式补贴与产地条件",
+        "中国品牌韩国注册",
+        "韩国电池材料来源"
+      ],
+      "editorialPriority": 11,
+      "editorialGrade": "B"
     }
-  ]
+  ],
+  "editorialReview": {
+    "status": "passed",
+    "reviewedAt": "2026-12-02T08:27:49.277504+08:00",
+    "method": "shortlist quality, source, freshness and duplicate review"
+  }
 }
