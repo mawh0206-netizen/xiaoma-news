@@ -1,6 +1,14 @@
 {
   "issues": [
     {
+      "date": "2026-12-04",
+      "dateLabel": "2026年12月4日 星期五",
+      "issue": 136,
+      "statusLabel": "本次内容完成 · 08:01",
+      "storyCount": 45,
+      "insightTitle": "汽车智能化进入量产与成本验证，汽车规模扩张与单车利润重新校准"
+    },
+    {
       "date": "2026-12-03",
       "dateLabel": "2026年12月3日 星期四",
       "issue": 135,
