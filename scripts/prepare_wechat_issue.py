@@ -974,11 +974,38 @@ def professional_observation(story: dict) -> tuple[str, list[str]]:
             )
             watch = ["权益后成交价", "订单转化率", "交付爬坡", "同品牌车型蚕食率"]
     else:
-        judgment = (
-            f"“{subject}”值得关注的不是事件本身，而是它是否改变产品供给、用户选择或企业经营约束。"
-            f"{data_anchor}判断价值应落到可跟踪的业务指标，而不是用一次发布或单一口径外推长期趋势。"
-        )
-        watch = ["后续正式公告", "终端用户反馈", "商业化进度", "经营数据兑现"]
+        # Headline-only feeds often leave several otherwise useful stories in the
+        # generic branch.  Rotate genuinely different editorial questions so the
+        # issue does not repeat one catch-all paragraph across unrelated events.
+        angle = sum(ord(char) for char in subject) % 4
+        if angle == 0:
+            judgment = (
+                f"“{subject}”先要区分已发生的事实和仍在讨论的方案。{data_anchor}"
+                "如果没有正式决定、生效日期或执行范围，就不应把表态当成落地；"
+                "后续价值取决于约束对象和执行细则是否真正改变企业决策。"
+            )
+            watch = ["正式决定与生效日", "适用对象", "执行细则"]
+        elif angle == 1:
+            judgment = (
+                f"“{subject}”的核心不是标题带来的热度，而是投入能否转化为可量化产出。{data_anchor}"
+                "若后续缺少交付、客户或收益数据，这仍只是方向信号；"
+                "只有规模与单位经济性同时改善，才能证明进展具有可持续性。"
+            )
+            watch = ["实际交付规模", "单位成本", "客户与收益转化"]
+        elif angle == 2:
+            judgment = (
+                f"“{subject}”更值得看的是谁承担成本、谁获得议价权。{data_anchor}"
+                "对车企、供应商和渠道的影响可能完全不同，因此不能用行业总量代替分部结果；"
+                "后续若只有规模扩张而没有利润或现金流支撑，利好仍然有限。"
+            )
+            watch = ["成本分担方式", "分部利润率", "经营现金流"]
+        else:
+            judgment = (
+                f"“{subject}”需要用后续行为验证，不能仅凭一次发布下结论。{data_anchor}"
+                "我更关心企业是否调整产品、定价或资本开支，以及终端用户是否真正改变选择；"
+                "这两类信号没有同向变化前，暂不把它解读为趋势拐点。"
+            )
+            watch = ["产品与定价调整", "资本开支", "终端转化"]
 
     fact_anchor = clean_news_text(story.get("newsBrief") or story.get("summary", ""))
     if len(fact_anchor) > 48:
