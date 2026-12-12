@@ -1,319 +1,305 @@
 {
   "dateLabel": "2026年12月12日 星期六",
-  "statusLabel": "公众号选题完成 · 08:04",
+  "statusLabel": "编辑复核完成 · 08:00",
   "sources": [
-    "InsideEVs",
-    "Reuters",
-    "国内汽车综合",
-    "盖世汽车"
+    "BYD UK、海牙地区法院",
+    "Geely Auto Canada",
+    "Hyundai Motor Group",
+    "LiveWire SEC文件、Reuters",
+    "Reuters、Caliber",
+    "Rivian",
+    "Tesla、NBC Miami",
+    "Volkswagen Group",
+    "Volvo Cars、Reuters",
+    "一汽-大众、盖世汽车",
+    "美国国会文件、Reuters"
   ],
   "stories": [
     {
-      "title": "26年11月新能源汽车销量排行榜！零跑突破11万辆，小米月销5万+ - 爱咖号",
-      "summary": "26年11月新能源汽车销量排行榜！零跑突破11万辆，小米月销5万+ 爱咖号",
-      "source": "国内汽车综合",
+      "title": "Volvo Cars称财务状况仍在恶化，三季度自由现金流为-89亿瑞典克朗",
+      "summary": "Volvo Cars确认强化转型和成本削减。公司三季度收入669亿瑞典克朗，经调整经营亏损37亿瑞典克朗、对应EBIT利润率-5.6%，自由现金流-89亿瑞典克朗；截至11月的三个月交付同比下降17%，EX60量产爬坡仍有延误。",
+      "source": "Volvo Cars、Reuters",
       "category": "汽车产业",
-      "url": "https://aikahao.xcar.com.cn/item/3824877.html",
-      "publishedAt": "2026-12-11T02:25:45+00:00",
-      "publishedLabel": "昨日 10:25",
-      "isTop": false,
-      "whyItMatters": "判断：“26年11月新能源汽车销量排行榜！零跑突破11万辆…”提供了规模信号，但单一销量数字不足以判断经营质量。报道中的11万辆、5万、185万辆需要放回统计口径和时间周期中看，需要区分批发、零售、出口和库存转移，并观察增长是否依赖降价；只有份额提升与单车盈利同步，规模增长才具有可持续性。 事实锚点：近日，大家熟悉的乘联会，也是正式发布了2026年11月份的新能源汽车销量排行榜。在刚刚过去的11…。 验证重点：批发与零售差值、出口占比、成交均价、单车毛利。",
-      "detailBody": "事实进展：据国内汽车综合最新公开报道，26年11月新能源汽车销量排行榜！零跑突破11万辆，小米月销5万+ 爱咖号 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：别急着顺着“26年11月新能源汽车销量排行榜！零跑突破11万辆，小米月销5万+”下结论，先看它通过哪条路径影响经营。先核对报道中的11万辆、5万采用什么统计口径；销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：26年11月新能源汽车销量排行榜！零跑突破11万辆，小米月销5万+ 爱咖号。判断质量时同时看批零差、成交均价、库存天数和单车毛利。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据国内汽车综合及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "url": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
+      "publishedAt": "2026-12-12T00:47:49+08:00",
+      "publishedLabel": "内部审计",
+      "isTop": true,
+      "whyItMatters": "这不是一句“形势严峻”能概括的问题：销量、利润和现金流同时转弱，说明压力已从需求端传到生产与资金端。若EX60交付仍不能加速，继续裁员只能缓解费用，难以修复收入和现金回笼。",
+      "detailBody": "事实进展：Volvo Cars确认强化转型和成本削减。公司三季度收入669亿瑞典克朗，经调整经营亏损37亿瑞典克朗、对应EBIT利润率-5.6%，自由现金流-89亿瑞典克朗；截至11月的三个月交付同比下降17%，EX60量产爬坡仍有延误。\n小马观察：这不是一句“形势严峻”能概括的问题：销量、利润和现金流同时转弱，说明压力已从需求端传到生产与资金端。若EX60交付仍不能加速，继续裁员只能缓解费用，难以修复收入和现金回笼。\n后续验证：重点跟踪EX60周度交付与积压订单、汽车业务EBIT利润率、自由现金流。公开信息未披露的合同、成本和执行进度不作推测。",
       "keyFacts": [
-        "信息来源为国内汽车综合，报道主题为“26年11月新能源汽车销量排行榜！零跑突破11万辆，小米月销5万+ - 爱咖号”。",
-        "26年11月新能源汽车销量排行榜！零跑突破11万辆，小米月销5万+ 爱咖号",
-        "本条归入“汽车产业”栏目，发布时间为昨日 10:25。",
-        "别急着顺着“26年11月新能源汽车销量排行榜！零跑突破11万辆，小米月销5万+”下结论，先看它通过哪条路径影响经营。先核对报道中的11万辆、5万采用什么统计口径；销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：26年11月新能源汽车销量排行榜！零跑突破11万辆，小米月销5万+ 爱咖号。判断质量时同时看批零差、成交均价、库存天数和单车毛利。"
+        "Volvo Cars确认强化转型和成本削减。公司三季度收入669亿瑞典克朗，经调整经营亏损37亿瑞典克朗、对应EBIT利润率-5.6%，自由现金流-89亿瑞典克朗；截至11月的三个月交付同比下降17%，EX60量产爬坡仍有延误。",
+        "这不是一句“形势严峻”能概括的问题：销量、利润和现金流同时转弱，说明压力已从需求端传到生产与资金端。若EX60交付仍不能加速，继续裁员只能缓解费用，难以修复收入和现金回笼。"
       ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOekFVZGRCQ2VEeHlzQ1VEakR6QW9IZUNGX05mSEtMc2hWN2hSdE5Nem9GLUU0bDFmMDVNYkkzTE9XU05rdzZKMWd3WXA2RG9ySEVTUUdiTHY?oc=5",
-      "newsBrief": "近日，大家熟悉的乘联会，也是正式发布了2026年11月份的新能源汽车销量排行榜。在刚刚过去的11月份，国内新能源汽车市场的销量再次出现大幅度上升，累计月销量预计将达到185万辆。而在11月份，新能源汽车累计销量过万的车企也是达到23家，相比10月份再次提升1家，足以证明国内新能源汽车市场的火热程度。接下来，我们就根据这份具体的新能源汽车销量排行榜，来跟大家一起来聊聊。 首先在整个国内新能源汽车市场中，咱们得自主品牌表现依旧是最亮眼，稳居销量排行榜的第一梯队。大家熟悉的比亚迪品牌，11月份的累计销量也是达到49万辆，并且有望在接下来突破50万辆大关，表现可谓是相当优异。不得不说，比亚迪已经是稳居新能源汽车市场的销量一哥位置。吉利的表现也很不错，新能源车型的月销量也是再次超过20万辆，稳居排行榜第二名。最关键的是，",
-      "newsBriefSource": "原文页面摘要",
+      "aggregatorUrl": "https://www.reuters.com/world/china/volvo-cars-critical-situation-summons-staff-meeting-gp-reports-citing-company-2026-12-11/",
+      "newsBrief": "Volvo Cars确认强化转型和成本削减。公司三季度收入669亿瑞典克朗，经调整经营亏损37亿瑞典克朗、对应EBIT利润率-5.6%，自由现金流-89亿瑞典克朗；截至11月的三个月交付同比下降17%，EX60量产爬坡仍有延误。",
+      "newsBriefSource": "Volvo Cars、Reuters及原始披露",
       "watchMetrics": [
-        "批发与零售差值",
-        "出口占比",
-        "成交均价",
-        "单车毛利"
-      ]
+        "EX60周度交付与积压订单",
+        "汽车业务EBIT利润率",
+        "自由现金流"
+      ],
+      "editorialGrade": "S",
+      "editorialPriority": 1
     },
     {
-      "title": "总量承压之下，新能源占比超六成，充电枪正连向未来|中国汽车工业协会|新能源汽车|纯电车型|中国品牌_新浪新闻 - 新浪网",
-      "summary": "总量承压之下，新能源占比超六成，充电枪正连向未来|中国汽车工业协会|新能源汽车|纯电车型|中国品牌_新浪新闻 新浪网",
-      "source": "国内汽车综合",
-      "category": "汽车产业",
-      "url": "https://www.sina.cn/news/detail/5374936261858030.html",
-      "publishedAt": "2026-12-11T05:48:00+00:00",
-      "publishedLabel": "昨日 13:48",
-      "isTop": false,
-      "whyItMatters": "判断：“总量承压之下，新能源占比超六成，充电枪正连向未来|…”需要先判断是需求收缩还是统计口径与高基数造成的表观下降。报道中的达205万辆、317.2万辆、309万辆需要放回统计口径和时间周期中看，若零售、上险和经销商库存同步恶化，才说明终端压力真实存在；若主要由批发节奏变化驱动，则不宜直接外推全年市场。 事实锚点：【11月份新能源汽车销量达205万辆 纯电车型领跑】12月10日，中国汽车工业协会（以下简称“中…。 验证重点：终端上险量、批零差、库存预警指数、价格折扣。",
-      "detailBody": "事实进展：据国内汽车综合最新公开报道，总量承压之下，新能源占比超六成，充电枪正连向未来|中国汽车工业协会|新能源汽车|纯电车型|中国品牌_新浪新闻 新浪网 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：别急着顺着“总量承压之下，新能源占比超六成，充电枪正连向未来|中国汽车工业协会…”下结论，先看它通过哪条路径影响经营。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：总量承压之下，新能源占比超六成，充电枪正连向未来|中国汽车工业协会|新能源汽车|纯电车型|中国品牌_新浪新闻 新…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据国内汽车综合及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为国内汽车综合，报道主题为“总量承压之下，新能源占比超六成，充电枪正连向未来|中国汽车工业协会|新能源汽车|纯电车型|中国品牌_新浪新闻 - 新浪网”。",
-        "总量承压之下，新能源占比超六成，充电枪正连向未来|中国汽车工业协会|新能源汽车|纯电车型|中国品牌_新浪新闻 新浪网",
-        "本条归入“汽车产业”栏目，发布时间为昨日 13:48。",
-        "别急着顺着“总量承压之下，新能源占比超六成，充电枪正连向未来|中国汽车工业协会…”下结论，先看它通过哪条路径影响经营。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：总量承压之下，新能源占比超六成，充电枪正连向未来|中国汽车工业协会|新能源汽车|纯电车型|中国品牌_新浪新闻 新…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zMExkQjAzQ0dJNXpNdlI3WFVid0VibE9OQnZxYVFNZjJBQ3ZHNmNVMWhTZkNwdzF0UmFTaTJvSlFsQ0NBVmtiQXcwTDJCVlBhRVk5US05M2RCNEk3dkZoLU5Gdw?oc=5",
-      "newsBrief": "【11月份新能源汽车销量达205万辆 纯电车型领跑】12月10日，中国汽车工业协会（以下简称“中汽协”）发布数据显示，11月份，我国汽车产量和销量分别为317.2万辆和309万辆，环比分别增长3.6%和2.5%，同比分别下降10.2%和9.9%。其中，新能源汽车销量达205万辆，同比增长12.5%，占汽车新车总销量的66.4%。 临近年末，车企抢抓政策窗口期，产销较上月回升，国内市场仍面临同比压力。细看11月份数据，新能源乘用车国内销量环比恢复较快，纯电动汽车是新能源汽车销量增长的主要来源，中国品牌乘用车份额升至八成。几个变化叠加，勾勒出车市在总量承压之下的结构调整。http://t.cn/AXHrMAf2",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "终端上险量",
-        "批零差",
-        "库存预警指数",
-        "价格折扣"
-      ]
-    },
-    {
-      "title": "中国汽车大盘已定：国内2000万辆 出口1000万辆丨汽势播报 - 凤凰网",
-      "summary": "中国汽车大盘已定：国内2000万辆 出口1000万辆丨汽势播报 凤凰网",
-      "source": "国内汽车综合",
-      "category": "汽车产业",
-      "url": "https://auto.ifeng.com/c/8ylbLrPTTXh",
-      "publishedAt": "2026-12-11T03:23:26+00:00",
-      "publishedLabel": "昨日 11:23",
-      "isTop": false,
-      "whyItMatters": "判断：“中国汽车大盘已定：国内2000万辆 出口1000万…”显示中国汽车的增长空间正进一步转向海外，但出口量不等于海外零售。报道中的2000万辆、1000万辆、317.2万辆需要放回统计口径和时间周期中看，需要拆分整车实际注册、渠道库存和区域价格，并核对关税、本地化生产与售后网络能否支撑持续扩张。 事实锚点：临近年末，车企趁着政策窗口期冲刺，推动车市温和翘尾，产销连续四个月实现环比增长。但与去年同期相比…。 验证重点：海外终端注册量、出口与零售差、区域单车利润、本地化产能。",
-      "detailBody": "事实进展：据国内汽车综合最新公开报道，中国汽车大盘已定：国内2000万辆 出口1000万辆丨汽势播报 凤凰网 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：对决策最有用的信息，是“中国汽车大盘已定：国内2000万辆 出口1000万辆丨汽势播报”背后的约束条件。先核对报道中的2000万辆、1000万辆采用什么统计口径；销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：中国汽车大盘已定：国内2000万辆 出口1000万辆丨汽势播报 凤凰网。判断质量时同时看批零差、成交均价、库存天数和单车毛利。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据国内汽车综合及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为国内汽车综合，报道主题为“中国汽车大盘已定：国内2000万辆 出口1000万辆丨汽势播报 - 凤凰网”。",
-        "中国汽车大盘已定：国内2000万辆 出口1000万辆丨汽势播报 凤凰网",
-        "本条归入“汽车产业”栏目，发布时间为昨日 11:23。",
-        "对决策最有用的信息，是“中国汽车大盘已定：国内2000万辆 出口1000万辆丨汽势播报”背后的约束条件。先核对报道中的2000万辆、1000万辆采用什么统计口径；销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：中国汽车大盘已定：国内2000万辆 出口1000万辆丨汽势播报 凤凰网。判断质量时同时看批零差、成交均价、库存天数和单车毛利。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03bTNmbDhGdmluVjdiZDktYVBRUU03VldlT2R5eUhITnRDaVBSTjAwWjVhUVkta1pSZVlNeUVFRWI4UFZId1ltUXJoWl8?oc=5",
-      "newsBrief": "临近年末，车企趁着政策窗口期冲刺，推动车市温和翘尾，产销连续四个月实现环比增长。但与去年同期相比，车市尚未走出需求疲软基本面，仍然呈现下降趋势。 据中汽协12月10日发布的产销数据，11月，汽车产销分别完成317.2万辆和309万辆，环比分别增长3.6%和2.5%，同比分别下降10.2%和9.9%。1-11月，汽车产销分别完成2949万辆和2937.6万辆，同比均下降5.6%。 出口撑起车市大盘，内需温和回暖，但尚未走出承压区间。中汽协指出，出口延续快速增长态势，连续6个月保持在100万辆以上，年度累计出口量突破1000万辆，企业在本地化KD生产布局方面也见到了成效；国内市场继续承压，今年以来在长周期和短周期因素共同交织影响下，出现连续下降，内销连续8个月降幅超过20%。",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "海外终端注册量",
-        "出口与零售差",
-        "区域单车利润",
-        "本地化产能"
-      ]
-    },
-    {
-      "title": "美国BIS新规，为何智驾芯片“先慌了”？ - 盖世汽车社区",
-      "summary": "美国BIS新规，为何智驾芯片“先慌了”？ 盖世汽车社区",
-      "source": "盖世汽车",
-      "category": "汽车产业",
-      "url": "https://i.gasgoo.com/news/70480719.html",
-      "publishedAt": "2026-12-10T23:05:14+00:00",
-      "publishedLabel": "昨日 07:05",
-      "isTop": false,
-      "whyItMatters": "判断：“美国BIS新规，为何智驾芯片“先慌了”？”显示中国汽车的增长空间正进一步转向海外，但出口量不等于海外零售。需要拆分整车实际注册、渠道库存和区域价格，并核对关税、本地化生产与售后网络能否支撑持续扩张。 事实锚点：从管控范围来看，这是一项针对全球半导体产业链的普遍性限制。但耐人寻味的是，最先绷紧神经的，反而是…。 验证重点：海外终端注册量、出口与零售差、区域单车利润、本地化产能。",
-      "detailBody": "事实进展：据盖世汽车最新公开报道，美国BIS新规，为何智驾芯片“先慌了”？ 盖世汽车社区 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“美国BIS新规，为何智驾芯片“先慌了”？”会不会改变业务结果。智能化价值不在功能演示，而在能否安全量产、被用户持续使用，并把单车成本转成收入或溢价。报道给出的事实锚点是：美国BIS新规，为何智驾芯片“先慌了”？ 盖世汽车社区。后续看车型定点、装车量、用户使用率、接管数据和硬件成本。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据盖世汽车及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为盖世汽车，报道主题为“美国BIS新规，为何智驾芯片“先慌了”？ - 盖世汽车社区”。",
-        "美国BIS新规，为何智驾芯片“先慌了”？ 盖世汽车社区",
-        "本条归入“汽车产业”栏目，发布时间为昨日 07:05。",
-        "这条新闻真正要看的不是标题，而是“美国BIS新规，为何智驾芯片“先慌了”？”会不会改变业务结果。智能化价值不在功能演示，而在能否安全量产、被用户持续使用，并把单车成本转成收入或溢价。报道给出的事实锚点是：美国BIS新规，为何智驾芯片“先慌了”？ 盖世汽车社区。后续看车型定点、装车量、用户使用率、接管数据和硬件成本。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92eE0zLWduLW9PSi1ldFQyeUpTdmo5OHZDakR1RDVqQXFHcFpvcXFhLXVRUzdmSlg1NWtoWmxsanZ5YU0tS0pIQ0FIVXVvTWM4?oc=5",
-      "newsBrief": "从管控范围来看，这是一项针对全球半导体产业链的普遍性限制。但耐人寻味的是，最先绷紧神经的，反而是智能驾驶芯片。 这一反常现象的根源，在于新规的一项关键调整：收紧了先进芯片制造环节的审查要求，取消了部分此前允许晶圆代工厂通过技术参数核验来满足监管要求的合规途径。 据外媒报道，台积电已正式通知中国大陆芯片设计企业，16纳米及以下先进制程订单暂停，除非客户拿到美国出口许可证。另外，三星电子也暂停了向中国大陆客户交付特定芯片产品，正在向美国商务部申请出口许可。",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "海外终端注册量",
-        "出口与零售差",
-        "区域单车利润",
-        "本地化产能"
-      ]
-    },
-    {
-      "title": "一汽-大众ID. AURA T6登顶11月合资新能源零售销量榜 - 盖世汽车社区",
-      "summary": "一汽-大众ID. AURA T6登顶11月合资新能源零售销量榜 盖世汽车社区",
-      "source": "盖世汽车",
-      "category": "汽车产业",
-      "url": "https://i.gasgoo.com/news/70480739.html",
-      "publishedAt": "2026-12-10T23:00:18+00:00",
-      "publishedLabel": "昨日 07:00",
-      "isTop": false,
-      "whyItMatters": "判断：“一汽-大众ID. AURA T6登顶11月合资新能…”提供了规模信号，但单一销量数字不足以判断经营质量。报道中的010辆、12.99万、16.69万元需要放回统计口径和时间周期中看，需要区分批发、零售、出口和库存转移，并观察增长是否依赖降价；只有份额提升与单车盈利同步，规模增长才具有可持续性。 事实锚点：12月11日，盖世汽车获悉，据一汽-大众公布的全国乘用车零售销量数据，ID. AURA T6 1…。 验证重点：批发与零售差值、出口占比、成交均价、单车毛利。",
-      "detailBody": "事实进展：据盖世汽车最新公开报道，一汽-大众ID. AURA T6登顶11月合资新能源零售销量榜 盖世汽车社区 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“一汽-大众ID. AURA T6登顶11月合资新能源零售销量榜”放进经营里看，关键不在声量，而在结果能否兑现。销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：一汽-大众ID. AURA T6登顶11月合资新能源零售销量榜 盖世汽车社区。判断质量时同时看批零差、成交均价、库存天数和单车毛利。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据盖世汽车及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为盖世汽车，报道主题为“一汽-大众ID. AURA T6登顶11月合资新能源零售销量榜 - 盖世汽车社区”。",
-        "一汽-大众ID. AURA T6登顶11月合资新能源零售销量榜 盖世汽车社区",
-        "本条归入“汽车产业”栏目，发布时间为昨日 07:00。",
-        "把“一汽-大众ID. AURA T6登顶11月合资新能源零售销量榜”放进经营里看，关键不在声量，而在结果能否兑现。销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：一汽-大众ID. AURA T6登顶11月合资新能源零售销量榜 盖世汽车社区。判断质量时同时看批零差、成交均价、库存天数和单车毛利。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ja09LaVpPS2ZrVXdQWlBySUJ3MHBJLVZoVXQ0WHl4aFhId1BCQURsTlJ5bzdSWE9uTjRyZFRlQjlDdFhadEhESzdFVmh3dC1Y?oc=5",
-      "newsBrief": "12月11日，盖世汽车获悉，据一汽-大众公布的全国乘用车零售销量数据，ID. AURA T6 11月零售销量达11,010辆，位居合资品牌新能源车型零售销量首位，同时拿下合资纯电SUV、合资中型SUV两项销量冠军。 ID. AURA T6于今年9月20日上市，售价区间为12.99万—16.69万元，首销月锁单33,022辆，10月交付12,032辆，并于11月27日完成第20,000辆交付。 作为一汽-大众智电2.0时代的首款产品，ID. AURA T6也是大众集中落地中国本土智能化技术的一款战略车型。",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "批发与零售差值",
-        "出口占比",
-        "成交均价",
-        "单车毛利"
-      ]
-    },
-    {
-      "title": "西井科技42台智能车辆投运，首次成建制进入上海港 - 盖世汽车社区",
-      "summary": "西井科技42台智能车辆投运，首次成建制进入上海港 盖世汽车社区",
-      "source": "盖世汽车",
-      "category": "汽车产业",
-      "url": "https://i.gasgoo.com/news/70480742.html",
-      "publishedAt": "2026-12-10T23:03:53+00:00",
-      "publishedLabel": "昨日 07:03",
-      "isTop": false,
-      "whyItMatters": "判断：“西井科技42台智能车辆投运，首次成建制进入上海港”的判断重点应从功能清单转向可规模化交付。报道中的42台需要放回统计口径和时间周期中看，智能驾驶或车载AI只有在量产车型覆盖、用户使用频次、安全表现和单车成本之间形成闭环，才会从营销卖点变成持续收入或品牌溢价。 事实锚点：盖世汽车讯 12月10日，上海港第三座自动化集装箱码头——小洋山北作业区西段-I码头正式投产，西…。 验证重点：量产定点与SOP、装车量、用户使用率、单车硬件与算力成本。",
-      "detailBody": "事实进展：据盖世汽车最新公开报道，西井科技42台智能车辆投运，首次成建制进入上海港 盖世汽车社区 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：对决策最有用的信息，是“西井科技42台智能车辆投运，首次成建制进入上海港”背后的约束条件。先核对报道中的42台采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：西井科技42台智能车辆投运，首次成建制进入上海港 盖世汽车社区。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据盖世汽车及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为盖世汽车，报道主题为“西井科技42台智能车辆投运，首次成建制进入上海港 - 盖世汽车社区”。",
-        "西井科技42台智能车辆投运，首次成建制进入上海港 盖世汽车社区",
-        "本条归入“汽车产业”栏目，发布时间为昨日 07:03。",
-        "对决策最有用的信息，是“西井科技42台智能车辆投运，首次成建制进入上海港”背后的约束条件。先核对报道中的42台采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：西井科技42台智能车辆投运，首次成建制进入上海港 盖世汽车社区。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LRXcyTFlOeWFYT2o4Q1J2Y0tRYi1vQnc2YmhfTFo1TWpQSG9ZMDIyR2ZBSFFhNWYwRWZDTDRlYWI4WmxFNldSMmVXSEQybTV5?oc=5",
-      "newsBrief": "盖世汽车讯 12月10日，上海港第三座自动化集装箱码头——小洋山北作业区西段-I码头正式投产，西井科技提供的42台智能车辆同步投入运行。这也是西井科技混合智能车队首次以成建制方式进入上海港生产系统。 不同于单一车型的无人运输方案，此次西井科技采用两类车型组合部署，分别承担场内运输和跨港区转运任务。 其中，无人驾驶重载水平运输车Q-Chassis负责码头内部集装箱运输，无需铺设磁钉即可部署，并可与自动化岸桥、轨道吊等设备协同作业；可升级智能网联新能源重卡E-Truck则负责洋山一期传统码头与北区自动化码头之间的集装箱转运。",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "量产定点与SOP",
-        "装车量",
-        "用户使用率",
-        "单车硬件与算力成本"
-      ]
-    },
-    {
-      "title": "飞行汽车也到了拼供应链的时候，一汽旗翼同日签下宁德时代和竹蜻蜓-汽车资讯 - 盖世汽车社区",
-      "summary": "飞行汽车也到了拼供应链的时候，一汽旗翼同日签下宁德时代和竹蜻蜓-汽车资讯 盖世汽车社区",
-      "source": "盖世汽车",
-      "category": "汽车产业",
-      "url": "https://i.gasgoo.com/news/70480804.html",
-      "publishedAt": "2026-12-11T04:36:24+00:00",
-      "publishedLabel": "昨日 12:36",
-      "isTop": false,
-      "whyItMatters": "判断：“飞行汽车也到了拼供应链的时候，一汽旗翼同日签下宁德…”首先影响的不是传播声量，而是BOM成本、供应连续性和合规路径。企业需要判断变化是一次性扰动还是会迫使供应商本地化，并评估替代件验证周期是否会拖慢车型交付。 事实锚点：盖世汽车讯 12月9日，第十六届中国国际航空航天博览会期间，中国一汽低空业务主体旗翼科技（深圳）…。 验证重点：BOM成本变化、替代供应商验证周期、客户集中度、交付周期。",
-      "detailBody": "事实进展：据盖世汽车最新公开报道，飞行汽车也到了拼供应链的时候，一汽旗翼同日签下宁德时代和竹蜻蜓-汽车资讯 盖世汽车社区 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：别急着顺着“飞行汽车也到了拼供应链的时候，一汽旗翼同日签下宁德时代和竹蜻蜓-汽…”下结论，先看它通过哪条路径影响经营。供应链变化首先影响BOM成本、交付连续性和资本占用；自研并不天然比外采更划算。报道给出的事实锚点是：飞行汽车也到了拼供应链的时候，一汽旗翼同日签下宁德时代和竹蜻蜓-汽车资讯 盖世汽车社区。核对良率、产能利用率、替代验证周期和真实成本节省。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据盖世汽车及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为盖世汽车，报道主题为“飞行汽车也到了拼供应链的时候，一汽旗翼同日签下宁德时代和竹蜻蜓-汽车资讯 - 盖世汽车社区”。",
-        "飞行汽车也到了拼供应链的时候，一汽旗翼同日签下宁德时代和竹蜻蜓-汽车资讯 盖世汽车社区",
-        "本条归入“汽车产业”栏目，发布时间为昨日 12:36。",
-        "别急着顺着“飞行汽车也到了拼供应链的时候，一汽旗翼同日签下宁德时代和竹蜻蜓-汽…”下结论，先看它通过哪条路径影响经营。供应链变化首先影响BOM成本、交付连续性和资本占用；自研并不天然比外采更划算。报道给出的事实锚点是：飞行汽车也到了拼供应链的时候，一汽旗翼同日签下宁德时代和竹蜻蜓-汽车资讯 盖世汽车社区。核对良率、产能利用率、替代验证周期和真实成本节省。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VZnVNRGZXTEYxUWpPMlpwZGU2bmoyNy1vY3R1b005bEd4bk9PMXNmSVA0X1JMSk4wOFExNmdTemJNd3RQaExLZWdUY1RkMGRx?oc=5",
-      "newsBrief": "盖世汽车讯 12月9日，第十六届中国国际航空航天博览会期间，中国一汽低空业务主体旗翼科技（深圳）有限公司分别与宁德时代、景德镇竹蜻蜓航空科技有限责任公司签署战略合作协议。三方给出的同一句话是，要一起找低空装备规模化商用的可行路径。 本届航展是旗翼科技第一次参展，摆上展台的是“红旗天辇1号”。这是一款4座级有人驾驶电动垂直起降飞行器，采用平台化、模块化总体架构。该机型于2025年启动研发，2026年3月底拿到民航局科研类特许飞行许可，5月完成带保护首飞，近期通过产品型号初步设计审查（PDR）。 按协议，旗翼科技与宁德时代的合作分三块：eVTOL动力电池产品技术、低空经济生态运营、资本发展协同。宁德时代拿得出手的是航空级电池。8月，其为载人版eVTOL研发的350Wh/kg方壳电芯电池系统通过两颗相邻电芯热失控不扩",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "BOM成本变化",
-        "替代供应商验证周期",
-        "客户集中度",
-        "交付周期"
-      ]
-    },
-    {
-      "title": "汽车行业：中国汽车销量（11月）：日本车企反弹取决于新车型投放 - Moomoo",
-      "summary": "汽车行业：中国汽车销量（11月）：日本车企反弹取决于新车型投放 Moomoo",
-      "source": "国内汽车综合",
-      "category": "汽车产业",
-      "url": "https://www.moomoo.com/hans/news/post/1007348372",
-      "publishedAt": "2026-12-10T19:47:47+00:00",
-      "publishedLabel": "昨日 03:47",
-      "isTop": false,
-      "whyItMatters": "判断：“汽车行业：中国汽车销量（11月）：日本车企反弹取决…”提供了规模信号，但单一销量数字不足以判断经营质量。需要区分批发、零售、出口和库存转移，并观察增长是否依赖降价；只有份额提升与单车盈利同步，规模增长才具有可持续性。 事实锚点：公开报道显示，汽车行业：中国汽车销量（11月）：日本车企反弹取决于新车型投放。当前能够确认的信息…。 验证重点：批发与零售差值、出口占比、成交均价、单车毛利。",
-      "detailBody": "事实进展：据国内汽车综合最新公开报道，汽车行业：中国汽车销量（11月）：日本车企反弹取决于新车型投放 Moomoo 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“汽车行业：中国汽车销量（11月）：日本车企反弹取决于新车型投放”会不会改变业务结果。销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：汽车行业：中国汽车销量（11月）：日本车企反弹取决于新车型投放 Moomoo。判断质量时同时看批零差、成交均价、库存天数和单车毛利。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据国内汽车综合及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为国内汽车综合，报道主题为“汽车行业：中国汽车销量（11月）：日本车企反弹取决于新车型投放 - Moomoo”。",
-        "汽车行业：中国汽车销量（11月）：日本车企反弹取决于新车型投放 Moomoo",
-        "本条归入“汽车产业”栏目，发布时间为昨日 03:47。",
-        "这条新闻真正要看的不是标题，而是“汽车行业：中国汽车销量（11月）：日本车企反弹取决于新车型投放”会不会改变业务结果。销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：汽车行业：中国汽车销量（11月）：日本车企反弹取决于新车型投放 Moomoo。判断质量时同时看批零差、成交均价、库存天数和单车毛利。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xbTMyYzdmQnpLWXlJXzVnVWFIazN2bER4MjExM2d0ekNvcDBMLXdob3czbGQwOHY1MXNOaFI1cVdxNWxPRkh5cUY4ajc0S0NNTGlWb3BCRGZhSTdr?oc=5",
-      "newsBrief": "公开报道显示，汽车行业：中国汽车销量（11月）：日本车企反弹取决于新车型投放。当前能够确认的信息主要来自报道标题及已公开数据；具体统计口径、适用范围和后续进展，仍需以企业公告、监管披露或原媒体更新为准。",
-      "newsBriefSource": "公开标题与已披露信息",
-      "watchMetrics": [
-        "批发与零售差值",
-        "出口占比",
-        "成交均价",
-        "单车毛利"
-      ]
-    },
-    {
-      "title": "Reuters报道：EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears",
-      "summary": "EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears Reuters",
-      "source": "Reuters",
-      "category": "汽车产业",
-      "url": "https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/",
-      "publishedAt": "2026-12-11T11:12:05+00:00",
-      "publishedLabel": "昨日 19:12",
-      "isTop": false,
-      "whyItMatters": "判断：“Reuters报道：EXCLUSIVE: Euro…”需要用后续行为验证，不能仅凭一次发布下结论。我更关心企业是否调整产品、定价或资本开支，以及终端用户是否真正改变选择；这两类信号没有同向变化前，暂不把它解读为趋势拐点。 事实锚点：公开报道显示，Reuters报道：EXCLUSIVE: Europeans split on T…。 验证重点：产品与定价调整、资本开支、终端转化。",
-      "detailBody": "事实进展：据Reuters最新公开报道，EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears Reuters 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：别急着顺着“Reuters报道：EXCLUSIVE: Europeans sp…”下结论，先看它通过哪条路径影响经营。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：EXCLUSIVE: Europeans split on Tesla's self-driving tech …。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据Reuters及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为Reuters，报道主题为“Reuters报道：EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears”。",
-        "EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears Reuters",
-        "本条归入“汽车产业”栏目，发布时间为昨日 19:12。",
-        "别急着顺着“Reuters报道：EXCLUSIVE: Europeans sp…”下结论，先看它通过哪条路径影响经营。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：EXCLUSIVE: Europeans split on Tesla's self-driving tech …。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
-      ],
-      "originalTitle": "EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears",
-      "originalSummary": "The report says that EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears Reuters. It presents the development as current reported information and does not treat market expectations as confirmed results. For companies and investors, the practical question is whether it changes demand, costs, supply chains, financing, compliance obligations, delivery schedules, or sustainable earnings. Readers should compare the report with later company announcements, regulatory filings, financial disclosures, independent industry statistics, customer responses, and operating data before reaching a firm conclusion about its lasting significance.",
-      "sourceTranslatedSummary": "EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears Reuters",
-      "translatedSummary": "报道指出，EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears Reuters。原文将其作为当前已报道的进展呈现，并未把市场预期视为已经确认的结果。对企业和投资者而言，实际问题在于它是否会改变需求、成本、供应链、融资、合规义务、交付进度或可持续盈利。在判断其长期意义并形成确定结论前，读者还应结合后续企业公告、监管文件、财务披露、独立行业统计、客户反馈和经营数据进行核验。",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNU11RmpmeFRWdVRjbHR2VFVlNmE3X2tjQnA2WHZ1VzN2ZVUxelVNcEFteDVTaU9YcUtWLTlzRzRLdEJjTnFCYldOeFNuMW5vS3Mwb0JVa29EbEF2REoxOXdEYkZwa3Ytdkg3OHpvaldCVWJpd25mVkxMcEo1bWpBNk1ydG50ZjR5cVRhd2hmTjJxLUFPUE1fZzFtZ0J3Yk1ZMEZpWUwyNU9EN3haWXVRdEZtU3ZKV2xxOE1VTQ?oc=5",
-      "newsBrief": "公开报道显示，Reuters报道：EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears。当前能够确认的信息主要来自报道标题及已公开数据；具体统计口径、适用范围和后续进展，仍需以企业公告、监管披露或原媒体更新为准。",
-      "newsBriefSource": "公开标题与已披露信息",
-      "watchMetrics": [
-        "产品与定价调整",
-        "资本开支",
-        "终端转化"
-      ]
-    },
-    {
-      "title": "InsideEVs报道：Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom - InsideEVs",
-      "summary": "Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom InsideEVs",
-      "source": "InsideEVs",
-      "category": "汽车产业",
-      "url": "https://insideevs.com/news/817587/ford-fathom-next-generation-hands-free-blue-cruise/",
-      "publishedAt": "2026-12-11T07:00:48+00:00",
-      "publishedLabel": "昨日 15:00",
-      "isTop": false,
-      "whyItMatters": "判断：“InsideEVs报道：Ford's Next-G…”的判断重点应从功能清单转向可规模化交付。智能驾驶或车载AI只有在量产车型覆盖、用户使用频次、安全表现和单车成本之间形成闭环，才会从营销卖点变成持续收入或品牌溢价。 事实锚点：公开报道显示，InsideEVs报道：Ford's Next-Generation Hands-…。 验证重点：量产定点与SOP、装车量、用户使用率、单车硬件与算力成本。",
-      "detailBody": "事实进展：据InsideEVs最新公开报道，Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom InsideEVs 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“InsideEVs报道：Ford's Next-Generatio…”放进经营里看，关键不在声量，而在结果能否兑现。智能化价值不在功能演示，而在能否安全量产、被用户持续使用，并把单车成本转成收入或溢价。报道给出的事实锚点是：Ford's Next-Generation Hands-Free System Could Take On T…。后续看车型定点、装车量、用户使用率、接管数据和硬件成本。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据InsideEVs及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为InsideEVs，报道主题为“InsideEVs报道：Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom - InsideEVs”。",
-        "Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom InsideEVs",
-        "本条归入“汽车产业”栏目，发布时间为昨日 15:00。",
-        "把“InsideEVs报道：Ford's Next-Generatio…”放进经营里看，关键不在声量，而在结果能否兑现。智能化价值不在功能演示，而在能否安全量产、被用户持续使用，并把单车成本转成收入或溢价。报道给出的事实锚点是：Ford's Next-Generation Hands-Free System Could Take On T…。后续看车型定点、装车量、用户使用率、接管数据和硬件成本。"
-      ],
-      "originalTitle": "Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom - InsideEVs",
-      "originalSummary": "The report says that Ford's Next-Generation Hands-Free System Could Take On Tesla FSD, It Starts With The Fathom InsideEVs. It presents the development as current reported information and does not treat market expectations as confirmed results. For companies and investors, the practical question is whether it changes demand, costs, supply chains, financing, compliance obligations, delivery schedules, or sustainable earnings. Readers should compare the report with later company announcements, regulatory filings, financial disclosures, independent industry statistics, customer responses, and operating data before reaching a firm conclusion about its lasting significance.",
-      "sourceTranslatedSummary": "Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom InsideEVs",
-      "translatedSummary": "报道指出，Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom InsideEVs。原文将其作为当前已报道的进展呈现，并未把市场预期视为已经确认的结果。对企业和投资者而言，实际问题在于它是否会改变需求、成本、供应链、融资、合规义务、交付进度或可持续盈利。在判断其长期意义并形成确定结论前，读者还应结合后续企业公告、监管文件、财务披露、独立行业统计、客户反馈和经营数据进行核验。",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTUFZbHN1ZHdDd19uLV9BSFZJellYdWd3RktQLXoyUUh1OEFWQ283cXBZUUxSN3UtM2tsUmFKbzMyV1pTbE5ERmVHRlJTT2pITVZQZkdCTkJIb1pZUGVBd29hZ3owNDZ4MGxUdzFNbXpsaHdfbURQbm95dTcxaEtlQ0V1R2dEdkNacEhvUFdn?oc=5",
-      "newsBrief": "公开报道显示，InsideEVs报道：Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom。当前能够确认的信息主要来自报道标题及已公开数据；具体统计口径、适用范围和后续进展，仍需以企业公告、监管披露或原媒体更新为准。",
-      "newsBriefSource": "公开标题与已披露信息",
-      "watchMetrics": [
-        "量产定点与SOP",
-        "装车量",
-        "用户使用率",
-        "单车硬件与算力成本"
-      ]
-    },
-    {
-      "title": "Reuters报道：Republican senator blocks fast-track approval of US Chinese car ban",
-      "summary": "Republican senator blocks fast-track approval of US Chinese car ban Reuters",
-      "source": "Reuters",
+      "title": "美国参议员阻止中国汽车禁令快速通过，法案能否在本届国会落地仍不确定",
+      "summary": "美国众议院一致通过相关法案后，共和党参议员Rand Paul阻止参议院以一致同意方式快速表决。修订案拟在2029年前以中资持股20%为门槛、2030年起降至15%，商务部可对特定车企豁免；本届国会结束前能否完成立法仍未确定。",
+      "source": "美国国会文件、Reuters",
       "category": "汽车产业",
       "url": "https://www.reuters.com/world/fate-us-chinese-car-ban-remains-doubt-despite-house-vote-2026-12-10/",
-      "publishedAt": "2026-12-11T03:52:09+00:00",
-      "publishedLabel": "昨日 11:52",
-      "isTop": false,
-      "whyItMatters": "判断：“Reuters报道：Republican sena…”更值得看的是谁承担成本、谁获得议价权。对车企、供应商和渠道的影响可能完全不同，因此不能用行业总量代替分部结果；后续若只有规模扩张而没有利润或现金流支撑，利好仍然有限。 事实锚点：公开报道显示，Reuters报道：Republican senator blocks fast-…。 验证重点：成本分担方式、分部利润率、经营现金流。",
-      "detailBody": "事实进展：据Reuters最新公开报道，Republican senator blocks fast-track approval of US Chinese car ban Reuters 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：别急着顺着“Reuters报道：Republican senator bloc…”下结论，先看它通过哪条路径影响经营。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Republican senator blocks fast-track approval of US Chin…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据Reuters及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "publishedAt": "2026-12-11T11:52:09+08:00",
+      "publishedLabel": "内部审计",
+      "isTop": true,
+      "whyItMatters": "新增信息是程序受阻和门槛被重新设计，而不是“禁令已经生效”。现有联网汽车规则已限制多数中国品牌进入美国，法案真正新增的影响在永久化、股权穿透和对跨国车企的适用范围。",
+      "detailBody": "事实进展：美国众议院一致通过相关法案后，共和党参议员Rand Paul阻止参议院以一致同意方式快速表决。修订案拟在2029年前以中资持股20%为门槛、2030年起降至15%，商务部可对特定车企豁免；本届国会结束前能否完成立法仍未确定。\n小马观察：新增信息是程序受阻和门槛被重新设计，而不是“禁令已经生效”。现有联网汽车规则已限制多数中国品牌进入美国，法案真正新增的影响在永久化、股权穿透和对跨国车企的适用范围。\n后续验证：重点跟踪参议院再次表决安排、最终持股门槛与豁免条款、商务部实施细则。公开信息未披露的合同、成本和执行进度不作推测。",
       "keyFacts": [
-        "信息来源为Reuters，报道主题为“Reuters报道：Republican senator blocks fast-track approval of US Chinese car ban”。",
-        "Republican senator blocks fast-track approval of US Chinese car ban Reuters",
-        "本条归入“汽车产业”栏目，发布时间为昨日 11:52。",
-        "别急着顺着“Reuters报道：Republican senator bloc…”下结论，先看它通过哪条路径影响经营。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Republican senator blocks fast-track approval of US Chin…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
+        "美国众议院一致通过相关法案后，共和党参议员Rand Paul阻止参议院以一致同意方式快速表决。修订案拟在2029年前以中资持股20%为门槛、2030年起降至15%，商务部可对特定车企豁免；本届国会结束前能否完成立法仍未确定。",
+        "新增信息是程序受阻和门槛被重新设计，而不是“禁令已经生效”。现有联网汽车规则已限制多数中国品牌进入美国，法案真正新增的影响在永久化、股权穿透和对跨国车企的适用范围。"
       ],
-      "originalTitle": "Republican senator blocks fast-track approval of US Chinese car ban",
-      "originalSummary": "The report says that Republican senator blocks fast-track approval of US Chinese car ban Reuters. It presents the development as current reported information and does not treat market expectations as confirmed results. For companies and investors, the practical question is whether it changes demand, costs, supply chains, financing, compliance obligations, delivery schedules, or sustainable earnings. Readers should compare the report with later company announcements, regulatory filings, financial disclosures, independent industry statistics, customer responses, and operating data before reaching a firm conclusion about its lasting significance.",
-      "sourceTranslatedSummary": "Republican senator blocks fast-track approval of US Chinese car ban Reuters",
-      "translatedSummary": "报道指出，Republican senator blocks fast-track approval of US Chinese car ban Reuters。原文将其作为当前已报道的进展呈现，并未把市场预期视为已经确认的结果。对企业和投资者而言，实际问题在于它是否会改变需求、成本、供应链、融资、合规义务、交付进度或可持续盈利。在判断其长期意义并形成确定结论前，读者还应结合后续企业公告、监管文件、财务披露、独立行业统计、客户反馈和经营数据进行核验。",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2g2NGtiZWE5T2VkTkJEaUVUS3I5TGRadUV0Ti1iVFJHdW9qdmVFWXlTY2VESzVrZUlLNlFYekY2N0xqWncyclJZdlUyRi01aTRoTEVmQlFtQkk4eERWakd4b0dQUmJvTW1uY1dhdzJld3pKMWFVS0V0Mkd2Z0w5bHYtODNjZ3VoaXVlSGg3TklCeThua2V6Rmh2UHBkWUE?oc=5",
-      "newsBrief": "公开报道显示，Reuters报道：Republican senator blocks fast-track approval of US Chinese car ban。当前能够确认的信息主要来自报道标题及已公开数据；具体统计口径、适用范围和后续进展，仍需以企业公告、监管披露或原媒体更新为准。",
-      "newsBriefSource": "公开标题与已披露信息",
+      "aggregatorUrl": "https://www.reuters.com/world/fate-us-chinese-car-ban-remains-doubt-despite-house-vote-2026-12-10/",
+      "newsBrief": "美国众议院一致通过相关法案后，共和党参议员Rand Paul阻止参议院以一致同意方式快速表决。修订案拟在2029年前以中资持股20%为门槛、2030年起降至15%，商务部可对特定车企豁免；本届国会结束前能否完成立法仍未确定。",
+      "newsBriefSource": "美国国会文件、Reuters及原始披露",
       "watchMetrics": [
-        "成本分担方式",
-        "分部利润率",
-        "经营现金流"
-      ]
+        "参议院再次表决安排",
+        "最终持股门槛与豁免条款",
+        "商务部实施细则"
+      ],
+      "editorialGrade": "S",
+      "editorialPriority": 2
+    },
+    {
+      "title": "LiveWire申请破产保护，现金仅剩3990万美元并拟出售主要资产",
+      "summary": "Harley-Davidson持股近89%的电动摩托车公司LiveWire申请美国破产法第11章保护，拟出售几乎全部资产。公司9月底现金为3990万美元，长期未实现年度盈利；Harley拟以2500万美元债权抵价加250万美元现金竞购部分资产，并承诺最多1000万美元用于质保、召回和维修。",
+      "source": "LiveWire SEC文件、Reuters",
+      "category": "汽车产业",
+      "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm",
+      "publishedAt": "2026-12-11T00:16:25+08:00",
+      "publishedLabel": "内部审计",
+      "isTop": true,
+      "whyItMatters": "破产暴露的不是单一产品失利，而是高估值独立融资模式没有换来足够销量和现金流。对用户更现实的风险在售后连续性；Harley预留服务资金能缓冲短期问题，但不能替代资产出售后的长期零部件与软件支持。",
+      "detailBody": "事实进展：Harley-Davidson持股近89%的电动摩托车公司LiveWire申请美国破产法第11章保护，拟出售几乎全部资产。公司9月底现金为3990万美元，长期未实现年度盈利；Harley拟以2500万美元债权抵价加250万美元现金竞购部分资产，并承诺最多1000万美元用于质保、召回和维修。\n小马观察：破产暴露的不是单一产品失利，而是高估值独立融资模式没有换来足够销量和现金流。对用户更现实的风险在售后连续性；Harley预留服务资金能缓冲短期问题，但不能替代资产出售后的长期零部件与软件支持。\n后续验证：重点跟踪法院批准的资产出售方案、质保与召回资金使用、零部件和软件支持期限。公开信息未披露的合同、成本和执行进度不作推测。",
+      "keyFacts": [
+        "Harley-Davidson持股近89%的电动摩托车公司LiveWire申请美国破产法第11章保护，拟出售几乎全部资产。公司9月底现金为3990万美元，长期未实现年度盈利；Harley拟以2500万美元债权抵价加250万美元现金竞购部分资产，并承诺最多1000万美元用于质保、召回和维修。",
+        "破产暴露的不是单一产品失利，而是高估值独立融资模式没有换来足够销量和现金流。对用户更现实的风险在售后连续性；Harley预留服务资金能缓冲短期问题，但不能替代资产出售后的长期零部件与软件支持。"
+      ],
+      "aggregatorUrl": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm",
+      "newsBrief": "Harley-Davidson持股近89%的电动摩托车公司LiveWire申请美国破产法第11章保护，拟出售几乎全部资产。公司9月底现金为3990万美元，长期未实现年度盈利；Harley拟以2500万美元债权抵价加250万美元现金竞购部分资产，并承诺最多1000万美元用于质保、召回和维修。",
+      "newsBriefSource": "LiveWire SEC文件、Reuters及原始披露",
+      "watchMetrics": [
+        "法院批准的资产出售方案",
+        "质保与召回资金使用",
+        "零部件和软件支持期限"
+      ],
+      "editorialGrade": "S",
+      "editorialPriority": 3
+    },
+    {
+      "title": "大众将在德累斯顿联合开发车规芯片，覆盖智驾、座舱与AI应用",
+      "summary": "Volkswagen Group宣布在德累斯顿建立半导体研发中心，与多家国际技术伙伴共同开发下一代系统级芯片，应用于驾驶辅助、信息娱乐、远程通信和AI；透明工厂将转型为集团半导体创新枢纽。",
+      "source": "Volkswagen Group",
+      "category": "汽车产业",
+      "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911",
+      "publishedAt": "2026-12-11T19:53:46+08:00",
+      "publishedLabel": "内部审计",
+      "isTop": true,
+      "whyItMatters": "大众说的是共同设计，不是自建晶圆厂。价值要看芯片能否减少车型平台差异、缩短软件验证周期并形成稳定采购规模；在合作伙伴、量产节点和单车成本披露前，不能把研发中心等同于供应链自主。",
+      "detailBody": "事实进展：Volkswagen Group宣布在德累斯顿建立半导体研发中心，与多家国际技术伙伴共同开发下一代系统级芯片，应用于驾驶辅助、信息娱乐、远程通信和AI；透明工厂将转型为集团半导体创新枢纽。\n小马观察：大众说的是共同设计，不是自建晶圆厂。价值要看芯片能否减少车型平台差异、缩短软件验证周期并形成稳定采购规模；在合作伙伴、量产节点和单车成本披露前，不能把研发中心等同于供应链自主。\n后续验证：重点跟踪首批合作伙伴与流片时间、首装平台和SOP、单车芯片成本与复用率。公开信息未披露的合同、成本和执行进度不作推测。",
+      "keyFacts": [
+        "Volkswagen Group宣布在德累斯顿建立半导体研发中心，与多家国际技术伙伴共同开发下一代系统级芯片，应用于驾驶辅助、信息娱乐、远程通信和AI；透明工厂将转型为集团半导体创新枢纽。",
+        "大众说的是共同设计，不是自建晶圆厂。价值要看芯片能否减少车型平台差异、缩短软件验证周期并形成稳定采购规模；在合作伙伴、量产节点和单车成本披露前，不能把研发中心等同于供应链自主。"
+      ],
+      "aggregatorUrl": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911",
+      "newsBrief": "Volkswagen Group宣布在德累斯顿建立半导体研发中心，与多家国际技术伙伴共同开发下一代系统级芯片，应用于驾驶辅助、信息娱乐、远程通信和AI；透明工厂将转型为集团半导体创新枢纽。",
+      "newsBriefSource": "Volkswagen Group及原始披露",
+      "watchMetrics": [
+        "首批合作伙伴与流片时间",
+        "首装平台和SOP",
+        "单车芯片成本与复用率"
+      ],
+      "editorialGrade": "A",
+      "editorialPriority": 4
+    },
+    {
+      "title": "欧洲民调仅52%支持Tesla辅助驾驶，12月15日欧盟表决临近",
+      "summary": "Caliber对六国逾5,000名成年人调查显示，52%支持Tesla辅助驾驶进入欧洲、33%反对；已使用数月的荷兰和比利时支持率仅42%和44%。欧盟潜在表决要求至少15个成员国且代表65%人口支持。",
+      "source": "Reuters、Caliber",
+      "category": "汽车产业",
+      "url": "https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/",
+      "publishedAt": "2026-12-11T19:12:05+08:00",
+      "publishedLabel": "内部审计",
+      "isTop": false,
+      "whyItMatters": "这组数据反常之处是，接触时间更长的市场支持率反而更低，安全担忧是主要反对理由。即使监管通过，用户信任和实际使用率仍可能成为第二道门槛；该系统仍要求驾驶员监督，不能写成无人驾驶。",
+      "detailBody": "事实进展：Caliber对六国逾5,000名成年人调查显示，52%支持Tesla辅助驾驶进入欧洲、33%反对；已使用数月的荷兰和比利时支持率仅42%和44%。欧盟潜在表决要求至少15个成员国且代表65%人口支持。\n小马观察：这组数据反常之处是，接触时间更长的市场支持率反而更低，安全担忧是主要反对理由。即使监管通过，用户信任和实际使用率仍可能成为第二道门槛；该系统仍要求驾驶员监督，不能写成无人驾驶。\n后续验证：重点跟踪欧盟表决结果与适用条件、功能激活率和持续使用率、事故、接管和超速合规数据。公开信息未披露的合同、成本和执行进度不作推测。",
+      "keyFacts": [
+        "Caliber对六国逾5,000名成年人调查显示，52%支持Tesla辅助驾驶进入欧洲、33%反对；已使用数月的荷兰和比利时支持率仅42%和44%。欧盟潜在表决要求至少15个成员国且代表65%人口支持。",
+        "这组数据反常之处是，接触时间更长的市场支持率反而更低，安全担忧是主要反对理由。即使监管通过，用户信任和实际使用率仍可能成为第二道门槛；该系统仍要求驾驶员监督，不能写成无人驾驶。"
+      ],
+      "aggregatorUrl": "https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/",
+      "newsBrief": "Caliber对六国逾5,000名成年人调查显示，52%支持Tesla辅助驾驶进入欧洲、33%反对；已使用数月的荷兰和比利时支持率仅42%和44%。欧盟潜在表决要求至少15个成员国且代表65%人口支持。",
+      "newsBriefSource": "Reuters、Caliber及原始披露",
+      "watchMetrics": [
+        "欧盟表决结果与适用条件",
+        "功能激活率和持续使用率",
+        "事故、接管和超速合规数据"
+      ],
+      "editorialGrade": "A",
+      "editorialPriority": 5
+    },
+    {
+      "title": "Tesla在迈阿密启动无方向盘Cybercab载客服务，佛州登记车辆为215辆",
+      "summary": "Tesla在迈阿密开放Cybercab载客服务，车辆没有方向盘和踏板；佛州机动车管理数据已登记215辆Cybercab。迈阿密成为继奥斯汀和达拉斯之后的第三个运营城市。",
+      "source": "Tesla、NBC Miami",
+      "category": "汽车产业",
+      "url": "https://www.nbcmiami.com/news/local/tesla-launches-cybercab-service-in-miami-with-5-rides/3899184/",
+      "publishedAt": "2026-12-11T18:25:00+08:00",
+      "publishedLabel": "内部审计",
+      "isTop": false,
+      "whyItMatters": "从测试车到收费运营是商业化进展，但215辆登记不等于215辆同时稳定运营。真正决定模式是否成立的是有效载客里程、远程协助频次、事故和停运率，以及低价促销结束后的单位经济性。",
+      "detailBody": "事实进展：Tesla在迈阿密开放Cybercab载客服务，车辆没有方向盘和踏板；佛州机动车管理数据已登记215辆Cybercab。迈阿密成为继奥斯汀和达拉斯之后的第三个运营城市。\n小马观察：从测试车到收费运营是商业化进展，但215辆登记不等于215辆同时稳定运营。真正决定模式是否成立的是有效载客里程、远程协助频次、事故和停运率，以及低价促销结束后的单位经济性。\n后续验证：重点跟踪有效载客里程与订单完成率、远程协助和事故率、单车日均收入与运维成本。公开信息未披露的合同、成本和执行进度不作推测。",
+      "keyFacts": [
+        "Tesla在迈阿密开放Cybercab载客服务，车辆没有方向盘和踏板；佛州机动车管理数据已登记215辆Cybercab。迈阿密成为继奥斯汀和达拉斯之后的第三个运营城市。",
+        "从测试车到收费运营是商业化进展，但215辆登记不等于215辆同时稳定运营。真正决定模式是否成立的是有效载客里程、远程协助频次、事故和停运率，以及低价促销结束后的单位经济性。"
+      ],
+      "aggregatorUrl": "https://www.nbcmiami.com/news/local/tesla-launches-cybercab-service-in-miami-with-5-rides/3899184/",
+      "newsBrief": "Tesla在迈阿密开放Cybercab载客服务，车辆没有方向盘和踏板；佛州机动车管理数据已登记215辆Cybercab。迈阿密成为继奥斯汀和达拉斯之后的第三个运营城市。",
+      "newsBriefSource": "Tesla、NBC Miami及原始披露",
+      "watchMetrics": [
+        "有效载客里程与订单完成率",
+        "远程协助和事故率",
+        "单车日均收入与运维成本"
+      ],
+      "editorialGrade": "A",
+      "editorialPriority": 6
+    },
+    {
+      "title": "ID. AURA T6连续两月零售破万，11月销量1.10万辆",
+      "summary": "一汽-大众披露ID. AURA T6 11月全国乘用车零售销量11,010辆，10月交付12,032辆；该车9月上市，售价12.99万至16.69万元，11月27日完成第2万辆交付。",
+      "source": "一汽-大众、盖世汽车",
+      "category": "汽车产业",
+      "url": "https://auto.gasgoo.com/news/202612/11I70480739C501.shtml",
+      "publishedAt": "2026-12-11T07:00:18+08:00",
+      "publishedLabel": "内部审计",
+      "isTop": false,
+      "whyItMatters": "连续两月过万说明合资纯电并非没有需求，但11月较10月回落约8.5%，还不能把上市期订单直接外推为稳态销量。更关键的是T6能否带动品牌新能源总量，而不是只在一款车上集中。",
+      "detailBody": "事实进展：一汽-大众披露ID. AURA T6 11月全国乘用车零售销量11,010辆，10月交付12,032辆；该车9月上市，售价12.99万至16.69万元，11月27日完成第2万辆交付。\n小马观察：连续两月过万说明合资纯电并非没有需求，但11月较10月回落约8.5%，还不能把上市期订单直接外推为稳态销量。更关键的是T6能否带动品牌新能源总量，而不是只在一款车上集中。\n后续验证：重点跟踪12月终端零售与优惠幅度、一汽-大众新能源总销量、订单转交付周期。公开信息未披露的合同、成本和执行进度不作推测。",
+      "keyFacts": [
+        "一汽-大众披露ID. AURA T6 11月全国乘用车零售销量11,010辆，10月交付12,032辆；该车9月上市，售价12.99万至16.69万元，11月27日完成第2万辆交付。",
+        "连续两月过万说明合资纯电并非没有需求，但11月较10月回落约8.5%，还不能把上市期订单直接外推为稳态销量。更关键的是T6能否带动品牌新能源总量，而不是只在一款车上集中。"
+      ],
+      "aggregatorUrl": "https://auto.gasgoo.com/news/202612/11I70480739C501.shtml",
+      "newsBrief": "一汽-大众披露ID. AURA T6 11月全国乘用车零售销量11,010辆，10月交付12,032辆；该车9月上市，售价12.99万至16.69万元，11月27日完成第2万辆交付。",
+      "newsBriefSource": "一汽-大众、盖世汽车及原始披露",
+      "watchMetrics": [
+        "12月终端零售与优惠幅度",
+        "一汽-大众新能源总销量",
+        "订单转交付周期"
+      ],
+      "editorialGrade": "A",
+      "editorialPriority": 7
+    },
+    {
+      "title": "BYD Ti 7英国上市定价4.80万英镑，欧盟仍受外观设计禁令限制",
+      "summary": "BYD七座插混SUV Ti 7在英国上市，起价47,995英镑。海牙地区法院此前就Jaguar Land Rover注册的Defender外观设计签发临时禁令，限制该车在欧盟制造、进口和销售，但英国不在该裁定范围内。",
+      "source": "BYD UK、海牙地区法院",
+      "category": "汽车产业",
+      "url": "https://www.motor1.com/news/818439/byd-ti-7-britain-eu/",
+      "publishedAt": "2026-12-11T01:36:00+08:00",
+      "publishedLabel": "内部审计",
+      "isTop": false,
+      "whyItMatters": "英国上市与欧盟禁售并存，说明本地销量不能自动复制到欧洲大陆。价格优势会带来订单，但设计诉讼可能增加市场分割、改款和渠道成本；后续要看正式诉讼而非把临时禁令当最终判决。",
+      "detailBody": "事实进展：BYD七座插混SUV Ti 7在英国上市，起价47,995英镑。海牙地区法院此前就Jaguar Land Rover注册的Defender外观设计签发临时禁令，限制该车在欧盟制造、进口和销售，但英国不在该裁定范围内。\n小马观察：英国上市与欧盟禁售并存，说明本地销量不能自动复制到欧洲大陆。价格优势会带来订单，但设计诉讼可能增加市场分割、改款和渠道成本；后续要看正式诉讼而非把临时禁令当最终判决。\n后续验证：重点跟踪英国订单与实际交付、欧盟案件后续裁决、是否为欧盟市场改款。公开信息未披露的合同、成本和执行进度不作推测。",
+      "keyFacts": [
+        "BYD七座插混SUV Ti 7在英国上市，起价47,995英镑。海牙地区法院此前就Jaguar Land Rover注册的Defender外观设计签发临时禁令，限制该车在欧盟制造、进口和销售，但英国不在该裁定范围内。",
+        "英国上市与欧盟禁售并存，说明本地销量不能自动复制到欧洲大陆。价格优势会带来订单，但设计诉讼可能增加市场分割、改款和渠道成本；后续要看正式诉讼而非把临时禁令当最终判决。"
+      ],
+      "aggregatorUrl": "https://www.motor1.com/news/818439/byd-ti-7-britain-eu/",
+      "newsBrief": "BYD七座插混SUV Ti 7在英国上市，起价47,995英镑。海牙地区法院此前就Jaguar Land Rover注册的Defender外观设计签发临时禁令，限制该车在欧盟制造、进口和销售，但英国不在该裁定范围内。",
+      "newsBriefSource": "BYD UK、海牙地区法院及原始披露",
+      "watchMetrics": [
+        "英国订单与实际交付",
+        "欧盟案件后续裁决",
+        "是否为欧盟市场改款"
+      ],
+      "editorialGrade": "A",
+      "editorialPriority": 8
+    },
+    {
+      "title": "Rivian公布D2无人网约车，计划2028年独家接入Uber",
+      "summary": "Rivian发布基于R2平台的D2无人网约车，计划2028年独家进入Uber网络。D2按无驾驶员、连续高频载客设计；与此同时，Rivian的Point to Point功能仍明确要求驾驶员全程监督。",
+      "source": "Rivian",
+      "category": "汽车产业",
+      "url": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
+      "publishedAt": "2026-12-12T01:31:11+08:00",
+      "publishedLabel": "内部审计",
+      "isTop": false,
+      "whyItMatters": "同一场发布同时出现“监督式辅助驾驶”和“未来无人车”，两者不能混为一谈。2028年目标的可信度取决于监管许可、无安全员测试里程、车辆耐久和Uber是否继续按里程碑投入。",
+      "detailBody": "事实进展：Rivian发布基于R2平台的D2无人网约车，计划2028年独家进入Uber网络。D2按无驾驶员、连续高频载客设计；与此同时，Rivian的Point to Point功能仍明确要求驾驶员全程监督。\n小马观察：同一场发布同时出现“监督式辅助驾驶”和“未来无人车”，两者不能混为一谈。2028年目标的可信度取决于监管许可、无安全员测试里程、车辆耐久和Uber是否继续按里程碑投入。\n后续验证：重点跟踪无安全员测试许可与里程、Uber里程碑投资、D2量产与投放城市。公开信息未披露的合同、成本和执行进度不作推测。",
+      "keyFacts": [
+        "Rivian发布基于R2平台的D2无人网约车，计划2028年独家进入Uber网络。D2按无驾驶员、连续高频载客设计；与此同时，Rivian的Point to Point功能仍明确要求驾驶员全程监督。",
+        "同一场发布同时出现“监督式辅助驾驶”和“未来无人车”，两者不能混为一谈。2028年目标的可信度取决于监管许可、无安全员测试里程、车辆耐久和Uber是否继续按里程碑投入。"
+      ],
+      "aggregatorUrl": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
+      "newsBrief": "Rivian发布基于R2平台的D2无人网约车，计划2028年独家进入Uber网络。D2按无驾驶员、连续高频载客设计；与此同时，Rivian的Point to Point功能仍明确要求驾驶员全程监督。",
+      "newsBriefSource": "Rivian及原始披露",
+      "watchMetrics": [
+        "无安全员测试许可与里程",
+        "Uber里程碑投资",
+        "D2量产与投放城市"
+      ],
+      "editorialGrade": "B",
+      "editorialPriority": 9
+    },
+    {
+      "title": "吉利以E5进入加拿大，计划2027年初在四省销售",
+      "summary": "Geely Auto Canada确认2027款E5纯电SUV将成为品牌在加拿大的首款车型，计划2027年初上市，并建立本地经销、配件和售后网络；加拿大售价和官方续航尚未公布。",
+      "source": "Geely Auto Canada",
+      "category": "汽车产业",
+      "url": "https://www.geelyautogroup.com/en/media/2026121002/",
+      "publishedAt": "2026-12-11T00:08:00+08:00",
+      "publishedLabel": "内部审计",
+      "isTop": false,
+      "whyItMatters": "进入加拿大的难点不只在产品获批，更在进口配额、最终定价和售后覆盖。若首批销量受配额限制，E5更像渠道与品牌试点；只有扩大可售规模并形成稳定注册量，才算真正打开市场。",
+      "detailBody": "事实进展：Geely Auto Canada确认2027款E5纯电SUV将成为品牌在加拿大的首款车型，计划2027年初上市，并建立本地经销、配件和售后网络；加拿大售价和官方续航尚未公布。\n小马观察：进入加拿大的难点不只在产品获批，更在进口配额、最终定价和售后覆盖。若首批销量受配额限制，E5更像渠道与品牌试点；只有扩大可售规模并形成稳定注册量，才算真正打开市场。\n后续验证：重点跟踪加拿大最终售价和配额、四省经销商覆盖、月度注册量与交付周期。公开信息未披露的合同、成本和执行进度不作推测。",
+      "keyFacts": [
+        "Geely Auto Canada确认2027款E5纯电SUV将成为品牌在加拿大的首款车型，计划2027年初上市，并建立本地经销、配件和售后网络；加拿大售价和官方续航尚未公布。",
+        "进入加拿大的难点不只在产品获批，更在进口配额、最终定价和售后覆盖。若首批销量受配额限制，E5更像渠道与品牌试点；只有扩大可售规模并形成稳定注册量，才算真正打开市场。"
+      ],
+      "aggregatorUrl": "https://www.geelyautogroup.com/en/media/2026121002/",
+      "newsBrief": "Geely Auto Canada确认2027款E5纯电SUV将成为品牌在加拿大的首款车型，计划2027年初上市，并建立本地经销、配件和售后网络；加拿大售价和官方续航尚未公布。",
+      "newsBriefSource": "Geely Auto Canada及原始披露",
+      "watchMetrics": [
+        "加拿大最终售价和配额",
+        "四省经销商覆盖",
+        "月度注册量与交付周期"
+      ],
+      "editorialGrade": "B",
+      "editorialPriority": 10
+    },
+    {
+      "title": "现代汽车扩建加州试验场，累计测试里程约2200万英里",
+      "summary": "Hyundai Motor Group扩建加州Mojave试验场，将越野测试路线由1条增至7条，并继续验证电池、电机热管理、拖曳、充电和驾驶辅助系统。该场地自2005年启用以来，已测试逾5,000辆车、累计约2,200万英里。",
+      "source": "Hyundai Motor Group",
+      "category": "汽车产业",
+      "url": "https://electrek.co/2026/12/11/hyundai-next-evs-tougher-faster-more-capable/",
+      "publishedAt": "2026-12-12T00:26:00+08:00",
+      "publishedLabel": "内部审计",
+      "isTop": false,
+      "whyItMatters": "测试里程本身不是质量结论，扩建的意义在于把高温、重载和复杂路面更早纳入量产验证。后续若缺少召回率、保修成本和新车型故障数据，仍不能用“测得多”替代“交付后更可靠”。",
+      "detailBody": "事实进展：Hyundai Motor Group扩建加州Mojave试验场，将越野测试路线由1条增至7条，并继续验证电池、电机热管理、拖曳、充电和驾驶辅助系统。该场地自2005年启用以来，已测试逾5,000辆车、累计约2,200万英里。\n小马观察：测试里程本身不是质量结论，扩建的意义在于把高温、重载和复杂路面更早纳入量产验证。后续若缺少召回率、保修成本和新车型故障数据，仍不能用“测得多”替代“交付后更可靠”。\n后续验证：重点跟踪新车型耐久验证周期、保修索赔率和召回、高温快充性能衰减。公开信息未披露的合同、成本和执行进度不作推测。",
+      "keyFacts": [
+        "Hyundai Motor Group扩建加州Mojave试验场，将越野测试路线由1条增至7条，并继续验证电池、电机热管理、拖曳、充电和驾驶辅助系统。该场地自2005年启用以来，已测试逾5,000辆车、累计约2,200万英里。",
+        "测试里程本身不是质量结论，扩建的意义在于把高温、重载和复杂路面更早纳入量产验证。后续若缺少召回率、保修成本和新车型故障数据，仍不能用“测得多”替代“交付后更可靠”。"
+      ],
+      "aggregatorUrl": "https://electrek.co/2026/12/11/hyundai-next-evs-tougher-faster-more-capable/",
+      "newsBrief": "Hyundai Motor Group扩建加州Mojave试验场，将越野测试路线由1条增至7条，并继续验证电池、电机热管理、拖曳、充电和驾驶辅助系统。该场地自2005年启用以来，已测试逾5,000辆车、累计约2,200万英里。",
+      "newsBriefSource": "Hyundai Motor Group及原始披露",
+      "watchMetrics": [
+        "新车型耐久验证周期",
+        "保修索赔率和召回",
+        "高温快充性能衰减"
+      ],
+      "editorialGrade": "B",
+      "editorialPriority": 11
     }
   ]
 }
