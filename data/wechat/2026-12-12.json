@@ -301,5 +301,10 @@
       "editorialGrade": "B",
       "editorialPriority": 11
     }
-  ]
+  ],
+  "editorialReview": {
+    "status": "passed",
+    "reviewedAt": "2026-12-12T08:21:11.733154+08:00",
+    "method": "shortlist quality, authoritative source, freshness, metric and duplicate review"
+  }
 }
