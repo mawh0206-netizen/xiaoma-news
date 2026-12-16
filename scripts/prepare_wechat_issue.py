@@ -21,6 +21,10 @@ EDITORIAL_SHORTLIST = ROOT / "runtime" / "editorial_shortlist.json"
 EDITORIAL_SHORTLIST_LIMIT = 24
 EDITORIAL_SHORTLIST_MINIMUM = 11
 EDITORIAL_SHORTLIST_SCORE_FLOOR = 20
+WECHAT_STORY_TARGET = 11
+DOMESTIC_SOURCE_TARGET = 0.80
+DOMESTIC_SOURCE_MIN = 0.78
+DOMESTIC_SOURCE_MAX = 0.85
 METRIC_RE = re.compile(
     r"(?:约|超|近|达|增长|下降)?\s*\d+(?:\.\d+)?\s*"
     r"(?:%|万亿元|亿元|万美元|亿美元|万元|万辆|万台|万套|万|美元|元|辆|台|家|倍)",
@@ -53,6 +57,14 @@ BOILERPLATE_CONTACT_TERMS = (
     "联系邮箱", "求职应聘", "简历投递", "客服微信", "新闻热线",
     "商务合作", "市场合作", "项目咨询", "zhaopin@", "info@gasgoo",
 )
+
+
+def source_mix_targets(total: int = WECHAT_STORY_TARGET) -> tuple[int, int]:
+    """Return the closest whole-story mix to the 80% domestic editorial target."""
+    domestic = round(total * DOMESTIC_SOURCE_TARGET)
+    return domestic, total - domestic
+
+
 EDITORIAL_AUTHORITY_BONUS = {
     "工信部": 180,
     "中国汽车工业协会": 170,
@@ -1091,29 +1103,31 @@ def main() -> None:
         False,
         minimum=0,
     )
-    # Aim for eight domestic and up to three foreign stories. Eleven strong items
-    # are preferable to padding the edition to 14 with reviews, event recaps or
-    # low-information product copy; publication remains valid with at least 11.
+    # Keep the edition close to the standing 80% domestic-source preference.
+    # With the quality-first 11-story edition this means nine domestic stories
+    # and two foreign stories. Domestic includes Chinese regulators, industry
+    # associations, company disclosures and professional automotive media.
+    domestic_target, foreign_target = source_mix_targets()
     domestic_auto = choose(
         [item for item in auto_pool if item["sourceHint"] not in daily.FOREIGN],
-        8 - len(finance),
+        domestic_target - len(finance),
         True,
-        minimum=max(8 - len(finance), 0),
+        minimum=max(domestic_target - len(finance), 0),
         source_limit=6,
         against=finance,
     )
     foreign_auto = choose(
         [item for item in auto_pool if item["sourceHint"] in daily.FOREIGN],
-        3,
+        foreign_target,
         False,
-        minimum=2,
+        minimum=foreign_target,
         against=domestic_auto + finance,
     )
     auto = domestic_auto + foreign_auto
     selected = auto + finance
     domestic_count = sum(item["sourceHint"] not in daily.FOREIGN for item in selected)
     domestic_ratio = domestic_count / len(selected)
-    if not 0.72 <= domestic_ratio <= 0.85:
+    if not DOMESTIC_SOURCE_MIN <= domestic_ratio <= DOMESTIC_SOURCE_MAX:
         raise ValueError(f"WeChat domestic source ratio outside target range: {domestic_count}/{len(selected)}")
     stories = [daily.make_story(item, index + 30) for index, item in enumerate(selected)]
     resolved_urls = resolve_urls([item["url"] for item in selected])
