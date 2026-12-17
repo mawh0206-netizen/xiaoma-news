@@ -1,6 +1,11 @@
 {
   "dateLabel": "2026年12月17日 星期四",
-  "statusLabel": "编辑复核完成 · 08:34",
+  "statusLabel": "编辑复核通过 · 08:35",
+  "editorialReview": {
+    "status": "passed",
+    "reviewedAt": "2026-12-17T08:35:07+08:00",
+    "method": "shortlist quality, source, freshness and duplicate review"
+  },
   "sources": [
     "证券时报",
     "乘联分会",
