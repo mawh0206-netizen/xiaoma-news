@@ -1,6 +1,11 @@
 {
   "dateLabel": "2026年12月18日",
-  "statusLabel": "编辑复核完成",
+  "statusLabel": "编辑复核通过 · 09:59",
+  "editorialReview": {
+    "status": "passed",
+    "reviewedAt": "2026-12-18T09:59:11.3561634+08:00",
+    "method": "shortlist quality, authoritative-source, freshness, metric and duplicate review"
+  },
   "sources": [
     "Reuters",
     "国内汽车综合",
