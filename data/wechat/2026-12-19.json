@@ -1,53 +1,94 @@
 {
   "dateLabel": "2026年12月19日 星期六",
-  "statusLabel": "公众号选题完成 · 08:04",
+  "statusLabel": "编辑复核通过 · 08:20",
   "sources": [
-    "Reuters",
-    "中国汽车流通协会",
-    "亿欧汽车",
-    "国内汽车综合",
-    "手机网易网",
-    "汽车之家",
-    "盖世汽车"
+    "Reuters / 欧盟理事会文件",
+    "一汽-大众",
+    "中国汽车流通协会乘用车市场信息联席分会",
+    "乘联分会崔东树",
+    "国家市场监督管理总局",
+    "地平线 / 上海证券报",
+    "宁德时代 / 美国联邦法院文件",
+    "小马智行 / Verne",
+    "比亚迪 / 地平线技术生态大会",
+    "深交所公告",
+    "美国众议院美中战略竞争特设委员会"
   ],
   "stories": [
     {
-      "title": "11月库存车353万台能卖65天，明年初车市可能更惨淡？ - 汽车之家",
-      "summary": "11月库存车353万台能卖65天，明年初车市可能更惨淡？ 汽车之家",
-      "source": "汽车之家",
+      "title": "美国国会通过联网汽车禁令，尚待总统签署",
+      "summary": "US House votes to approve Chinese car ban, sends to Trump Reuters",
+      "source": "美国众议院美中战略竞争特设委员会",
       "category": "汽车产业",
-      "url": "https://chejiahao.autohome.com.cn/info/27141491",
-      "publishedAt": "2026-12-18T13:32:37+00:00",
-      "publishedLabel": "昨日 21:32",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-and-senate-pass-moolenaar-s-ban-on-chinese-autos",
+      "publishedAt": "2026-12-18T07:23:27+08:00",
+      "publishedLabel": "昨日 07:23",
       "isTop": false,
-      "whyItMatters": "判断：“11月库存车353万台能卖65天，明年初车市可能更…”显示中国汽车的增长空间正进一步转向海外，但出口量不等于海外零售。报道中的353万台、353万辆、19万辆需要放回统计口径和时间周期中看，需要拆分整车实际注册、渠道库存和区域价格，并核对关税、本地化生产与售后网络能否支撑持续扩张。 事实锚点：乘联会数据显示，11月末全国乘用车行业库存353万辆，环比增加19万辆，现有库存支撑未来销售约6…。 验证重点：海外终端注册量、出口与零售差、区域单车利润、本地化产能。",
-      "detailBody": "事实进展：据汽车之家最新公开报道，11月库存车353万台能卖65天，明年初车市可能更惨淡？ 汽车之家 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“11月库存车353万台能卖65天，明年初车市可能更惨淡？”会不会改变业务结果。先核对报道中的353万台采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：11月库存车353万台能卖65天，明年初车市可能更惨淡？ 汽车之家。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据汽车之家及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "whyItMatters": "这不只是进口车问题，软件、硬件和股权关联门槛会沿着全球供应链传导。但目前只能写“国会通过”，不能写成“已实施”；真正的经营影响取决于总统签署、细则以及企业对股权和采购关系的调整。",
+      "detailBody": "事实进展：据Reuters最新公开报道，US House votes to approve Chinese car ban, sends to Trump Reuters 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：别急着顺着“Reuters报道：US House votes to appro…”下结论，先看它通过哪条路径影响经营。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：US House votes to approve Chinese car ban, sends to Trum…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据Reuters及公开资料整理，不构成投资建议，最终以权威披露为准。",
       "keyFacts": [
-        "信息来源为汽车之家，报道主题为“11月库存车353万台能卖65天，明年初车市可能更惨淡？ - 汽车之家”。",
-        "11月库存车353万台能卖65天，明年初车市可能更惨淡？ 汽车之家",
-        "本条归入“汽车产业”栏目，发布时间为昨日 21:32。",
-        "这条新闻真正要看的不是标题，而是“11月库存车353万台能卖65天，明年初车市可能更惨淡？”会不会改变业务结果。先核对报道中的353万台采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：11月库存车353万台能卖65天，明年初车市可能更惨淡？ 汽车之家。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
+        "信息来源为Reuters，报道主题为“Reuters报道：US House votes to approve Chinese car ban, sends to Trump”。",
+        "US House votes to approve Chinese car ban, sends to Trump Reuters",
+        "本条归入“汽车产业”栏目，发布时间为昨日 07:23。",
+        "别急着顺着“Reuters报道：US House votes to appro…”下结论，先看它通过哪条路径影响经营。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：US House votes to approve Chinese car ban, sends to Trum…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
       ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjOXdLbkFIczRscXdweGM1OERmOXZqaDN6OWhSWEl0TjZ3WGxwZ3NjeUZpMU00RzhORi04ckI5YmRUaS1oalJvU3NINVFuV01tSzBXNDNFVnNnM0E?oc=5",
-      "newsBrief": "乘联会数据显示，11月末全国乘用车行业库存353万辆，环比增加19万辆，现有库存支撑未来销售约65天。更刺眼的是结构：仅生产新能源车的企业总库存升至106万辆，较2025年11月的78万辆峰值增加28万辆，创历史新高。 库存高的直接原因并不复杂——批发端仍在向渠道压车，零售端却接不住。11月厂商批发269万辆，零售只有171.7万辆，差额靠出口和渠道库存消化；而新能源车企的库存独立统计，说明大量未上牌新车正堆在厂家和经销商手里，终端真实消化能力被高估了。 11月全国乘用车零售171.7万辆，同比下降22.9%；1—11月累计1670万辆，同比下降22.4%。拆开看：燃油车零售同比下降48%，其中纯燃油车下降55%，普通混合动力车同比增长36%。",
-      "newsBriefSource": "原文页面摘要",
+      "originalTitle": "US House votes to approve Chinese car ban, sends to Trump",
+      "originalSummary": "The report says that US House votes to approve Chinese car ban, sends to Trump Reuters. It presents the development as current reported information and does not treat market expectations as confirmed results. For companies and investors, the practical question is whether it changes demand, costs, supply chains, financing, compliance obligations, delivery schedules, or sustainable earnings. Readers should compare the report with later company announcements, regulatory filings, financial disclosures, independent industry statistics, customer responses, and operating data before reaching a firm conclusion about its lasting significance.",
+      "sourceTranslatedSummary": "US House votes to approve Chinese car ban, sends to Trump Reuters",
+      "translatedSummary": "报道指出，US House votes to approve Chinese car ban, sends to Trump Reuters。原文将其作为当前已报道的进展呈现，并未把市场预期视为已经确认的结果。对企业和投资者而言，实际问题在于它是否会改变需求、成本、供应链、融资、合规义务、交付进度或可持续盈利。在判断其长期意义并形成确定结论前，读者还应结合后续企业公告、监管文件、财务披露、独立行业统计、客户反馈和经营数据进行核验。",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ?oc=5",
+      "newsBrief": "美国参众两院已通过《2026年联网汽车安全法》并送交总统。法案针对与中国等特定国家关联的联网汽车、软件和硬件；参院修订后，2029年前的持股认定门槛为25%，2030年起为20%。截稿时它还不是已生效法律。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
       "watchMetrics": [
-        "海外终端注册量",
-        "出口与零售差",
-        "区域单车利润",
-        "本地化产能"
-      ]
+        "总统签署与生效日",
+        "软硬件禁限范围",
+        "股权认定和豁免细则"
+      ],
+      "editorialPriority": 1,
+      "editorialGrade": "S"
     },
     {
-      "title": "12月乘用车零售预计同比降近20%，新能源渗透率回落至68.1% - 盖世汽车社区",
+      "title": "广汽丰田召回50191辆铂智3X，泊车退出时可能未有效驻车",
+      "summary": "Toyota's China JV to fix parking-assist software in 50,000 electric SUVs Reuters",
+      "source": "国家市场监督管理总局",
+      "category": "汽车产业",
+      "url": "https://www.samr.gov.cn/zw/zh/art/2026/art_2fef13e152ab4f1a81768645dc12f47d.html",
+      "publishedAt": "2026-12-18T19:30:25+08:00",
+      "publishedLabel": "昨日 19:30",
+      "isTop": false,
+      "whyItMatters": "这次召回把“辅助泊车”的责任边界说得很清楚：即便可用OTA修复，功能退出时的驻车失效仍是需要正式召回的安全缺陷。下一步要看OTA触达率和升级后是否还有同类投诉，不能用“只是软件”弱化风险。",
+      "detailBody": "事实进展：据Reuters最新公开报道，Toyota's China JV to fix parking-assist software in 50,000 electric SUVs Reuters 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：对决策最有用的信息，是“Reuters报道：Toyota's China JV to fi…”背后的约束条件。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Toyota's China JV to fix parking-assist software in 50,0…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据Reuters及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "keyFacts": [
+        "信息来源为Reuters，报道主题为“Reuters报道：Toyota's China JV to fix parking-assist software in 50,000 electric SUVs”。",
+        "Toyota's China JV to fix parking-assist software in 50,000 electric SUVs Reuters",
+        "本条归入“汽车产业”栏目，发布时间为昨日 19:30。",
+        "对决策最有用的信息，是“Reuters报道：Toyota's China JV to fi…”背后的约束条件。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Toyota's China JV to fix parking-assist software in 50,0…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
+      ],
+      "originalTitle": "Toyota's China JV to fix parking-assist software in 50,000 electric SUVs",
+      "originalSummary": "The report says that Toyota's China JV to fix parking-assist software in 50,000 electric SUVs Reuters. It presents the development as current reported information and does not treat market expectations as confirmed results. For companies and investors, the practical question is whether it changes demand, costs, supply chains, financing, compliance obligations, delivery schedules, or sustainable earnings. Readers should compare the report with later company announcements, regulatory filings, financial disclosures, independent industry statistics, customer responses, and operating data before reaching a firm conclusion about its lasting significance.",
+      "sourceTranslatedSummary": "Toyota's China JV to fix parking-assist software in 50,000 electric SUVs Reuters",
+      "translatedSummary": "报道指出，Toyota's China JV to fix parking-assist software in 50,000 electric SUVs Reuters。原文将其作为当前已报道的进展呈现，并未把市场预期视为已经确认的结果。对企业和投资者而言，实际问题在于它是否会改变需求、成本、供应链、融资、合规义务、交付进度或可持续盈利。在判断其长期意义并形成确定结论前，读者还应结合后续企业公告、监管文件、财务披露、独立行业统计、客户反馈和经营数据进行核验。",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREZJaGVPUjAzRnpDS3ljd1dzd0NNak4tcFc5MUt2dFk3dlVBdGI4Q2tqZldRMlctUUMzM01Mc3lLR0ZOd0gxem11YUFWZG5Kc3hhXzZEYVFxU09GZ3RWSkg0MGM2MjBXRGM2c21TRjVjVVB1NEIzbWRyOHdkSFdSQU1PVUJxblQyci1BZXQ4NU5GUG9leGZrd1hYMEpfV0VPSm1LZUgyamVpZw?oc=5",
+      "newsBrief": "广汽丰田自12月18日起召回2026年4月17日至11月20日生产的50191辆铂智3X。原因是泊车辅助系统软件策略考虑不充分，特定情况下功能退出时车辆可能未有效施加驻车制动，增加剐蹭风险。将免费OTA升级，无法OTA的车辆到店处理。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
+      "watchMetrics": [
+        "OTA完成率",
+        "未在线车辆到店率",
+        "升级后同类故障和投诉"
+      ],
+      "editorialPriority": 2,
+      "editorialGrade": "S"
+    },
+    {
+      "title": "乘联分会预估12月乘用车零售182万辆，同比仍降19.5%",
       "summary": "12月乘用车零售预计同比降近20%，新能源渗透率回落至68.1% 盖世汽车社区",
-      "source": "盖世汽车",
+      "source": "中国汽车流通协会乘用车市场信息联席分会",
       "category": "汽车产业",
       "url": "https://i.gasgoo.com/news/70481500.html",
       "publishedAt": "2026-12-18T13:21:28+00:00",
       "publishedLabel": "昨日 21:21",
       "isTop": false,
-      "whyItMatters": "判断：“12月乘用车零售预计同比降近20%，新能源渗透率回…”反映的是结构变化，不是所有品牌都能同比例受益。报道中的近20%、68.1%、约182万辆需要放回统计口径和时间周期中看，先分清全口径汽车、乘用车以及国内销量口径；渗透率上升也可能由燃油车下降更快推动，只有新能源绝对销量、价格带份额和单车利润同步改善，才能确认需求扩张。 事实锚点：12月18日，盖世汽车获悉，乘联分会预计，12月国内狭义乘用车零售约182万辆，环比增长6.0%…。 验证重点：新能源绝对销量、统计口径、分价格带份额、新能源单车利润。",
+      "whyItMatters": "月末冲量能让12月比11月多卖约10万辆，却仍填不平同比缺口，这比单看68.1%渗透率更重要。若最终零售仍接近预测，说明政策收尾和车企促销主要改变购车时点，还未明显扩大总需求。",
       "detailBody": "事实进展：据盖世汽车最新公开报道，12月乘用车零售预计同比降近20%，新能源渗透率回落至68.1% 盖世汽车社区 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“12月乘用车零售预计同比降近20%，新能源渗透率回落至68.1%”放进经营里看，关键不在声量，而在结果能否兑现。先核对报道中的近20%、68.1%采用什么统计口径；销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：12月乘用车零售预计同比降近20%，新能源渗透率回落至68.1% 盖世汽车社区。判断质量时同时看批零差、成交均价、库存天数和单车毛利。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据盖世汽车及公开资料整理，不构成投资建议，最终以权威披露为准。",
       "keyFacts": [
         "信息来源为盖世汽车，报道主题为“12月乘用车零售预计同比降近20%，新能源渗透率回落至68.1% - 盖世汽车社区”。",
@@ -56,212 +97,86 @@
         "把“12月乘用车零售预计同比降近20%，新能源渗透率回落至68.1%”放进经营里看，关键不在声量，而在结果能否兑现。先核对报道中的近20%、68.1%采用什么统计口径；销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：12月乘用车零售预计同比降近20%，新能源渗透率回落至68.1% 盖世汽车社区。判断质量时同时看批零差、成交均价、库存天数和单车毛利。"
       ],
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lLXhyeW1TMjVyd0o2SFJaTTBjX0VvUUswMW9oNHJUT0hjZXp6OFdQX1lFSEN1WGNYNWRFZk1JOXpZRTJTN0hnQ0V6NlFlWndz?oc=5",
-      "newsBrief": "12月18日，盖世汽车获悉，乘联分会预计，12月国内狭义乘用车零售约182万辆，环比增长6.0%，同比仍下降约19.5%；其中新能源车零售约124万辆，渗透率预计由11月创纪录的72.6%回落至68.1%。 值得注意的是，新能源渗透率回落，并不意味着新能源需求明显转弱。11月新能源零售达到124.6万辆，12月预计仍维持在124万辆左右，基本持平；相比之下，燃油车零售将由11月的47.1万辆增至约58万辆，环比增幅超过20%。乘联分会认为，主要原因是年末燃油车集中冲量以及渠道压库，短期内抬高了燃油车在整体市场中的占比。 从整体市场看，12月虽然进入传统年末冲量期，但修复力度依然偏弱。11月狭义乘用车零售171.7万辆，同比下降22.9%；国家统计局数据显示，11月汽车类零售额同比下降20.5%，1—11月累计下",
-      "newsBriefSource": "原文页面摘要",
+      "newsBrief": "乘联分会预测12月国内狭义乘用车零售约182万辆，环比增长6.0%、同比下降约19.5%；新能源乘用车零售约124万辆，渗透率预计68.1%。这是月中预测，不是最终零售结果。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
       "watchMetrics": [
-        "新能源绝对销量",
-        "统计口径",
-        "分价格带份额",
-        "新能源单车利润"
-      ]
-    },
-    {
-      "title": "没人比王兴更懂理想汽车",
-      "summary": "没人比王兴更懂理想汽车 汽车之家",
-      "source": "汽车之家",
-      "category": "汽车产业",
-      "url": "https://chejiahao.autohome.com.cn/info/27140536",
-      "publishedAt": "2026-12-18T11:52:37+00:00",
-      "publishedLabel": "昨日 19:52",
-      "isTop": false,
-      "whyItMatters": "判断：“没人比王兴更懂理想汽车”最值得看的不是收入增速本身，而是增长能否同步改善盈利与现金。报道中的99964辆、增长7.2%、288.34亿元需要放回统计口径和时间周期中看，高增业务占比提升若伴随毛利率上升、亏损收窄，是商业化质量改善的信号；但仍要回到正式财报核对客户集中、应收和经营现金流，避免把低基数增长当成拐点。 事实锚点：第三季度，理想汽车交付99964辆，同比增长7.2%；收入总额288.34亿元，同比增长5.4%…。 验证重点：分部收入与占比、毛利率、经营现金流、应收账款与客户集中度。",
-      "detailBody": "事实进展：据汽车之家最新公开报道，没人比王兴更懂理想汽车 汽车之家 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“没人比王兴更懂理想汽车”会不会改变业务结果。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：没人比王兴更懂理想汽车 汽车之家。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据汽车之家及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为汽车之家，报道主题为“没人比王兴更懂理想汽车”。",
-        "没人比王兴更懂理想汽车 汽车之家",
-        "本条归入“汽车产业”栏目，发布时间为昨日 19:52。",
-        "这条新闻真正要看的不是标题，而是“没人比王兴更懂理想汽车”会不会改变业务结果。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：没人比王兴更懂理想汽车 汽车之家。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
+        "12月最终狭义零售",
+        "新能源绝对零售量",
+        "12月末折扣与退单率"
       ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHWEg5N3k4NGsycnc3RF8zajMyWXd6RjVMS1ZSb3AwTkhsWXZHX0dxZDBHNTBPWk11Z1VZSWxPMlR3Z0RONlk4Sk9WQ0ZTTG5pOGpUS3d1VERwYXM?oc=5",
-      "newsBrief": "第三季度，理想汽车交付99964辆，同比增长7.2%；收入总额288.34亿元，同比增长5.4%；毛利率16.7%，同比增0.4个百分点；归母净亏损3.14亿元，同比大幅收窄50%。 环比来看，理想汽车交付量增长1.66%，收入增长12.34%，毛利率增加5.7个百分点，归母净亏损收窄超八成，单季数据展现出的是一次真实且显著的经营修复。 不过，将视线拉长至前三季度，理想汽车累计交付29.34万辆，同比减少1.25%；收入总额774.84亿元，同比减少7.25%；归母净亏损43.08亿元，由盈转亏，画面会变得复杂。",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "分部收入与占比",
-        "毛利率",
-        "经营现金流",
-        "应收账款与客户集中度"
-      ]
+      "editorialPriority": 3,
+      "editorialGrade": "S"
     },
     {
-      "title": "自动驾驶行业：国内新能源乘用车L2及L2+装车比例超八成 激光雷达占全球95%无人驾驶市场超四千亿元 - 中金在线",
-      "summary": "自动驾驶行业：国内新能源乘用车L2及L2+装车比例超八成 激光雷达占全球95%无人驾驶市场超四千亿元 中金在线",
-      "source": "国内汽车综合",
+      "title": "11月末乘用车库存353万辆，纯新能源车企库存创新高",
+      "summary": "11月库存车353万台能卖65天，明年初车市可能更惨淡？ 汽车之家",
+      "source": "乘联分会崔东树",
       "category": "汽车产业",
-      "url": "https://news.cnfol.com/zhengquanyaowen/20261218/32449449.shtml",
-      "publishedAt": "2026-12-18T00:09:02+00:00",
-      "publishedLabel": "昨日 08:09",
+      "url": "https://chejiahao.autohome.com.cn/info/27141491",
+      "publishedAt": "2026-12-18T13:32:37+00:00",
+      "publishedLabel": "昨日 21:32",
       "isTop": false,
-      "whyItMatters": "判断：“自动驾驶行业：国内新能源乘用车L2及L2+装车比例…”反映的是结构变化，不是所有品牌都能同比例受益。报道中的95%、17.5%、约95%需要放回统计口径和时间周期中看，先分清全口径汽车、乘用车以及国内销量口径；渗透率上升也可能由燃油车下降更快推动，只有新能源绝对销量、价格带份额和单车利润同步改善，才能确认需求扩张。 事实锚点：2026年11月，交通运输部推出首批354项“人工智能+交通运输”典型应用场景项目清单，覆盖智能…。 验证重点：新能源绝对销量、统计口径、分价格带份额、新能源单车利润。",
-      "detailBody": "事实进展：据国内汽车综合最新公开报道，自动驾驶行业：国内新能源乘用车L2及L2+装车比例超八成 激光雷达占全球95%无人驾驶市场超四千亿元 中金在线 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：别急着顺着“自动驾驶行业：国内新能源乘用车L2及L2+装车比例超八成 激光雷达…”下结论，先看它通过哪条路径影响经营。先核对报道中的95%采用什么统计口径；智能化价值不在功能演示，而在能否安全量产、被用户持续使用，并把单车成本转成收入或溢价。报道给出的事实锚点是：自动驾驶行业：国内新能源乘用车L2及L2+装车比例超八成 激光雷达占全球95%无人驾驶市场超四千亿元 中金在线。后续看车型定点、装车量、用户使用率、接管数据和硬件成本。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据国内汽车综合及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "whyItMatters": "总库存同比少了26万辆，但新能源专营车企的库存却创新高，压力正在从“全行业”转向特定企业。库存天数又使用未来销量预估，不能和经销商库存系数混用；若一季度零售不及预期，降价和资金占用才会更快显现。",
+      "detailBody": "事实进展：据汽车之家最新公开报道，11月库存车353万台能卖65天，明年初车市可能更惨淡？ 汽车之家 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“11月库存车353万台能卖65天，明年初车市可能更惨淡？”会不会改变业务结果。先核对报道中的353万台采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：11月库存车353万台能卖65天，明年初车市可能更惨淡？ 汽车之家。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据汽车之家及公开资料整理，不构成投资建议，最终以权威披露为准。",
       "keyFacts": [
-        "信息来源为国内汽车综合，报道主题为“自动驾驶行业：国内新能源乘用车L2及L2+装车比例超八成 激光雷达占全球95%无人驾驶市场超四千亿元 - 中金在线”。",
-        "自动驾驶行业：国内新能源乘用车L2及L2+装车比例超八成 激光雷达占全球95%无人驾驶市场超四千亿元 中金在线",
-        "本条归入“汽车产业”栏目，发布时间为昨日 08:09。",
-        "别急着顺着“自动驾驶行业：国内新能源乘用车L2及L2+装车比例超八成 激光雷达…”下结论，先看它通过哪条路径影响经营。先核对报道中的95%采用什么统计口径；智能化价值不在功能演示，而在能否安全量产、被用户持续使用，并把单车成本转成收入或溢价。报道给出的事实锚点是：自动驾驶行业：国内新能源乘用车L2及L2+装车比例超八成 激光雷达占全球95%无人驾驶市场超四千亿元 中金在线。后续看车型定点、装车量、用户使用率、接管数据和硬件成本。"
+        "信息来源为汽车之家，报道主题为“11月库存车353万台能卖65天，明年初车市可能更惨淡？ - 汽车之家”。",
+        "11月库存车353万台能卖65天，明年初车市可能更惨淡？ 汽车之家",
+        "本条归入“汽车产业”栏目，发布时间为昨日 21:32。",
+        "这条新闻真正要看的不是标题，而是“11月库存车353万台能卖65天，明年初车市可能更惨淡？”会不会改变业务结果。先核对报道中的353万台采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：11月库存车353万台能卖65天，明年初车市可能更惨淡？ 汽车之家。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
       ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Kb3NJQVp1d2M1SDMyZ2lJamhLM0pjeGJld1kxMldXQWtWekNxc09FT1RLcS1VdWpTVTFTcll4U0d1cy1KN2dtZEMxU0t4LWU1a2Q4VVZtSkY5REZfSWVpRTZ3WS1pYWEwSmItdkphNA?oc=5",
-      "newsBrief": "2026年11月，交通运输部推出首批354项“人工智能+交通运输”典型应用场景项目清单，覆盖智能驾驶等方向，涵盖攻关突破、创新示范、应用推广三类任务。场景项目将坚持应用导向和成果导向，通过开放真实业务场景，为各类创新主体搭建技术攻关、集成应用与推广平台。近年来，国内自动驾驶政策体系不断完善，汽车产销量逐年增长，国产替代进程迈向全栈体系自主。在此背景下，国内智能汽车渗透率逐年增长，2021-2025年自动驾驶市场规模复合增长率为17.5%。 上游方面，中国智能驾驶芯片和车载毫米波雷达市场持续扩容，激光雷达企业占据全球车载市场约95%份额。在商用领域，2025年，中国自动驾驶商用车销量为160万辆。其中，国内露天矿是目前全球唯一大规模落地的封闭自动驾驶赛道，截至2026年9月底累计交付无人矿卡/套系统超九千台。在无",
-      "newsBriefSource": "原文页面摘要",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjOXdLbkFIczRscXdweGM1OERmOXZqaDN6OWhSWEl0TjZ3WGxwZ3NjeUZpMU00RzhORi04ckI5YmRUaS1oalJvU3NINVFuV01tSzBXNDNFVnNnM0E?oc=5",
+      "newsBrief": "11月末全国乘用车行业库存353万辆，环比增加19万辆，按未来3个月国内零售预估可支撑约65天销售。其中，仅生产新能源车的企业库存升至106万辆，环比增加8万辆并创历史新高。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
       "watchMetrics": [
-        "新能源绝对销量",
-        "统计口径",
-        "分价格带份额",
-        "新能源单车利润"
-      ]
+        "纯新能源车企库存",
+        "厂家与渠道库存拆分",
+        "2027年一季度零售与折扣"
+      ],
+      "editorialPriority": 4,
+      "editorialGrade": "A"
     },
     {
-      "title": "亚洲码和欧洲码差多少：到底指什么？一篇文章说清楚- 环球网 - 中国汽车流通协会",
-      "summary": "亚洲码和欧洲码差多少：到底指什么？一篇文章说清楚- 环球网 中国汽车流通协会",
-      "source": "中国汽车流通协会",
+      "title": "宁德时代起诉美国国防部，要求撤销“中国军事企业”认定",
+      "summary": "Chinese battery company CATL sues US over military designation Reuters",
+      "source": "宁德时代 / 美国联邦法院文件",
       "category": "汽车产业",
-      "url": "https://www.cada.cn/Trends/info_91_10587.html",
-      "publishedAt": "2026-12-18T12:44:36+00:00",
-      "publishedLabel": "昨日 20:44",
+      "url": "https://www.reuters.com/world/chinese-battery-company-catl-sues-us-over-military-designation-2026-12-18/",
+      "publishedAt": "2026-12-18T05:09:55+00:00",
+      "publishedLabel": "昨日 13:09",
       "isTop": false,
-      "whyItMatters": "判断：“亚洲码和欧洲码差多少：到底指什么？一篇文章说清楚-…”的核心不是标题带来的热度，而是投入能否转化为可量化产出。报道中的10万、20万、30万需要放回统计口径和时间周期中看，若后续缺少交付、客户或收益数据，这仍只是方向信号；只有规模与单位经济性同时改善，才能证明进展具有可持续性。 事实锚点：豪华品牌指：奔驰、宝马、奥迪、凯迪拉克、捷豹、路虎、沃尔沃、英菲尼迪、 讴歌 、特斯拉、仰望、尊…。 验证重点：实际交付规模、单位成本、客户与收益转化。",
-      "detailBody": "事实进展：据中国汽车流通协会最新公开报道，亚洲码和欧洲码差多少：到底指什么？一篇文章说清楚- 环球网 中国汽车流通协会 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“亚洲码和欧洲码差多少：到底指什么？一篇文章说清楚- 环球网”会不会改变业务结果。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：亚洲码和欧洲码差多少：到底指什么？一篇文章说清楚- 环球网 中国汽车流通协会。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据中国汽车流通协会及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "whyItMatters": "该名单不等于全面交易禁令，但它会影响美国政府采购、客户合规和融资审查。值得跟踪的不是起诉当天的市场反应，而是法院是否给临时救济、主要客户是否改变采购以及合规成本是否上升。",
+      "detailBody": "事实进展：据Reuters最新公开报道，Chinese battery company CATL sues US over military designation Reuters 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“Reuters报道：Chinese battery company…”放进经营里看，关键不在声量，而在结果能否兑现。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Chinese battery company CATL sues US over military desig…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据Reuters及公开资料整理，不构成投资建议，最终以权威披露为准。",
       "keyFacts": [
-        "信息来源为中国汽车流通协会，报道主题为“亚洲码和欧洲码差多少：到底指什么？一篇文章说清楚- 环球网 - 中国汽车流通协会”。",
-        "亚洲码和欧洲码差多少：到底指什么？一篇文章说清楚- 环球网 中国汽车流通协会",
-        "本条归入“汽车产业”栏目，发布时间为昨日 20:44。",
-        "这条新闻真正要看的不是标题，而是“亚洲码和欧洲码差多少：到底指什么？一篇文章说清楚- 环球网”会不会改变业务结果。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：亚洲码和欧洲码差多少：到底指什么？一篇文章说清楚- 环球网 中国汽车流通协会。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
+        "信息来源为Reuters，报道主题为“Reuters报道：Chinese battery company CATL sues US over military designation”。",
+        "Chinese battery company CATL sues US over military designation Reuters",
+        "本条归入“汽车产业”栏目，发布时间为昨日 13:09。",
+        "把“Reuters报道：Chinese battery company…”放进经营里看，关键不在声量，而在结果能否兑现。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：Chinese battery company CATL sues US over military desig…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
       ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXVlJiX1hNTHJ3VURydTRiU0JnSmx0M3o2YS1pQTlmZE5VWklvcktmRnI4Nm5LNUtLU3pqdFFSX18wM3pyaDd0d0lBcTdrbjFOVmx2T2QtQ3A?oc=5",
-      "newsBrief": "豪华品牌指：奔驰、宝马、奥迪、凯迪拉克、捷豹、路虎、沃尔沃、英菲尼迪、 讴歌 、特斯拉、仰望、尊界 以起步市场指导价划分： 分为≤10万、10-20万、20-30万、30-40万、 ≥40万五档",
-      "newsBriefSource": "原文页面摘要",
+      "originalTitle": "Chinese battery company CATL sues US over military designation",
+      "originalSummary": "The report says that Chinese battery company CATL sues US over military designation Reuters. It presents the development as current reported information and does not treat market expectations as confirmed results. For companies and investors, the practical question is whether it changes demand, costs, supply chains, financing, compliance obligations, delivery schedules, or sustainable earnings. Readers should compare the report with later company announcements, regulatory filings, financial disclosures, independent industry statistics, customer responses, and operating data before reaching a firm conclusion about its lasting significance.",
+      "sourceTranslatedSummary": "Chinese battery company CATL sues US over military designation Reuters",
+      "translatedSummary": "报道指出，Chinese battery company CATL sues US over military designation Reuters。原文将其作为当前已报道的进展呈现，并未把市场预期视为已经确认的结果。对企业和投资者而言，实际问题在于它是否会改变需求、成本、供应链、融资、合规义务、交付进度或可持续盈利。在判断其长期意义并形成确定结论前，读者还应结合后续企业公告、监管文件、财务披露、独立行业统计、客户反馈和经营数据进行核验。",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGxnOTdyS0hncWRoNjlkS19tNlhkcDRWVm1hQnA0QW85cmxxc1U1MjQ3NS1FM1JxS2MxZ1RPQS1DeFFRM2E3UzVuYWpuTFZLWFl2cXNKZXZiS2lyb3J6LUtjcFJ4NV9YaWstZmpVMVN1WVFzUG1HLUJkYlJVc2laS2JsQlNXQXQwMURnOHlVQ09xZU5ldlkzM09mV1liYWNQU2FpLXVlaw?oc=5",
+      "newsBrief": "宁德时代已向美国华盛顿联邦法院提起诉讼，挑战美国国防部将其列为“中国军事企业”的决定。公司称其产品用于民用场景，且不受中国政府或军方所有、控制；诉讼结果目前未定。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
       "watchMetrics": [
-        "实际交付规模",
-        "单位成本",
-        "客户与收益转化"
-      ]
+        "法院临时救济与判决",
+        "美国客户采购变化",
+        "合规与融资成本"
+      ],
+      "editorialPriority": 5,
+      "editorialGrade": "A"
     },
     {
-      "title": "比起销量下跌！让合资车企更头疼的是，B级燃油车真卖不动了 - 汽车之家",
-      "summary": "比起销量下跌！让合资车企更头疼的是，B级燃油车真卖不动了 汽车之家",
-      "source": "汽车之家",
-      "category": "汽车产业",
-      "url": "https://ai.autohome.com.cn/content/6bb11944d80b3602",
-      "publishedAt": "2026-12-17T17:23:00+00:00",
-      "publishedLabel": "昨日 01:23",
-      "isTop": false,
-      "whyItMatters": "判断：“比起销量下跌！让合资车企更头疼的是，B级燃油车真卖…”需要先判断是需求收缩还是统计口径与高基数造成的表观下降。报道中的13235辆、8821辆、7756辆需要放回统计口径和时间周期中看，若零售、上险和经销商库存同步恶化，才说明终端压力真实存在；若主要由批发节奏变化驱动，则不宜直接外推全年市场。 事实锚点：文章讨论的是合资B级燃油车销量集体下滑及其背后的品牌危机。作者以凯美瑞、帕萨特、迈腾、雅阁为例指…。 验证重点：终端上险量、批零差、库存预警指数、价格折扣。",
-      "detailBody": "事实进展：据汽车之家最新公开报道，比起销量下跌！让合资车企更头疼的是，B级燃油车真卖不动了 汽车之家 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“比起销量下跌！让合资车企更头疼的是，B级燃油车真卖不动了”放进经营里看，关键不在声量，而在结果能否兑现。销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：比起销量下跌！让合资车企更头疼的是，B级燃油车真卖不动了 汽车之家。判断质量时同时看批零差、成交均价、库存天数和单车毛利。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据汽车之家及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为汽车之家，报道主题为“比起销量下跌！让合资车企更头疼的是，B级燃油车真卖不动了 - 汽车之家”。",
-        "比起销量下跌！让合资车企更头疼的是，B级燃油车真卖不动了 汽车之家",
-        "本条归入“汽车产业”栏目，发布时间为昨日 01:23。",
-        "把“比起销量下跌！让合资车企更头疼的是，B级燃油车真卖不动了”放进经营里看，关键不在声量，而在结果能否兑现。销量增长不等于经营变好，要区分批发、零售、出口和库存转移，还要看是否靠降价换量。报道给出的事实锚点是：比起销量下跌！让合资车企更头疼的是，B级燃油车真卖不动了 汽车之家。判断质量时同时看批零差、成交均价、库存天数和单车毛利。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XMDE5V1JMVTJKY013RGdVT3lpQTlWLTNBVkVHdVhla3gyRGZVQUtfRm1VMGpzMjV6NDRpSjlpOTZZOERUQnNWd3ZvUVhZMXlCSnpRZmh0YWRXQkFZdlBMVA?oc=5",
-      "newsBrief": "文章讨论的是合资B级燃油车销量集体下滑及其背后的品牌危机。作者以凯美瑞、帕萨特、迈腾、雅阁为例指出，曾经月销两万级的车型如今仅凯美瑞勉强守住万辆，雅阁更跌至四千余辆，并牵连广汽本田整体销量大幅下滑。核心原因是国产新能源B级纯电轿车和插混SUV抹平了B级燃油车在空间、面子与用车成本间的折中优势，加之终端价格不断下探透支品牌溢价；同时车企缩减燃油轿车研发投入，使这些车型改款换代趋于保守，陷入靠降价续命的循环。作者据此判断，B级车同时支撑利润、品牌与销量的三个支点正在松动，合资车企真正的问题是能否找到下一个扛起全系的支柱。 2026 年11月，凯美瑞卖出了13235辆，帕萨特8821辆，迈腾7756辆，雅阁则只剩下4740辆了。单看数字，它们仍排在B级车榜单前列，可是若把时间拉回几年前，这四款车哪个不是月销破两万的主",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "终端上险量",
-        "批零差",
-        "库存预警指数",
-        "价格折扣"
-      ]
-    },
-    {
-      "title": "如果贾跃亭的40亿美元给国内车企，会发生什么？",
-      "summary": "如果贾跃亭的40亿美元给国内车企，会发生什么？ 手机网易网",
-      "source": "手机网易网",
-      "category": "汽车产业",
-      "url": "https://www.163.com/dy/article/LEEHCNSM05198035.html",
-      "publishedAt": "2026-12-18T06:23:21+00:00",
-      "publishedLabel": "昨日 14:23",
-      "isTop": false,
-      "whyItMatters": "判断：“如果贾跃亭的40亿美元给国内车企，会发生什么？”需要用后续行为验证，不能仅凭一次发布下结论。报道中的40亿美元、300亿元、近40亿美元需要放回统计口径和时间周期中看，我更关心企业是否调整产品、定价或资本开支，以及终端用户是否真正改变选择；这两类信号没有同向变化前，暂不把它解读为趋势拐点。 事实锚点：贾跃亭终于承认了自己造车失败，也让国内不少一直等着他能造车成功，早日“下周回国”的债主们又一次失…。 验证重点：产品与定价调整、资本开支、终端转化。",
-      "detailBody": "事实进展：据手机网易网最新公开报道，如果贾跃亭的40亿美元给国内车企，会发生什么？ 手机网易网 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：别急着顺着“如果贾跃亭的40亿美元给国内车企，会发生什么？”下结论，先看它通过哪条路径影响经营。先核对报道中的40亿美元采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：如果贾跃亭的40亿美元给国内车企，会发生什么？ 手机网易网。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据手机网易网及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为手机网易网，报道主题为“如果贾跃亭的40亿美元给国内车企，会发生什么？”。",
-        "如果贾跃亭的40亿美元给国内车企，会发生什么？ 手机网易网",
-        "本条归入“汽车产业”栏目，发布时间为昨日 14:23。",
-        "别急着顺着“如果贾跃亭的40亿美元给国内车企，会发生什么？”下结论，先看它通过哪条路径影响经营。先核对报道中的40亿美元采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：如果贾跃亭的40亿美元给国内车企，会发生什么？ 手机网易网。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SdFp5RVkwTVZvYUwwZVNrQ3ZocXJ1V2pxeFU3ZnkwSGNvMGJyajBBSjAwcmh5NTdUemhEZjUxOExPX3NwNHUxSHRHZTJzZkJXU05JTTFUeEVab01sb1JnMll3?oc=5",
-      "newsBrief": "贾跃亭终于承认了自己造车失败，也让国内不少一直等着他能造车成功，早日“下周回国”的债主们又一次失望了。12月14日，法拉第未来创始人贾跃亭在社交平台发布视频，宣布FF放弃整车制造业务，整体出售汽车业务及相关资产，全面转向具身机器人。同样的300亿元，FF在美国和中国新能源造车新势力在中国的不同的花法，结局天壤之别。 贾跃亭终于承认了自己造车失败，也让国内不少一直等着他能造车成功，早日“下周回国”的债主们又一次失望了。 12月14日，法拉第未来创始人 贾跃亭 在社交平台发布视频，宣布FF放弃整车制造业务，整体出售汽车业务及相关资产，全面转向具身机器人。贾跃亭在视频中说，FF在这12年来造车累计投入近40亿美元，但“这条路，走不通了”。",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "产品与定价调整",
-        "资本开支",
-        "终端转化"
-      ]
-    },
-    {
-      "title": "14个国家和地区采购需求汇聚，全球汽车供应链正在重新连接-汽车资讯 - 盖世汽车社区",
-      "summary": "14个国家和地区采购需求汇聚，全球汽车供应链正在重新连接-汽车资讯 盖世汽车社区",
-      "source": "盖世汽车",
-      "category": "汽车产业",
-      "url": "https://i.gasgoo.com/news/70481367.html",
-      "publishedAt": "2026-12-18T02:21:05+00:00",
-      "publishedLabel": "昨日 10:21",
-      "isTop": false,
-      "whyItMatters": "判断：“14个国家和地区采购需求汇聚，全球汽车供应链正在重…”首先影响的不是传播声量，而是BOM成本、供应连续性和合规路径。报道中的近300家需要放回统计口径和时间周期中看，企业需要判断变化是一次性扰动还是会迫使供应商本地化，并评估替代件验证周期是否会拖慢车型交付。 事实锚点：12月17日，盖世汽车全球供应链生态协同对接会现场，采购与供应之间那条原本熟悉的路径，被几股相反…。 验证重点：BOM成本变化、替代供应商验证周期、客户集中度、交付周期。",
-      "detailBody": "事实进展：据盖世汽车最新公开报道，14个国家和地区采购需求汇聚，全球汽车供应链正在重新连接-汽车资讯 盖世汽车社区 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“14个国家和地区采购需求汇聚，全球汽车供应链正在重新连接-汽车资讯”会不会改变业务结果。供应链变化首先影响BOM成本、交付连续性和资本占用；自研并不天然比外采更划算。报道给出的事实锚点是：14个国家和地区采购需求汇聚，全球汽车供应链正在重新连接-汽车资讯 盖世汽车社区。核对良率、产能利用率、替代验证周期和真实成本节省。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据盖世汽车及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为盖世汽车，报道主题为“14个国家和地区采购需求汇聚，全球汽车供应链正在重新连接-汽车资讯 - 盖世汽车社区”。",
-        "14个国家和地区采购需求汇聚，全球汽车供应链正在重新连接-汽车资讯 盖世汽车社区",
-        "本条归入“汽车产业”栏目，发布时间为昨日 10:21。",
-        "这条新闻真正要看的不是标题，而是“14个国家和地区采购需求汇聚，全球汽车供应链正在重新连接-汽车资讯”会不会改变业务结果。供应链变化首先影响BOM成本、交付连续性和资本占用；自研并不天然比外采更划算。报道给出的事实锚点是：14个国家和地区采购需求汇聚，全球汽车供应链正在重新连接-汽车资讯 盖世汽车社区。核对良率、产能利用率、替代验证周期和真实成本节省。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nSkNQa2pmc2tTY25QcjdDNU43TW1EVW02djZMOXNyMzZGTWtFQXJZejVzcWhYNXdPTTB0SFMzYzZ6LWdWTzNtMDRLVnpZOEdi?oc=5",
-      "newsBrief": "12月17日，盖世汽车全球供应链生态协同对接会现场，采购与供应之间那条原本熟悉的路径，被几股相反的流向打乱了。 海外供应商的客户版图，正在随中国车企的全球扩张而重画；海外车企的采购也不再局限于既有市场；已经落地海外的企业，则要重新补齐当地的供应网络。 当天，近百家采购商带来数百条采购需求，海外需求覆盖马来西亚、越南、泰国、印度、墨西哥、摩洛哥、日本、德国、新加坡、奥地利、巴西在内的14个国家和地区；近300家供应商参与交流。",
-      "newsBriefSource": "原文页面摘要",
-      "watchMetrics": [
-        "BOM成本变化",
-        "替代供应商验证周期",
-        "客户集中度",
-        "交付周期"
-      ]
-    },
-    {
-      "title": "豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信 - 亿欧",
-      "summary": "豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信 亿欧",
-      "source": "亿欧汽车",
-      "category": "汽车产业",
-      "url": "https://www.iyiou.com/briefing/202612181951934",
-      "publishedAt": "2026-12-18T08:05:21+00:00",
-      "publishedLabel": "昨日 16:05",
-      "isTop": false,
-      "whyItMatters": "判断：“豪恩汽电：收到头部新能源车企6.18亿元视觉感知系…”里的定点数量只代表进入客户项目，不等于已经形成装车收入。报道中的6.18亿元需要放回统计口径和时间周期中看，需要拆分已量产、待SOP和仅获提名的项目，并核对单车价值量、客户车型周期与交付良率；只有项目按期转量产且回款正常，累计定点才具有经营含义。 事实锚点：公开报道显示，豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信。当前能够确认的信息…。 验证重点：已量产定点占比、SOP时间、单车价值量、交付良率与回款。",
-      "detailBody": "事实进展：据亿欧汽车最新公开报道，豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信 亿欧 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信”会不会改变业务结果。先核对报道中的6.18亿元采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信 亿欧。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据亿欧汽车及公开资料整理，不构成投资建议，最终以权威披露为准。",
-      "keyFacts": [
-        "信息来源为亿欧汽车，报道主题为“豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信 - 亿欧”。",
-        "豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信 亿欧",
-        "本条归入“汽车产业”栏目，发布时间为昨日 16:05。",
-        "这条新闻真正要看的不是标题，而是“豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信”会不会改变业务结果。先核对报道中的6.18亿元采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信 亿欧。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
-      ],
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TbFp0Q01xZ2xuZDRwOVJTc3pfelZyenBaNi0tbWJCSGE4c2kxVjFYRWFCQjJuQ3VDN25KQUNPVk5LQ1JmbjFXSmlHUGViWU9lWUpVX1FlUk1DQQ?oc=5",
-      "newsBrief": "公开报道显示，豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信。当前能够确认的信息主要来自报道标题及已公开数据；具体统计口径、适用范围和后续进展，仍需以企业公告、监管披露或原媒体更新为准。",
-      "newsBriefSource": "公开标题与已披露信息",
-      "watchMetrics": [
-        "已量产定点占比",
-        "SOP时间",
-        "单车价值量",
-        "交付良率与回款"
-      ]
-    },
-    {
-      "title": "Reuters报道：EU, UK expected to agree two-year delay to post-Brexit EV trade deal to avoid tariffs, sources say",
+      "title": "欧英拟再推迟电动车原产地规则，避免明年10%关税",
       "summary": "EU, UK expected to agree two-year delay to post-Brexit EV trade deal to avoid tariffs, sources say Reuters",
-      "source": "Reuters",
+      "source": "Reuters / 欧盟理事会文件",
       "category": "汽车产业",
       "url": "https://www.reuters.com/business/retail-consumer/eu-uk-expected-agree-two-year-delay-post-brexit-ev-trade-deal-avoid-tariffs-2026-12-18/",
       "publishedAt": "2026-12-18T16:29:44+00:00",
       "publishedLabel": "今日 00:29",
       "isTop": false,
-      "whyItMatters": "判断：“Reuters报道：EU, UK expected…”首先影响的不是传播声量，而是BOM成本、供应连续性和合规路径。企业需要判断变化是一次性扰动还是会迫使供应商本地化，并评估替代件验证周期是否会拖慢车型交付。 事实锚点：公开报道显示，Reuters报道：EU, UK expected to agree two-ye…。 验证重点：BOM成本变化、替代供应商验证周期、客户集中度、交付周期。",
+      "whyItMatters": "延期避免了明年的突发关税，也说明欧洲本地电池供应链仍未达到原定节奏。短期利好跨英吉利海峡的整车贸易，但只要本地含量要求没有取消，车企对电芯、电池包和零部件本地化的投资压力就只是后移。",
       "detailBody": "事实进展：据Reuters最新公开报道，EU, UK expected to agree two-year delay to post-Brexit EV trade deal to avoid tariffs, sources say Reuters 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“Reuters报道：EU, UK expected to agre…”放进经营里看，关键不在声量，而在结果能否兑现。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：EU, UK expected to agree two-year delay to post-Brexit E…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据Reuters及公开资料整理，不构成投资建议，最终以权威披露为准。",
       "keyFacts": [
         "信息来源为Reuters，报道主题为“Reuters报道：EU, UK expected to agree two-year delay to post-Brexit EV trade deal to avoid tariffs, sources say”。",
@@ -274,44 +189,160 @@
       "sourceTranslatedSummary": "EU, UK expected to agree two-year delay to post-Brexit EV trade deal to avoid tariffs, sources say Reuters",
       "translatedSummary": "报道指出，EU, UK expected to agree two-year delay to post-Brexit EV trade deal to avoid tariffs, sources say Reuters。原文将其作为当前已报道的进展呈现，并未把市场预期视为已经确认的结果。对企业和投资者而言，实际问题在于它是否会改变需求、成本、供应链、融资、合规义务、交付进度或可持续盈利。在判断其长期意义并形成确定结论前，读者还应结合后续企业公告、监管文件、财务披露、独立行业统计、客户反馈和经营数据进行核验。",
       "aggregatorUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbFg2VmlmRjAwWERKQk5Eek5wczgtd1ppWG9zRmJzNWZ3WFhsSkU2ZFM4SVphb1JEV1FWbHpHcHJQeTNtU2dRc0plaE9jcWRXRWc2NFZzZzNvR2lCV0ZpR3JRT1NMMzdaQjdrZjV6a3BFZEJoODdlUy11MFFJWVEzdzhPMnhLR3M3cEVTN2NGMVZvTTB0LVNyMklER2FfYjZZX0U3dnpEQm9iLUoyMUIySDcxcjRqMHRFbHlKT1NmMS04bzJ3cWlmVUhCWWNnNUxkc3c?oc=5",
-      "newsBrief": "公开报道显示，Reuters报道：EU, UK expected to agree two-year delay to post-Brexit EV trade deal to avoid tariffs, sources say。当前能够确认的信息主要来自报道标题及已公开数据；具体统计口径、适用范围和后续进展，仍需以企业公告、监管披露或原媒体更新为准。",
-      "newsBriefSource": "公开标题与已披露信息",
+      "newsBrief": "据Reuters援引三名知情人士，欧盟与英国预计将把电动车原产地收紧规则再推迟两年，避免2027年1月起对不达标车辆征收10%关税。目前为待欧英伙伴关系理事会批准的方案，不应写成已正式生效。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
       "watchMetrics": [
-        "BOM成本变化",
-        "替代供应商验证周期",
-        "客户集中度",
-        "交付周期"
-      ]
+        "伙伴关系理事会正式决定",
+        "本地含量和供应商声明规则",
+        "欧英电池产能投产进度"
+      ],
+      "editorialPriority": 6,
+      "editorialGrade": "A"
     },
     {
-      "title": "Reuters报道：VW unit to invest $800 million in South Carolina plant to build Audi vehicle",
-      "summary": "VW unit to invest $800 million in South Carolina plant to build Audi vehicle Reuters",
-      "source": "Reuters",
+      "title": "豪恩汽电获6.18亿元视觉感知定点，2027年起量产",
+      "summary": "豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信 亿欧",
+      "source": "深交所公告",
       "category": "汽车产业",
-      "url": "https://www.reuters.com/business/autos-transportation/vw-unit-invest-800-million-south-carolina-plant-build-audi-vehicle-2026-12-17/",
-      "publishedAt": "2026-12-17T17:40:19+00:00",
-      "publishedLabel": "昨日 01:40",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-18/1225732994.PDF",
+      "publishedAt": "2026-12-18T08:05:21+00:00",
+      "publishedLabel": "昨日 16:05",
       "isTop": false,
-      "whyItMatters": "判断：“Reuters报道：VW unit to inve…”先要区分已发生的事实和仍在讨论的方案。如果没有正式决定、生效日期或执行范围，就不应把表态当成落地；后续价值取决于约束对象和执行细则是否真正改变企业决策。 事实锚点：公开报道显示，Reuters报道：VW unit to invest $800 million …。 验证重点：正式决定与生效日、适用对象、执行细则。",
-      "detailBody": "事实进展：据Reuters最新公开报道，VW unit to invest $800 million in South Carolina plant to build Audi vehicle Reuters 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“Reuters报道：VW unit to invest $800 …”放进经营里看，关键不在声量，而在结果能否兑现。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：VW unit to invest $800 million in South Carolina plant t…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据Reuters及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "whyItMatters": "6.18亿元是跨越3—8年的生命周期预估，不是已锁定的当期收入。要判断经营价值，至少要等明年量产、车型排产和回款同步出现；如果客户需求下调，公告中的预估额也会随之变动。",
+      "detailBody": "事实进展：据亿欧汽车最新公开报道，豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信 亿欧 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：这条新闻真正要看的不是标题，而是“豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信”会不会改变业务结果。先核对报道中的6.18亿元采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信 亿欧。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据亿欧汽车及公开资料整理，不构成投资建议，最终以权威披露为准。",
       "keyFacts": [
-        "信息来源为Reuters，报道主题为“Reuters报道：VW unit to invest $800 million in South Carolina plant to build Audi vehicle”。",
-        "VW unit to invest $800 million in South Carolina plant to build Audi vehicle Reuters",
-        "本条归入“汽车产业”栏目，发布时间为昨日 01:40。",
-        "把“Reuters报道：VW unit to invest $800 …”放进经营里看，关键不在声量，而在结果能否兑现。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：VW unit to invest $800 million in South Carolina plant t…。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
+        "信息来源为亿欧汽车，报道主题为“豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信 - 亿欧”。",
+        "豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信 亿欧",
+        "本条归入“汽车产业”栏目，发布时间为昨日 16:05。",
+        "这条新闻真正要看的不是标题，而是“豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信”会不会改变业务结果。先核对报道中的6.18亿元采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：豪恩汽电：收到头部新能源车企6.18亿元视觉感知系统产品定点信 亿欧。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
       ],
-      "originalTitle": "VW unit to invest $800 million in South Carolina plant to build Audi vehicle",
-      "originalSummary": "The report says that VW unit to invest $800 million in South Carolina plant to build Audi vehicle Reuters. It presents the development as current reported information and does not treat market expectations as confirmed results. For companies and investors, the practical question is whether it changes demand, costs, supply chains, financing, compliance obligations, delivery schedules, or sustainable earnings. Readers should compare the report with later company announcements, regulatory filings, financial disclosures, independent industry statistics, customer responses, and operating data before reaching a firm conclusion about its lasting significance.",
-      "sourceTranslatedSummary": "VW unit to invest $800 million in South Carolina plant to build Audi vehicle Reuters",
-      "translatedSummary": "报道指出，VW unit to invest $800 million in South Carolina plant to build Audi vehicle Reuters。原文将其作为当前已报道的进展呈现，并未把市场预期视为已经确认的结果。对企业和投资者而言，实际问题在于它是否会改变需求、成本、供应链、融资、合规义务、交付进度或可持续盈利。在判断其长期意义并形成确定结论前，读者还应结合后续企业公告、监管文件、财务披露、独立行业统计、客户反馈和经营数据进行核验。",
-      "aggregatorUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWXhBVU5paFI1U25UcWNycXFoQzJCOU9MSnU4SlA5VDdjcUdNV212eDY1eFI2aGFuN2Y2YkxFRG1zY2VKZkZQQXp3RzF0VnlnYnVWcExuZ0dXNFlLTC1WT0lyQUNvcnR2b1pfLXpXN0lQc2h1YUlHVmNyQjZuU1NTOUVUV1FxVUlOUU1qNzNBZTc5c0V0cDk4X25ha092djJlVk1vQlNWVFhRZUlwRHlEVVh3Qk5JaEJmaGVqUG5qb3BidWJ1UUp5aU8wY0s?oc=5",
-      "newsBrief": "公开报道显示，Reuters报道：VW unit to invest $800 million in South Carolina plant to build Audi vehicle。当前能够确认的信息主要来自报道标题及已公开数据；具体统计口径、适用范围和后续进展，仍需以企业公告、监管披露或原媒体更新为准。",
-      "newsBriefSource": "公开标题与已披露信息",
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TbFp0Q01xZ2xuZDRwOVJTc3pfelZyenBaNi0tbWJCSGE4c2kxVjFYRWFCQjJuQ3VDN25KQUNPVk5LQ1JmbjFXSmlHUGViWU9lWUpVX1FlUk1DQQ?oc=5",
+      "newsBrief": "豪恩汽电收到某头部新能源汽车品牌视觉感知系统定点信，涵盖全景视觉、OMS和DMS等产品。项目周期3—8年，预计生命周期总营业额约6.18亿元，计划2027年1—3月陆续量产；公司明确提示定点信非订单、不影响本年业绩。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
       "watchMetrics": [
-        "正式决定与生效日",
-        "适用对象",
-        "执行细则"
-      ]
+        "2027年SOP是否按期",
+        "实际订单与单车价值",
+        "应收和经营现金流"
+      ],
+      "editorialPriority": 7,
+      "editorialGrade": "A"
+    },
+    {
+      "title": "小马智行萨格勒布无人载客测试扩至100公里城市路网",
+      "summary": "小马智行与Verne扩大欧洲首个全无人Robotaxi载客测试 盖世汽车社区",
+      "source": "小马智行 / Verne",
+      "category": "汽车产业",
+      "url": "https://i.gasgoo.com/news/70481502.html",
+      "publishedAt": "2026-12-18T13:36:21+00:00",
+      "publishedLabel": "昨日 21:36",
+      "isTop": false,
+      "whyItMatters": "从机场线进入有轨电车混行和老城密集路网，测试复杂度明显上升；但受邀用户测试不等于开放商业运营。真正的里程碑是当地许可、收费订单和没有远程人工高频干预的稳定运营。",
+      "detailBody": "事实进展：据盖世汽车最新公开报道，小马智行与Verne扩大欧洲首个全无人Robotaxi载客测试 盖世汽车社区 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“小马智行与Verne扩大欧洲首个全无人Robotaxi载客测试”放进经营里看，关键不在声量，而在结果能否兑现。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：小马智行与Verne扩大欧洲首个全无人Robotaxi载客测试 盖世汽车社区。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据盖世汽车及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "keyFacts": [
+        "信息来源为盖世汽车，报道主题为“小马智行与Verne扩大欧洲首个全无人Robotaxi载客测试 - 盖世汽车社区”。",
+        "小马智行与Verne扩大欧洲首个全无人Robotaxi载客测试 盖世汽车社区",
+        "本条归入“汽车产业”栏目，发布时间为昨日 21:36。",
+        "把“小马智行与Verne扩大欧洲首个全无人Robotaxi载客测试”放进经营里看，关键不在声量，而在结果能否兑现。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：小马智行与Verne扩大欧洲首个全无人Robotaxi载客测试 盖世汽车社区。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
+      ],
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RM1BkdkZWVUxfajA5RnhJb2llTTQ3Mmx6aEJDb2xjV3VfOGNxN1A3d2N4TDViS2xEc3hQUnBlWVF2ZjN0cl9TQjZqS0U3LVNB?oc=5",
+      "newsBrief": "小马智行与克罗地亚出行公司Verne将萨格勒布全无人Robotaxi载客测试从机场线扩大到超过100公里城市路网，受邀用户可通过Verne App预约。这仍是受邀载客测试，计划2027年推出付费无人出行服务。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
+      "watchMetrics": [
+        "无人载客里程与接管率",
+        "克罗地亚商业许可",
+        "2027年付费订单和车队规模"
+      ],
+      "editorialPriority": 8,
+      "editorialGrade": "B"
+    },
+    {
+      "title": "地平线发布征程7P，计划2027年推向市场",
+      "summary": "地平线技术生态大会召开，公布征程7P等一系列技术进展 盖世汽车社区",
+      "source": "地平线 / 上海证券报",
+      "category": "汽车产业",
+      "url": "https://i.gasgoo.com/news/70481508.html",
+      "publishedAt": "2026-12-18T14:38:17+00:00",
+      "publishedLabel": "昨日 22:38",
+      "isTop": false,
+      "whyItMatters": "老产品的1700万套出货证明了规模，却不能直接证明7P的量产竞争力。新平台要从发布跨到收入，还要经过定点、车规验证、SOP和客户实车数据；如果2027年只有小批样片，“推向市场”就不等于规模交付。",
+      "detailBody": "事实进展：据盖世汽车最新公开报道，地平线技术生态大会召开，公布征程7P等一系列技术进展 盖世汽车社区 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：对决策最有用的信息，是“地平线技术生态大会召开，公布征程7P等一系列技术进展”背后的约束条件。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：地平线技术生态大会召开，公布征程7P等一系列技术进展 盖世汽车社区。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据盖世汽车及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "keyFacts": [
+        "信息来源为盖世汽车，报道主题为“地平线技术生态大会召开，公布征程7P等一系列技术进展 - 盖世汽车社区”。",
+        "地平线技术生态大会召开，公布征程7P等一系列技术进展 盖世汽车社区",
+        "本条归入“汽车产业”栏目，发布时间为昨日 22:38。",
+        "对决策最有用的信息，是“地平线技术生态大会召开，公布征程7P等一系列技术进展”背后的约束条件。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：地平线技术生态大会召开，公布征程7P等一系列技术进展 盖世汽车社区。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
+      ],
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96T2lBSThQWFBmZzQxeFdZV1EwcWctd3piY2dmMHVyeGpybDdhTjh1OHdNUG5ZdzBVaEFGcGVPZ0tJaXo2a3F0YVlkZFhkX3Yw?oc=5",
+      "newsBrief": "地平线在2026技术生态大会发布智驾计算平台征程7P，称其融合第四代BPU黎曼与CVISP两项IP，计划2027年正式推向市场。公司同时披露征程系列车规芯片累计出货超过1700万套，但新产品尚未进入批量装车。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
+      "watchMetrics": [
+        "征程7P量产定点",
+        "2027年SOP与装车量",
+        "单颗收入与毛利率"
+      ],
+      "editorialPriority": 9,
+      "editorialGrade": "B"
+    },
+    {
+      "title": "比亚迪预判2027年技术就绪，限定场景L3或待2028年落地",
+      "summary": "比亚迪杨冬生：L3技术或在2027年准备就绪，规模上路仍待法规配套 盖世汽车社区",
+      "source": "比亚迪 / 地平线技术生态大会",
+      "category": "汽车产业",
+      "url": "https://i.gasgoo.com/news/70481437.html",
+      "publishedAt": "2026-12-18T04:06:35+00:00",
+      "publishedLabel": "昨日 12:06",
+      "isTop": false,
+      "whyItMatters": "技术就绪、产品准入和责任转移是三道不同的门槛。车企可以提前完成冗余和长尾工况验证，却不能代替法规明确事故责任；所以2027年更可能看到扩大测试，而不是大规模交付责任的L3。",
+      "detailBody": "事实进展：据盖世汽车最新公开报道，比亚迪杨冬生：L3技术或在2027年准备就绪，规模上路仍待法规配套 盖世汽车社区 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：把“比亚迪杨冬生：L3技术或在2027年准备就绪，规模上路仍待法规配套”放进经营里看，关键不在声量，而在结果能否兑现。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：比亚迪杨冬生：L3技术或在2027年准备就绪，规模上路仍待法规配套 盖世汽车社区。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据盖世汽车及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "keyFacts": [
+        "信息来源为盖世汽车，报道主题为“比亚迪杨冬生：L3技术或在2027年准备就绪，规模上路仍待法规配套 - 盖世汽车社区”。",
+        "比亚迪杨冬生：L3技术或在2027年准备就绪，规模上路仍待法规配套 盖世汽车社区",
+        "本条归入“汽车产业”栏目，发布时间为昨日 12:06。",
+        "把“比亚迪杨冬生：L3技术或在2027年准备就绪，规模上路仍待法规配套”放进经营里看，关键不在声量，而在结果能否兑现。汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：比亚迪杨冬生：L3技术或在2027年准备就绪，规模上路仍待法规配套 盖世汽车社区。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
+      ],
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aMlpCajdhTmFYSlBzak5Ec2d6TjFmSFcwZXVFQUxwcVpiVU5rR3h1YjItdlVRR1VRU3hqLThRZVJDR1dxMWJJcFp1NDd5SXdS?oc=5",
+      "newsBrief": "比亚迪集团高级副总裁杨冬生表示，行业主流技术路线有望在2027年为L3做好准备，但产品准入、道路交通法、地方细则和保险仍需配套，限定场景L3有望在2028年落地。这是企业预判，不是监管时间表。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
+      "watchMetrics": [
+        "L3产品准入和公告",
+        "道交法与保险责任",
+        "限定场景测试里程和事故率"
+      ],
+      "editorialPriority": 10,
+      "editorialGrade": "B"
+    },
+    {
+      "title": "一汽-大众ID. AURA L5权益价10.99万元起，下探合资纯电价格带",
+      "summary": "ID.AURA L5，把中型纯电轿车打到10万级 盖世汽车社区",
+      "source": "一汽-大众",
+      "category": "汽车产业",
+      "url": "https://i.gasgoo.com/news/70481496.html",
+      "publishedAt": "2026-12-18T12:20:24+00:00",
+      "publishedLabel": "昨日 20:20",
+      "isTop": false,
+      "whyItMatters": "指导价和限时权益价相差5000元，表明合资纯电已在用终端权益换取订单。这款车是否真能扩大合资新能源份额，要看权益结束后的成交价、交付量和库存，不能用上市声量或预订结构代替。",
+      "detailBody": "事实进展：据盖世汽车最新公开报道，ID.AURA L5，把中型纯电轿车打到10万级 盖世汽车社区 目前能够确认的信息以原报道、企业公告或监管披露为边界；报道未给出的合同条款、财务数字和执行时间表，不作补充推测。\n影响路径：这项变化可能通过汽车产业领域的产品需求、成本结构、订单兑现、资本开支或竞争关系传导。判断其重要性不能只看标题和短期价格反应，而要观察相关主体是否真正改变业务安排，以及客户和供应链是否出现可验证的响应。\n决策含义：对决策最有用的信息，是“ID.AURA L5，把中型纯电轿车打到10万级”背后的约束条件。先核对报道中的10万采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：ID.AURA L5，把中型纯电轿车打到10万级 盖世汽车社区。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。 对企业经营者，应分别记录已经发生的事实、管理层目标和市场预期；对个人投资者，还需要结合估值、现金流与风险承受能力，避免由单条新闻直接推导长期趋势。\n待核验事项：后续应检查更完整的数字、实施范围、正式时间表、监管文件和财务披露，并观察影响是否进入交付、利润率、融资成本、现金流或资产价格。本文仅依据盖世汽车及公开资料整理，不构成投资建议，最终以权威披露为准。",
+      "keyFacts": [
+        "信息来源为盖世汽车，报道主题为“ID.AURA L5，把中型纯电轿车打到10万级 - 盖世汽车社区”。",
+        "ID.AURA L5，把中型纯电轿车打到10万级 盖世汽车社区",
+        "本条归入“汽车产业”栏目，发布时间为昨日 20:20。",
+        "对决策最有用的信息，是“ID.AURA L5，把中型纯电轿车打到10万级”背后的约束条件。先核对报道中的10万采用什么统计口径；汽车新闻要从产品声量回到订单、交付、成本和渠道；没有这些数据，发布动作还不能证明竞争力。报道给出的事实锚点是：ID.AURA L5，把中型纯电轿车打到10万级 盖世汽车社区。继续跟踪真实订单、交付爬坡、成交价格和用户口碑。"
+      ],
+      "aggregatorUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jd0I1bFNETWFENjVOZ1RXSnk4QUZ4WE9IdmJ4a09kbmF4M05ZeUE3aENzaFplMDFpRkt6bjBibHA4c1FDSTdhNkJpUG5WQk9N?oc=5",
+      "newsBrief": "一汽-大众ID. AURA L5推出3个版本，官方指导价11.49万—13.99万元，限时权益价10.99万—12.99万元。新车为中型纯电揀背轿车，轴距2820毫米；价格展示了合资品牌下探，但预订量不等于已交付零售。",
+      "newsBriefSource": "权威披露与公开报道交叉核验",
+      "watchMetrics": [
+        "月度零售与交付",
+        "权益结束后成交价",
+        "同价带纯电轿车份额"
+      ],
+      "editorialPriority": 11,
+      "editorialGrade": "B"
     }
-  ]
+  ],
+  "editorialReview": {
+    "status": "passed",
+    "reviewedAt": "2026-12-19T08:20:24.282110+08:00",
+    "method": "shortlist quality, source, freshness and duplicate review"
+  }
 }
