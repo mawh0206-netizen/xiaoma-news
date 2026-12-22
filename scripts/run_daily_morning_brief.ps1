@@ -13,6 +13,7 @@ $runtime = Join-Path $root "runtime"
 $logPath = Join-Path $runtime "daily_runner.log"
 $statePath = Join-Path $runtime "daily_success.json"
 $failurePath = Join-Path $runtime "daily_failure.json"
+$watchdogAlertPath = Join-Path $runtime "daily_watchdog_alert.json"
 $python = "C:\Users\maweihua\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe"
 $git = "C:\Users\maweihua\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd\git.exe"
 $powershell = "$env:SystemRoot\System32\WindowsPowerShell\v1.0\powershell.exe"
@@ -39,13 +40,21 @@ function Write-State {
 }
 
 function Send-FailureAlert {
-    param([string]$Subject, [string]$Body)
+    param(
+        [string]$Subject,
+        [string]$Body,
+        [string]$ReceiptPath = "",
+        [hashtable]$ReceiptState = $null
+    )
     try {
         & $powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot "send_alert.ps1") -Subject $Subject -Body $Body
         if ($LASTEXITCODE -ne 0) {
             throw "send_alert.ps1 exited with code $LASTEXITCODE"
         }
         Write-RunLog "SMTP alert sent: $Subject"
+        if ($ReceiptPath -and $null -ne $ReceiptState) {
+            Write-State -Path $ReceiptPath -State $ReceiptState
+        }
     }
     catch {
         Write-RunLog "SMTP alert failed: $($_.Exception.Message)"
@@ -71,7 +80,11 @@ function Assert-BeforeAlertThreshold {
             "小马看世界每日晨报从08:00开始执行，到09:00仍未处理完成。`r`n`r`n" +
             "日期：$dateKey`r`n当前阶段：$script:currentStage`r`n" +
             "系统仍在自动重试，请查看日志：$logPath"
-        )
+        ) -ReceiptPath $watchdogAlertPath -ReceiptState @{
+            date = $dateKey
+            sent_at = (Get-Date).ToString("o")
+            failures = @("09:00后晨报处理仍未完成", "当前阶段：$script:currentStage")
+        }
     }
 }
 
