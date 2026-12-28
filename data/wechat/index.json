@@ -1,6 +1,12 @@
 {
   "issues": [
     {
+      "date": "2026-12-28",
+      "dateLabel": "2026年12月28日 星期一",
+      "storyCount": 11,
+      "statusLabel": "编辑复核通过 · 08:29"
+    },
+    {
       "date": "2026-12-27",
       "dateLabel": "2026年12月27日 星期日",
       "storyCount": 11,
