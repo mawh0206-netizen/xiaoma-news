@@ -1,6 +1,14 @@
 {
   "issues": [
     {
+      "date": "2027-01-02",
+      "dateLabel": "2027年1月2日 星期六",
+      "issue": 163,
+      "statusLabel": "本次内容完成 · 08:03",
+      "storyCount": 45,
+      "insightTitle": "汽车规模扩张与单车利润重新校准，AI进入事实验证"
+    },
+    {
       "date": "2027-01-01",
       "dateLabel": "2027年1月1日 星期五",
       "issue": 162,
